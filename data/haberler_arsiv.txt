@@ -65907,3 +65907,52 @@ Microsoft, Kasım 2026 güvenlik güncellemelerinin ardından Windows Server 202
 
 ────────────────────────────────────────────────────────────────────────────────
 
+
+================================================================================
+📅 29 NOVEMBER 2026 - EN ÖNEMLİ HABERLER (SEÇİLMİŞ)
+================================================================================
+
+[ 1] Booba Fidye Yazılımının Su Arıtma Tesisini Hedeflemesi
+─────────────────────────────────────────────────────────
+Kasım 2026 tarihinde ABD'nin doğu kıyısındaki bir su arıtma tesisine düzenlenen Booba fidye yazılımı saldırısı, yerel yönetim ağlarına sıçrayarak kritik güvenlik açıklarını ortaya çıkarmıştır. ThreatDown tarafından raporlanan olayda, ağın iki farklı hizmet sağlayıcı tarafından yönetilmesi nedeniyle oluşan izleme boşluklarından yararlanıldığı saptanmıştır. MDR ekibi, saldırıyı durdurmak için 40 iş istasyonu ve 8 sunucuyu izole ederek 45 cihazı koruma altına almış, ancak yazılımın yüklü olmadığı bir makineden yayılan fidye yazılımı 3 sistemi şifrelemiştir. Son 90 günde gerçekleşen ihlallerin yüzde 44'ünden sorumlu olan Booba'nın, SOCRadar verilerine göre 81 farklı saldırıda kullanıldığı belirtilmiştir. CISA'nın internete açık 100'den fazla su sisteminin hedef alındığını bildirdiği süreçte, NRWA ise 50.000 topluluk su sisteminin savunmasızlığına dikkat çekerek siber tehditlerin arttığını vurgulamıştır.
+(XXXXXXX, AÇIK -securityaffairs.com, 28.11.2026)
+» url=https://securityaffairs.com/204166/cyber-crime/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot.html
+» manset=evet | kategori=stratejik_kurum_saldirisi | puan=89
+» sonradan | kategori=stratejik_kurum_saldirisi | onem=76 | eksen=17/25/17/17 | rubrik=v2
+» varlik | sektor=su | hedef=ABD
+» kurban | ad=ABD Doğu Yakası Su Arıtma Tesisi | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 2] Q-Dir ve DesktopOK Yazılımlarına Zararlı Yazılım Yerleştirilmesi
+─────────────────────────────────────────────────────────
+Popüler Windows araçları Q-Dir ve DesktopOK'un resmi dağıtım kanalları olan SoftwareOK web sitesinin, Python tabanlı bir uzaktan erişim truva atı (RAT) yaymak amacıyla ele geçirildiği tespit edilmiştir. AhnLab Güvenlik İstihbarat Merkezi (ASEC) tarafından yapılan incelemede, meşru geliştirici Nenad Hrg'ye ait dijital sertifikalarla imzalanmış sahte yükleyicilerin hem yeni indirmeleri hem de mevcut güncellemeleri hedef aldığı belirlenmiştir. Zararlı yazılımın, sistemde kalıcılık sağlamak için zamanlanmış görevler oluşturduğu, ekran görüntüsü alabildiği, dosya transferi yapabildiği ve komut çalıştırabildiği bildirilmiştir. Ayrıca, CrowdStrike ve Kaspersky gibi 1.206 farklı güvenlik sürecini tarayarak tespitlerden kaçınmaya çalıştığı kaydedilmiştir. Q-Dir'in 12.83.0.0 ile 12.85.0.0 arası, DesktopOK'un ise 12.82.0.0 ve 12.85.0.
+(XXXXXXX, AÇIK -bleepingcomputer.com, 28.11.2026)
+» url=https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/
+» manset=evet | kategori=tedarik_zinciri | puan=78
+» sonradan | kategori=tedarik_zinciri | onem=59 | eksen=17/8/17/17 | rubrik=v2
+» varlik | sektor=teknoloji
+» kurban | ad=SoftwareOK | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 3] College Board Sistemlerinde Veri İhlali Gerçekleşmesi
+─────────────────────────────────────────────────────────
+Eğitim ve finansal yardım hizmetleri sunan College Board, Şükran Günü döneminde öğrenci hesaplarında New Jersey merkezli yetkisiz şifre değişiklikleri yapılmasıyla bir veri ihlali yaşandığını doğrulamıştır. Siber tehdit aktörlerinin, gelişmiş yapay zeka araçları kullanarak profesyonel kayıt sayfasındaki bir güvenlik açığını istismar ettiği ve CSS Profile ile IDOC gibi kritik finansal yardım sistemlerine erişim sağladığı bildirilmiştir. İhlal sonucunda kullanıcıların isim ve e-posta adreslerine ulaşılırken, finansal verileri depolayan üçüncü taraf bir tedarikçinin de eş zamanlı saldırıya uğradığı tespit edilmiştir. Kurum, tedbir amacıyla yeni hesap kayıtlarını ve CSS Profile hizmetini geçici olarak durdurmuştur. Test puanları ile sınav soruları veri tabanının güvende olduğu belirtilirken, 5 Aralık SAT sınavı öncesinde etkilenen öğrenciler ve sınav görevlileri için zorunlu şifre sıfırlama işlemleri başlatılmıştır.
+(XXXXXXX, AÇIK -bleepingcomputer.com, 28.11.2026)
+» url=https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/
+» manset=evet | kategori=veri_ihlali | puan=75
+» varlik | sektor=egitim
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 4] ABD Hava Kuvvetleri Bulut Bilişim Sistemine Sızılması
+─────────────────────────────────────────────────────────
+Siber saldırganların 2026 yılının başlarında ABD Hava Kuvvetleri'nin Cloud One adlı bulut bilişim sistemine sızdığı bildirilmiştir. Olayın görev açısından kritik veya gizli sistemleri etkilemediği ve operasyonel bir aksamaya yol açmadığı ifade edilmiştir. Beyaz Saray Ulusal Güvenlik Konseyi ve İç Güvenlik Konseyi'nin olayla ilgili inceleme başlattığı, Pentagon Siber Savunma Komutanlığı'nın ise tehdidi etkisiz hale getirerek platformun güvenliğini artırdığı belirtilmiştir. Cloud One platformunun Hava Kuvvetleri'nin küresel operasyonlar, lojistik, bakım kayıtları, silah takibi ve personel verileri gibi süreçlerini koordine ettiği kaydedilmiştir. Reuters tarafından duyurulan olay, yapay zekanın yazılım açıklarını tespit ederek ulusal güvenlik, elektrik şebekeleri ve finansal kurumlar üzerindeki riskleri artırdığı bir dönemde gerçekleşmiştir. Ayrıca CIA ve FBI sistemlerine yönelik ayrı siber saldırıların da yaşandığı bilgisi paylaşılmıştır.
+(XXXXXXX, AÇIK -securityweek.com, 29.11.2026)
+» url=https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/
+» manset=hayir | kategori=stratejik_kurum_saldirisi | puan=91
+» varlik | sektor=enerji,savunma,ulastirma | hedef=ABD
+
+────────────────────────────────────────────────────────────────────────────────
+
