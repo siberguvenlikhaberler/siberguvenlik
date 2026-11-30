@@ -1529,3 +1529,21 @@ tutmaya devam eder. `dedup_golden`'ın hakem yoluna düşen 5 gerçek çapraz-g�
 mükerrerinin 5'i de kanıttan geçiyor (Mozilla GPG `llm_kanit:mozilla`,
 Gunra/CEVA/DeadLock/Linux e-posta `deterministik:defter`).
 Regresyon: `tests/test_son_kapi_hakem_kanit.py`.
+
+### İNCE GÜNDE TEKRAR DENEME ARZ GETİRMEZ — İNCE BANT TABANI (2026-11-30)
+30 Kasım'da 09:10 koşusu 7 haber üretti (taze havuz 17 → taban 8), başarısız
+sayıldı; 10:05 koşusu da 7 haber üretti, gün yine "başarısız" kaldı. İkinci
+koşu Kontrol 2 yüzünden AYNI ham dosyayı kullanır — arz değişmez, yalnızca
+LLM yeniden zar atar. ÖLÇÜLDÜ (kayıtlı dört tekrar deneme, aday sayısı iki
+koşuda birebir aynı): 09-14 3→4, 09-28 3→5, 11-23 6→6, 11-30 7→7. Kazanç
+0-2 haber, bedel tam bir koşu. Son 30 günün yayımlanmış raporlarında taze
+havuzu 11-20 olan günlerin verimi (haber/taze) 0,41-0,77.
+ÇARE: `REPORT_INCE_HAVUZ` (20) / `REPORT_INCE_RATIO` (0,35) — taze 11-20
+bandında oran 0,45 → 0,35. 11-23 ve 11-30 artık geçer; 09-28'in 3 haberi
+(taze 16, verim 0,19) geçmez, yani gerçek zayıflık yeniden denemeyi hâlâ
+tetikler. Taze > 20 olan normal günler DEĞİŞMEDİ (0,45), kıtlık kuralı
+(≤10 → 3) aynen geçerli. Regresyon: `tests/test_file_operations.py`
+(`test_ince_gun_tekrar_denemesi_olmaz`, `test_ince_bant_normal_gunu_etkilemez`).
+NOT: `test_mukerrer_golden::test_taban_cizgisinin_altina_dusulmez` bu
+değişiklikten ÖNCE de düşüyor (dört-değerli 31 < 32); 24 Kasım'da geçiyordu,
+sözlüğü kuran güncel geçmişin kaymasıyla ilgili — ayrı incelenmeli.

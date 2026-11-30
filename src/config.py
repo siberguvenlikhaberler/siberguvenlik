@@ -1794,6 +1794,26 @@ REPORT_FLOOR_MIN = 3
 #   09-14  taze  9 → taban 3, rapor 3 → geçer (ikinci koşu hiç olmaz)
 #   07-27  taze 12 → eşik dışı, taban 5, rapor 12 → geçer
 REPORT_KITLIK_HAVUZ = 10
+
+# İNCE GÜN BANDI — taze havuz KITLIK eşiğinin üstünde ama bu değere kadar
+# (11-20) ise oran REPORT_INCE_RATIO'ya iner. Normal günler (taze > 20)
+# ESKİSİ GİBİ 0,45 ile değerlendirilir.
+#
+# NEDEN (ölçüm, 2026-11-30): taban altı kalan rapor ertesi slotta yeniden
+# üretiliyor, ama ikinci koşu Kontrol 2 yüzünden AYNI ham dosyayı kullanıyor
+# — yeni arz GELMİYOR, yalnızca LLM yeniden zar atıyor. Kayıtlı dört tekrar
+# denemede (aday sayısı iki koşuda da birebir aynı): 09-14 3→4, 09-28 3→5,
+# 11-23 6→6, 11-30 7→7; kazanç 0-2 haber, bedel her seferinde tam bir koşu
+# (09-14'te üçüncü manşet 91'den 86'ya da düştü). 11-30'da ikinci koşu da
+# tabana takıldı ve gün "başarısız" kaldı.
+# Son 30 günün yayımlanmış raporlarında taze havuz 11-20 olan günlerin verimi
+# (haber/taze) 0,41-0,77; 0,35 bu aralığın altında kalır, yani gerçek bir
+# arıza (verim < 0,35) hâlâ yeniden denemeyi tetikler.
+#   11-23  taze 16 → taban 7 → 6  (eski: KALIR, yeni: geçer)
+#   11-30  taze 17 → taban 8 → 6  (eski: KALIR, yeni: geçer)
+#   09-28  taze 16 → taban 7 → 6  (3 haber: yeni kuralda da KALIR)
+REPORT_INCE_HAVUZ = 20
+REPORT_INCE_RATIO = 0.35
 CONTENT_SELECTORS = {
     # ── Ölçülerek eklendi (Actions "Selector Keşfi", run 30460228760) ─────
     # Microsoft Security: genel fallback zinciri (article→main→content-div) bu

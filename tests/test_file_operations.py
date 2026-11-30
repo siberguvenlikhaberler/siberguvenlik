@@ -363,9 +363,26 @@ class TestGoreliTaban:
             assert _hesapla_taban(taze) == REPORT_FLOOR
 
     def test_ince_gunde_taban_iner(self):
-        """Gerçek ölçüm: 07-27 taze 12 → 5 (kıtlık eşiğinin üstü)."""
+        """Taze 11-20 İNCE GÜN bandıdır (REPORT_INCE_RATIO 0,35, 2026-11-30).
+        07-27 taze 12 → 4 (eskiden 5; o gün 12 haberle zaten geçiyordu)."""
         from main import _hesapla_taban
-        assert _hesapla_taban(12) == 5
+        assert _hesapla_taban(12) == 4
+
+    def test_ince_gun_tekrar_denemesi_olmaz(self):
+        """ÖLÇÜLDÜ (2026-11-30): ikinci koşu AYNI ham dosyayı kullanır, arz
+        değişmez. 11-23 (taze 16, 6 haber) ve 11-30 (taze 17, 7 haber) tabana
+        takılıp boşuna tam bir koşu harcamıştı; ikinci koşu haber sayısını
+        artırmadı. Artık ikisi de geçer. 09-28'in 3 haberi (taze 16) geçmez:
+        verim 0,19 gerçek bir zayıflıktır."""
+        from main import _rapor_basarili
+        assert _rapor_basarili(self._rapor(6, taze=16)) is True
+        assert _rapor_basarili(self._rapor(7, taze=17)) is True
+        assert _rapor_basarili(self._rapor(3, taze=16)) is False
+
+    def test_ince_bant_normal_gunu_etkilemez(self):
+        from main import _hesapla_taban, REPORT_INCE_HAVUZ
+        assert _hesapla_taban(REPORT_INCE_HAVUZ + 1) == 9   # 0,45 × 21
+        assert _hesapla_taban(REPORT_INCE_HAVUZ) == 7       # 0,35 × 20
 
     def test_kitlik_gununde_kritik3_yeterli(self):
         """Taze havuz kıtlık eşiğinin altındaysa taban 3'e sabitlenir:
@@ -378,7 +395,7 @@ class TestGoreliTaban:
         assert _hesapla_taban(9) == 3            # 08-03 ve 09-14
         assert _hesapla_taban(REPORT_KITLIK_HAVUZ) == REPORT_FLOOR_MIN
         # Eşiğin hemen üstünde oran yeniden devrede
-        assert _hesapla_taban(REPORT_KITLIK_HAVUZ + 1) == 5
+        assert _hesapla_taban(REPORT_KITLIK_HAVUZ + 1) == 4   # ince bant
 
     def test_mutlak_alt_sinir(self):
         """Arz ne kadar küçük olursa olsun taban FLOOR_MIN'in altına inmez;
