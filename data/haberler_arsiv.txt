@@ -65956,3 +65956,89 @@ Siber saldırganların 2026 yılının başlarında ABD Hava Kuvvetleri'nin Clou
 
 ────────────────────────────────────────────────────────────────────────────────
 
+
+================================================================================
+📅 30 NOVEMBER 2026 - EN ÖNEMLİ HABERLER (SEÇİLMİŞ)
+================================================================================
+
+[ 1] ABD Sağlık Ve Hukuk Kurumlarını Hedefleyen Grubun İfşası
+─────────────────────────────────────────────────────────
+Hunt.io araştırmacıları, ABD'deki hastaneleri, hukuk firmalarını ve federal kurumları hedef alan Çince konuşan bir siber suç grubuna ait üç açık dizin tespit etmiştir. UTC+7 zaman diliminde faaliyet gösteren grubun, büyük bir ABD hastane sisteminden 8.460 e-posta adresi ve 3.570 kimlik doğrulama kaydı sızdırdığı belirlenmiştir. Ayrıca 54 çocuk hastanesine ait veriler toplanmış ve bir üreticinin Azure bulut depolama alanındaki 155.568 nesne ismi ifşa edilmiştir. SBA, NSF ve HRSA gibi federal ajansların yanı sıra Simpson Thacher & Bartlett gibi hukuk firmaları da taranmıştır. Teknik incelemelerde Citrix (CVE-2019-19781), FortiGate ve Exchange zafiyetlerinden yararlanıldığı, Apollo saldırı çerçevesi ve Mythic kontrol panelinin kullanıldığı saptanmıştır. Grup, klinik araştırma platformu REDCap sunucularını hedeflemiş; İsviçre'deki bir vergi dairesi ve Bangladeş'teki bir üniversitede de aktif siber faaliyetler yürütmüştür.
+(XXXXXXX, AÇIK -securityaffairs.com, 30.11.2026)
+» url=https://securityaffairs.com/204278/cyber-crime/open-directories-expose-a-crew-targeting-us-hospitals-and-law-firms.html
+» manset=evet | kategori=stratejik_kurum_saldirisi | puan=86
+» sonradan | kategori=stratejik_kurum_saldirisi | onem=76 | eksen=17/25/17/17 | rubrik=v2
+» varlik | sektor=egitim,kamu,saglik | hedef=ABD,Çin,İsviçre
+» teknik | cve=CVE-2019-19781 | urun=Citrix,Fortinet
+» kurban | ad=ABD Hastaneleri | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 2] PHP Kod Karartma Araçlarında Gizli Arka Kapı Tespiti
+─────────────────────────────────────────────────────────
+Siber güvenlik araştırmacıları, özellikle DNSBunker.org'dan Patrick Scholing, obfuscator[.]tools adlı çevrimiçi PHP kod karartma platformunun oluşturulan kodlara gizlice arka kapı yerleştirdiğini saptamıştır. SANS.edu'dan Johannes B. Ullrich tarafından detaylandırılan analizde, "Legacy STT" yöntemiyle karartılan kodların base64 ve gzip kombinasyonuyla gizlenen, eval ve gzinflate fonksiyonlarını kullanan ek satırlar içerdiği belirlenmiştir. Bu zararlı kodlar, etkilenen web sayfasının tam adresini POST yöntemiyle https://siyahi.top/ghost/ adresine iletmektedir. Ayrıca, "mrz" URL parametresiyle tetiklenen bir mekanizma, "file" parametresi üzerinden dış sunuculardan dosya çekilmesine ve sunucuya mrz.php adıyla kaydedilmesine olanak tanıyarak saldırganlara sunucu üzerinde tam yetkili erişim ve kontrol imkanı sağlamaktadır. Orijinal kodun işlevini sürdürmesi sayesinde fark edilmesi zorlaşan bu saldırıda kullanılan siyahi.top alan adının, paravan bir inşaat firması görünümünde olduğu ve komuta kontrol merkezi olarak yapılandırıldığı bildirilmiştir.
+(XXXXXXX, AÇIK -isc.sans.edu, 29.11.2026)
+» url=https://isc.sans.edu/diary/rss/33556
+» manset=evet | kategori=tedarik_zinciri | puan=71
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 3] easyDNS Veri İhlalinde Müşteri Bilgilerinin Çalınması
+─────────────────────────────────────────────────────────
+Kanada merkezli alan adı kayıt kuruluşu easyDNS, 25 Kasım 2026 tarihinde bir iç izleme sistemi üzerinden gerçekleştirilen siber saldırı sonucunda yaklaşık 100.000 aktif kullanıcısının verilerinin ve AWS anahtarlarının çalındığını duyurmuştur. Şirket CEO'su Mark E. Jeftovic, ihlalin müşterilerin BYOK anahtarlarının yetkisiz kullanımını bildirmesiyle tespit edildiğini açıklamıştır. Saldırganlar, yönetim özelliklerini kullanarak sunucularda komut çalıştırmış, müşteri veritabanı tablolarını kopyalamış ve easyRoute53 entegrasyonu için saklanan AWS API anahtarlarına erişmiştir. İfşa olan veriler arasında isimler, iletişim bilgileri ve sınırlı fatura verilerinin yanı sıra 14.780 alan adına bağlı 28.941 easyMail kutusuna ait tuzlanmamış SHA256 şifre özetleri ile 6.413 eski SMTP şifresi bulunmaktadır. Şirket, tüm müşteriler için kontrol paneli şifre sıfırlamasını zorunlu kılmış ve AWS anahtarlarının acilen değiştirilmesi gerektiğini bildirmiştir.
+(XXXXXXX, AÇIK -bleepingcomputer.com, 30.11.2026)
+» url=https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/
+» manset=evet | kategori=veri_ihlali | puan=62
+» sonradan | kategori=veri_ihlali | onem=50 | eksen=8/17/8/17 | rubrik=v2
+» varlik | hedef=Kanada
+» kurban | ad=easyDNS | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 4] CISA'nın Bilinen İstismar Edilen Zafiyetler Kataloğunu Güncellemesi
+─────────────────────────────────────────────────────────
+ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA), N-able MailAssure ve Project MONAI ürünlerindeki kritik güvenlik açıklarını Bilinen İstismar Edilen Zafiyetler (KEV) kataloğuna eklemiştir. Project MONAI'deki CVE-2026-133968 kodlu zafiyetin, Çin bağlantılı bir tehdit aktörü tarafından otonom yapay zeka ajanları kullanılarak istismar edildiği ve üniversite ağlarına sızmak için kullanıldığı bildirilmiştir. N-able MailAssure tarafındaki CVE-2026-134624 kodlu sunucu tarafı istek sahteciliği (SSRF) açığının ise bir siber saldırı soruşturması sırasında tespit edildiği açıklanmıştır. CISA, federal kurumlara bu açıkların giderilmesi için 26 Kasım tarihine kadar süre tanımıştır. Uzmanlar, yapay zeka destekli araçların sıfırıncı gün açıklarını keşfetme ve kullanma kapasitesinin arttığına dikkat çekmiştir. Özel kuruluşlara da altyapılarını korumak adına ilgili yamaları ivedilikle uygulamaları ve katalogdaki güncellemeleri takip etmeleri yönünde tavsiyede bulunulmuştur. Söz konusu açıkların tam yetkiyle kod yürütülmesine olanak tanıdığı bilgisi verilmiştir.
+(XXXXXXX, AÇIK -securityaffairs.com, 29.11.2026)
+» url=https://securityaffairs.com/203882/hacking/u-s-cisa-adds-n-able-mailassure-and-project-monai-flaws-to-its-known-exploited-vulnerabilities-catalog.html
+» manset=hayir | kategori=zafiyet_aktif_apt | puan=78
+» sonradan | kategori=zafiyet_aktif_apt | onem=59 | eksen=17/17/8/17 | rubrik=v2
+» varlik | sektor=egitim,kamu | hedef=ABD | aktor_ulke=Çin
+» teknik | cve=CVE-2026-133968,CVE-2026-134624 | istismar=aktif
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 5] New Balance Japan'da Müşteri Kayıtlarının İfşa Olması
+─────────────────────────────────────────────────────────
+New Balance Japan, üçüncü taraf bir hizmet sağlayıcısında meydana gelen siber güvenlik ihlali sonucunda çevrimiçi mağazasındaki 3,74 milyon müşteri kaydının sızdırıldığını duyurmuştur. İhlalin, Japon yazılım şirketi PLAID tarafından sunulan KARTE adlı müşteri analitiği platformuna yönelik yetkisiz erişimden kaynaklandığı belirtilmiştir. İfşa olan veriler arasında satın alınan ürün isimleri ve 120.000 adet özetlenmiş e-posta adresinin bulunduğu bildirilmiştir. Şirket; tam isimlerin, telefon numaralarının, kredi kartı bilgilerinin ve hesap şifrelerinin sızıntı kapsamında yer almadığını açıklamıştır. KARTE platformundaki bu ihlalin Japonya genelinde ZOZO, DHC ve Sumitomo Mitsui Banking Corp. dahil 570 şirketi etkilediği kaydedilmiştir. Küresel satışları 9,2 milyar doları aşan New Balance'ın Japonya iştiraki, etkilenen müşterilere doğrudan bilgilendirme yapılacağını ve şüpheli iletişimlere karşı dikkatli olunması gerektiğini ifade etmiştir.
+(XXXXXXX, AÇIK -bleepingcomputer.com, 29.11.2026)
+» url=https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/
+» manset=hayir | kategori=veri_ihlali | puan=69
+» sonradan | kategori=veri_ihlali | onem=49 | eksen=25/8/8/8 | rubrik=v2
+» varlik | sektor=teknoloji | hedef=Japonya
+» olcek | etkilenen=3740000
+» kurban | ad=New Balance Japonya | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 6] Erlang/OTP TLS İstemcisinde Kritik Güvenlik Açığı Tespit Edilmesi
+─────────────────────────────────────────────────────────
+Erlang/Open Telecom Platform (OTP) TLS istemci uygulamasında, saldırganların sunucu kimliğine bürünmesine ve trafiği izlemesine olanak tanıyan kritik bir güvenlik açığı bildirilmiştir. CVE-2026-124286 koduyla takip edilen ve 9.1 ciddiyet puanı alan bu hatanın, TLS 1.2 el sıkışması sırasında kimlik doğrulama kontrollerinin atlanmasına neden olduğu belirtilmiştir. Güvenlik araştırmacısı Philip Calvin tarafından tespit edilen açığın, kötü niyetli bir sunucunun dijital sertifika göndermeden bağlantıyı doğrulanmış gibi kabul ettirmesine imkan tanıdığı ifade edilmiştir. Bu durumun, aradaki adam saldırılarıyla şifreli verilerin okunmasına ve değiştirilmesine yol açabileceği kaydedilmiştir. Geliştiriciler; sorunun giderilmesi için 29.0.3 ve 28.5.0.9 gibi güncel sürümlere geçilmesini veya yalnızca TLS 1.3 protokolünün kullanılmasını önermiştir. Geçmişte CVE-2025-32433 gibi benzer Erlang açıklarının sağlık ve teknoloji sektörlerini hedef alan saldırılarda kullanıldığı hatırlatılmıştır.
+(XXXXXXX, AÇIK -thehackernews.com, 30.11.2026)
+» url=https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html
+» manset=hayir | kategori=zafiyet_rutin | puan=58
+» sonradan | kategori=zafiyet_rutin | onem=42 | eksen=17/17/8/0 | rubrik=v2
+» varlik | sektor=teknoloji
+» teknik | cve=CVE-2025-32433,CVE-2026-124286
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 7] Godfather Tech Zararlı Yazılımının Bankaları Hedef Alması
+─────────────────────────────────────────────────────────
+Siber güvenlik araştırmacıları, 56 ülkede 182 bankayı ve 38 kripto platformunu hedef alan Godfather Tech adlı yeni bir Android bankacılık zararlı yazılımını ortaya çıkarmıştır. CloudSEK tarafından analiz edilen yazılımın, kurbanların finansal durumunu analiz etmek ve varlıklı hedefleri belirlemek için yapay zeka destekli profil oluşturma özellikleri kullandığı belirtilmiştir. Zararlı yazılımın ekran görüntüsü alma, kimlik bilgilerini çalma, iki faktörlü doğrulama kodlarını ele geçirme ve bankaların yüz tanıma kontrollerini aşmak için video kaydetme yeteneklerine sahip olduğu ifade edilmiştir. Flying Eagle adlı bir uygulama oluşturma çerçevesi üzerine inşa edilen bu aracın, Telegram üzerinden ticari bir ürün olarak pazarlandığı kaydedilmiştir. Yazılımın özellikle Çin, ABD ve İngiltere merkezli finansal kuruluşları hedef aldığı ve kurbanları aldatmak için resmi devlet hizmetleri veya popüler uygulamaların taklit edildiği bildirilmiştir.
+(XXXXXXX, AÇIK -thehackernews.com, 30.11.2026)
+» url=https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html
+» manset=hayir | kategori=phishing_sosyal_muhendislik | puan=58
+» varlik | sektor=finans | hedef=ABD,Birleşik Krallık,Çin
+
+────────────────────────────────────────────────────────────────────────────────
+

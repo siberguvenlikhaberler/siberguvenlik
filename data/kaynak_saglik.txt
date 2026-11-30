@@ -1,35 +1,36 @@
-# KAYNAK SAĞLIK RAPORU — 2026-11-29 12:04
-# aktif=36  üretiyor=5  boş(200/0)=0  hata/timeout=2
-# çıkarım : 183/186 haberin tam metni çıktı (%98)
-# dedup   : 7/183 haber filtreleri geçti (%4)
-# 🚨 DEDUP SIFIR (6) [metin var, filtreler eliyor]: ANSSI (CERT-FR), The Register, Help Net Security, CSO Online, The Record, The Cyber Express
+# KAYNAK SAĞLIK RAPORU — 2026-11-30 12:04
+# aktif=36  üretiyor=10  boş(200/0)=0  hata/timeout=1
+# çıkarım : 185/189 haberin tam metni çıktı (%98)
+# dedup   : 23/185 haber filtreleri geçti (%12)
+# 🚨 DEDUP SIFIR (4) [metin var, filtreler eliyor]: ANSSI (CERT-FR), The Register, The Record, The Cyber Express
 # KAYNAK                      HAM  KALAN  METİN  HAVUZ  DURUM
+Security Affairs             10     36     36      8  OK
+Help Net Security             9      9      9      4  OK
 BleepingComputer             15     15     15      3  OK
-Security Affairs             10     10     10      1  OK
+The Hacker News              39     13     13      2  OK
 SecurityWeek                 10     10     10      1  OK
-Dark Reading                 40      8      8      1  OK
-Bellingcat                   10      1      1      1  OK
-ANSSI (CERT-FR)              40     39     39      0  🚨 DEDUP SIFIR (OK)
-The Hacker News              39     20     20      0  ↩️  ZATEN RAPORLANMIŞ (OK)
-The Register                 40     13     13      0  🚨 DEDUP SIFIR (OK)
-Help Net Security            10     10     10      0  🚨 DEDUP SIFIR (OK)
-Industrial Cyber              9      9      9      0  ↩️  ZATEN RAPORLANMIŞ (OK)
-CSO Online                   20      7      7      0  🚨 DEDUP SIFIR (OK)
-The Record                    5      5      5      0  🚨 DEDUP SIFIR (OK)
+CSO Online                   20      5      5      1  OK
+Microsoft Security           10      3      3      1  OK
+SANS ISC                      6      5      2      1  OK
+Schneier on Security         10      2      2      1  OK
+Cyberscoop                   10      1      1      1  OK
+ANSSI (CERT-FR)              40     34     34      0  🚨 DEDUP SIFIR (OK)
+The Register                 40      9      9      0  🚨 DEDUP SIFIR (OK)
+TechCrunch Security          20      9      9      0  ↩️  ZATEN RAPORLANMIŞ (OK)
+Industrial Cyber              9      7      7      0  ↩️  ZATEN RAPORLANMIŞ (OK)
 Citizen Lab                  10      5      4      0  ↩️  ZATEN RAPORLANMIŞ (OK)
-TechCrunch Security          20      4      4      0  ↩️  ZATEN RAPORLANMIŞ (OK)
-The Cyber Express            10      4      4      0  🚨 DEDUP SIFIR (OK)
-Recorded Future              40      3      3      0  ↩️  ZATEN RAPORLANMIŞ (OK)
+The Record                    5      4      4      0  🚨 DEDUP SIFIR (OK)
 Talos Intelligence           15      3      3      0  ↩️  ZATEN RAPORLANMIŞ (OK)
 Unit 42                      15      3      3      0  ↩️  ZATEN RAPORLANMIŞ (OK)
 CrowdStrike                  10      3      3      0  ↩️  ZATEN RAPORLANMIŞ (OK)
-BSI                          40      2      2      0  ↩️  ZATEN RAPORLANMIŞ (OK)
-Graham Cluley                20      2      2      0  ↩️  ZATEN RAPORLANMIŞ (OK)
+Dark Reading                 40      2      2      0  ↩️  ZATEN RAPORLANMIŞ (OK)
+Recorded Future              40      2      2      0  ↩️  ZATEN RAPORLANMIŞ (OK)
 NCSC UK                      20      2      2      0  ↩️  ZATEN RAPORLANMIŞ (OK)
-Microsoft Security           10      2      2      0  ↩️  ZATEN RAPORLANMIŞ (OK)
 Securelist (Kaspersky)       10      2      2      0  ↩️  ZATEN RAPORLANMIŞ (OK)
-Schneier on Security         10      3      1      0  ↩️  ZATEN RAPORLANMIŞ (OK)
-Cyberscoop                   10      1      1      0  ↩️  ZATEN RAPORLANMIŞ (OK)
+The Cyber Express            10      2      2      0  🚨 DEDUP SIFIR (OK)
+BSI                          40      1      1      0  ↩️  ZATEN RAPORLANMIŞ (OK)
+Graham Cluley                20      1      1      0  ↩️  ZATEN RAPORLANMIŞ (OK)
+Bellingcat                   10      1      1      0  ↩️  ZATEN RAPORLANMIŞ (OK)
 IranWire                     40      0      -      0  OK
 NIST                         40      0      -      0  OK
 Mandiant (Google Cloud)      20      0      -      0  OK
@@ -39,4 +40,3 @@ Proofpoint Threat Insight    10      0      -      0  OK
 SentinelOne Labs             10      0      -      0  OK
 The DFIR Report              10      0      -      0  OK
 Infoblox Blog                 0      0      -      0  HATA: HTTP 404
-SANS ISC                      0      0      -      0  HATA: syntax error: line 1, column 0
