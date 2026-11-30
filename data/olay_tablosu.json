@@ -1,7 +1,7 @@
 {
  "olcum_tarihi": "2026-11-30",
  "kayit": 6454,
- "olay": 5762,
+ "olay": 5763,
  "olaylar": [
   {
    "id": "O-2026-08-27-9348881e",
@@ -22293,8 +22293,8 @@
    ]
   },
   {
-   "id": "O-2026-11-30-a3ed9088",
-   "baslik": "ABD Sağlık Ve Hukuk Kurumlarını Hedefleyen Grubun İfşası",
+   "id": "O-2026-11-30-3571b0ba",
+   "baslik": "ABD Sağlık ve Hukuk Kurumlarını Hedefleyen Grubun İfşası",
    "kategori": "stratejik_kurum_saldirisi",
    "anlati": true,
    "onem": 76,
@@ -22309,26 +22309,23 @@
    "gun_sayisi": 1,
    "kayit_sayisi": 1,
    "sektor": [
-    "egitim",
     "kamu",
     "saglik"
    ],
    "hedef_ulke": [
     "ABD",
-    "Çin",
-    "İsviçre"
+    "Çin"
    ],
    "aktor_ulke": [],
    "aktor": [],
    "kurban": [
     "ABD Hastaneleri"
    ],
-   "cve": [
-    "CVE-2019-19781"
-   ],
+   "cve": [],
    "urun": [
     "Citrix",
-    "Fortinet"
+    "Fortinet",
+    "Microsoft"
    ],
    "istismar": null,
    "olcek": {},
@@ -65605,55 +65602,6 @@
    ]
   },
   {
-   "id": "O-2026-11-26-bda8d4dd",
-   "baslik": "CISA'nın Bilinen İstismar Edilen Zafiyetler Kataloğunu Güncellemesi",
-   "kategori": "zafiyet_aktif_apt",
-   "anlati": true,
-   "onem": 59,
-   "eksen": [
-    17,
-    17,
-    8,
-    17
-   ],
-   "ilk_gun": "2026-11-26",
-   "son_gun": "2026-11-30",
-   "gun_sayisi": 2,
-   "kayit_sayisi": 2,
-   "sektor": [
-    "kamu",
-    "perakende",
-    "egitim"
-   ],
-   "hedef_ulke": [
-    "ABD"
-   ],
-   "aktor_ulke": [
-    "Çin"
-   ],
-   "aktor": [],
-   "kurban": [],
-   "cve": [
-    "CVE-2023-25914",
-    "CVE-2023-25915",
-    "CVE-2026-103406",
-    "CVE-2026-133968",
-    "CVE-2026-134624"
-   ],
-   "urun": [
-    "Juniper"
-   ],
-   "istismar": "aktif",
-   "olcek": {},
-   "kaynaklar": [
-    "securityaffairs.com"
-   ],
-   "kayitlar": [
-    "2026-11-26|24",
-    "2026-11-30|4"
-   ]
-  },
-  {
    "id": "O-2026-06-22-dae7a09b",
    "baslik": "Apple A12 ve A13 İşlemcilerde usbliter8 Donanım Açığının Keşfedilmesi",
    "kategori": "zafiyet_rutin",
@@ -70069,6 +70017,48 @@
    ],
    "kayitlar": [
     "2026-11-28|8"
+   ]
+  },
+  {
+   "id": "O-2026-11-30-8422fb9c",
+   "baslik": "CISA'nın Bilinen İstismar Edilen Zafiyetler Kataloğuna Açıklar Eklemesi",
+   "kategori": "zafiyet_aktif_apt",
+   "anlati": true,
+   "onem": 59,
+   "eksen": [
+    17,
+    17,
+    17,
+    8
+   ],
+   "ilk_gun": "2026-11-30",
+   "son_gun": "2026-11-30",
+   "gun_sayisi": 1,
+   "kayit_sayisi": 1,
+   "sektor": [
+    "egitim",
+    "kamu"
+   ],
+   "hedef_ulke": [
+    "ABD"
+   ],
+   "aktor_ulke": [
+    "Çin"
+   ],
+   "aktor": [],
+   "kurban": [],
+   "cve": [
+    "CVE-2026-133968",
+    "CVE-2026-134624"
+   ],
+   "urun": [],
+   "istismar": "aktif",
+   "olcek": {},
+   "kaynaklar": [
+    "securityaffairs.com"
+   ],
+   "kayitlar": [
+    "2026-11-30|5"
    ]
   },
   {
@@ -86332,6 +86322,46 @@
    ],
    "kayitlar": [
     "2026-11-19|26"
+   ]
+  },
+  {
+   "id": "O-2026-11-30-30f2119b",
+   "baslik": "New Balance Japan Müşteri Verilerinin Üçüncü Tarafça Sızdırılması",
+   "kategori": "tedarik_zinciri",
+   "anlati": true,
+   "onem": 58,
+   "eksen": [
+    25,
+    8,
+    17,
+    8
+   ],
+   "ilk_gun": "2026-11-30",
+   "son_gun": "2026-11-30",
+   "gun_sayisi": 1,
+   "kayit_sayisi": 1,
+   "sektor": [
+    "finans"
+   ],
+   "hedef_ulke": [
+    "Japonya"
+   ],
+   "aktor_ulke": [],
+   "aktor": [],
+   "kurban": [
+    "New Balance Japonya"
+   ],
+   "cve": [],
+   "urun": [],
+   "istismar": null,
+   "olcek": {
+    "etkilenen": "3740000"
+   },
+   "kaynaklar": [
+    "bleepingcomputer.com"
+   ],
+   "kayitlar": [
+    "2026-11-30|2"
    ]
   },
   {
@@ -103070,16 +103100,16 @@
    ]
   },
   {
-   "id": "O-2026-11-30-874a93a3",
-   "baslik": "easyDNS Veri İhlalinde Müşteri Bilgilerinin Çalınması",
+   "id": "O-2026-11-30-0a5165d9",
+   "baslik": "easyDNS Veri İhlalinde Müşteri Ve AWS Bilgilerinin Çalınması",
    "kategori": "veri_ihlali",
    "anlati": true,
    "onem": 50,
    "eksen": [
     8,
     17,
-    8,
-    17
+    17,
+    8
    ],
    "ilk_gun": "2026-11-30",
    "son_gun": "2026-11-30",
@@ -103102,7 +103132,7 @@
     "bleepingcomputer.com"
    ],
    "kayitlar": [
-    "2026-11-30|3"
+    "2026-11-30|6"
    ]
   },
   {
@@ -110235,6 +110265,38 @@
    ],
    "kayitlar": [
     "2026-11-20|10"
+   ]
+  },
+  {
+   "id": "O-2026-11-30-7f8446dc",
+   "baslik": "PHP Kod Karartma Aracında Arka Kapı Tespit Edilmesi",
+   "kategori": "tedarik_zinciri",
+   "anlati": true,
+   "onem": 50,
+   "eksen": [
+    8,
+    8,
+    17,
+    17
+   ],
+   "ilk_gun": "2026-11-30",
+   "son_gun": "2026-11-30",
+   "gun_sayisi": 1,
+   "kayit_sayisi": 1,
+   "sektor": [],
+   "hedef_ulke": [],
+   "aktor_ulke": [],
+   "aktor": [],
+   "kurban": [],
+   "cve": [],
+   "urun": [],
+   "istismar": null,
+   "olcek": {},
+   "kaynaklar": [
+    "isc.sans.edu"
+   ],
+   "kayitlar": [
+    "2026-11-30|3"
    ]
   },
   {
@@ -135189,46 +135251,6 @@
    ]
   },
   {
-   "id": "O-2026-11-30-359fc292",
-   "baslik": "New Balance Japan'da Müşteri Kayıtlarının İfşa Olması",
-   "kategori": "veri_ihlali",
-   "anlati": true,
-   "onem": 49,
-   "eksen": [
-    25,
-    8,
-    8,
-    8
-   ],
-   "ilk_gun": "2026-11-30",
-   "son_gun": "2026-11-30",
-   "gun_sayisi": 1,
-   "kayit_sayisi": 1,
-   "sektor": [
-    "teknoloji"
-   ],
-   "hedef_ulke": [
-    "Japonya"
-   ],
-   "aktor_ulke": [],
-   "aktor": [],
-   "kurban": [
-    "New Balance Japonya"
-   ],
-   "cve": [],
-   "urun": [],
-   "istismar": null,
-   "olcek": {
-    "etkilenen": "3740000"
-   },
-   "kaynaklar": [
-    "bleepingcomputer.com"
-   ],
-   "kayitlar": [
-    "2026-11-30|5"
-   ]
-  },
-  {
    "id": "O-2026-01-24-26c7a040",
    "baslik": "İngiltere’nin Yazılım Güvenliği İçin Birkaç Şirketi “Elçi” Olarak Görevlendirmesi",
    "kategori": "politika_hukuk",
@@ -138165,43 +138187,6 @@
    ],
    "kayitlar": [
     "2026-11-28|13"
-   ]
-  },
-  {
-   "id": "O-2026-11-30-e3d4a7eb",
-   "baslik": "Erlang/OTP TLS İstemcisinde Kritik Güvenlik Açığı Tespit Edilmesi",
-   "kategori": "zafiyet_rutin",
-   "anlati": true,
-   "onem": 42,
-   "eksen": [
-    17,
-    17,
-    8,
-    0
-   ],
-   "ilk_gun": "2026-11-30",
-   "son_gun": "2026-11-30",
-   "gun_sayisi": 1,
-   "kayit_sayisi": 1,
-   "sektor": [
-    "teknoloji"
-   ],
-   "hedef_ulke": [],
-   "aktor_ulke": [],
-   "aktor": [],
-   "kurban": [],
-   "cve": [
-    "CVE-2025-32433",
-    "CVE-2026-124286"
-   ],
-   "urun": [],
-   "istismar": null,
-   "olcek": {},
-   "kaynaklar": [
-    "thehackernews.com"
-   ],
-   "kayitlar": [
-    "2026-11-30|6"
    ]
   },
   {
@@ -176386,6 +176371,40 @@
    ]
   },
   {
+   "id": "O-2026-11-30-cd7ca422",
+   "baslik": "Erlang/OTP TLS İstemcisinde Kritik Kimlik Doğrulama Açığı Bulunması",
+   "kategori": "zafiyet_rutin",
+   "anlati": true,
+   "onem": 33,
+   "eksen": [
+    17,
+    8,
+    8,
+    0
+   ],
+   "ilk_gun": "2026-11-30",
+   "son_gun": "2026-11-30",
+   "gun_sayisi": 1,
+   "kayit_sayisi": 1,
+   "sektor": [],
+   "hedef_ulke": [],
+   "aktor_ulke": [],
+   "aktor": [],
+   "kurban": [],
+   "cve": [
+    "CVE-2026-124286"
+   ],
+   "urun": [],
+   "istismar": null,
+   "olcek": {},
+   "kaynaklar": [
+    "thehackernews.com"
+   ],
+   "kayitlar": [
+    "2026-11-30|7"
+   ]
+  },
+  {
    "id": "O-2026-09-18-88e5d720",
    "baslik": "InjectEave Yöntemiyle Kulaklıklardan Uzaktan Dinleme Yapılabilmesi",
    "kategori": "zafiyet_rutin",
@@ -197118,6 +197137,44 @@
    ]
   },
   {
+   "id": "O-2026-11-26-bda8d4dd",
+   "baslik": "CISA'nın İstismar Edilen Güvenlik Açıkları Kataloğunu Güncellemesi",
+   "kategori": null,
+   "anlati": true,
+   "onem": null,
+   "eksen": null,
+   "ilk_gun": "2026-11-26",
+   "son_gun": "2026-11-26",
+   "gun_sayisi": 1,
+   "kayit_sayisi": 1,
+   "sektor": [
+    "kamu",
+    "perakende"
+   ],
+   "hedef_ulke": [
+    "ABD"
+   ],
+   "aktor_ulke": [],
+   "aktor": [],
+   "kurban": [],
+   "cve": [
+    "CVE-2023-25914",
+    "CVE-2023-25915",
+    "CVE-2026-103406"
+   ],
+   "urun": [
+    "Juniper"
+   ],
+   "istismar": "aktif",
+   "olcek": {},
+   "kaynaklar": [
+    "securityaffairs.com"
+   ],
+   "kayitlar": [
+    "2026-11-26|24"
+   ]
+  },
+  {
    "id": "O-2026-11-27-e995272d",
    "baslik": "BSI'nın Saldırgan Yapay Zekâ Ajanlarının Siber Tehditleri Artırması",
    "kategori": null,
@@ -197268,35 +197325,8 @@
    ]
   },
   {
-   "id": "O-2026-11-30-87ab219c",
-   "baslik": "PHP Kod Karartma Araçlarında Gizli Arka Kapı Tespiti",
-   "kategori": null,
-   "anlati": true,
-   "onem": null,
-   "eksen": null,
-   "ilk_gun": "2026-11-30",
-   "son_gun": "2026-11-30",
-   "gun_sayisi": 1,
-   "kayit_sayisi": 1,
-   "sektor": [],
-   "hedef_ulke": [],
-   "aktor_ulke": [],
-   "aktor": [],
-   "kurban": [],
-   "cve": [],
-   "urun": [],
-   "istismar": null,
-   "olcek": {},
-   "kaynaklar": [
-    "isc.sans.edu"
-   ],
-   "kayitlar": [
-    "2026-11-30|2"
-   ]
-  },
-  {
-   "id": "O-2026-11-30-67d2cc03",
-   "baslik": "Godfather Tech Zararlı Yazılımının Bankaları Hedef Alması",
+   "id": "O-2026-11-30-74901204",
+   "baslik": "Android Bankacılık Zararlısı Godfather Tech'in Yapay Zeka Kullanması",
    "kategori": null,
    "anlati": true,
    "onem": null,
@@ -197306,14 +197336,13 @@
    "gun_sayisi": 1,
    "kayit_sayisi": 1,
    "sektor": [
-    "finans"
+    "finans",
+    "kripto"
    ],
-   "hedef_ulke": [
-    "ABD",
-    "Birleşik Krallık",
+   "hedef_ulke": [],
+   "aktor_ulke": [
     "Çin"
    ],
-   "aktor_ulke": [],
    "aktor": [],
    "kurban": [],
    "cve": [],
@@ -197324,7 +197353,7 @@
     "thehackernews.com"
    ],
    "kayitlar": [
-    "2026-11-30|7"
+    "2026-11-30|4"
    ]
   }
  ]
