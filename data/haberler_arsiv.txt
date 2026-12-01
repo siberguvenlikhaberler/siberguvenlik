@@ -66042,3 +66042,365 @@ Erlang/Open Telecom Platform (OTP) TLS istemci uygulamasında, saldırganların 
 
 ────────────────────────────────────────────────────────────────────────────────
 
+
+================================================================================
+📅 01 DECEMBER 2026 - EN ÖNEMLİ HABERLER (SEÇİLMİŞ)
+================================================================================
+
+[ 1] İran Bağlantılı Siber Tehdit Aktörünün Kritik Altyapıları Hedeflemesi
+─────────────────────────────────────────────────────────
+Palo Alto Networks Unit 42 birimi, TGR-STA-1128 (CyberAv3ngers) olarak tanımlanan İran bağlantılı grubun ABD ve Birleşik Krallık'taki su, atık su ve enerji sektörlerini hedef alan geniş kapsamlı siber operasyonlarını tespit etmiştir. Şubat 2025 ile Ağustos 2026 arasındaki 18 aylık süreçte evrimleşen grup, basit arayüz tahrifatından karmaşık güvenlik mantığı manipülasyonuna geçiş yapmıştır. İnternete açık programlanabilir mantık denetleyicilerini (PLC) hedef alan aktörün, Avrupa merkezli VPS sağlayıcıları üzerinden yapılandırılmış çok katmanlı bir altyapı kullandığı ve Rusça dil arayüzüne sahip Windows 7 Ultimate sistemleri üzerinden operasyon yürüttüğü belirlenmiştir.
+(XXXXXXX, AÇIK -unit42.paloaltonetworks.com, 01.12.2026)
+» url=https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/
+» manset=evet | kategori=nation_state_apt | puan=97
+» sonradan | kategori=nation_state_apt | onem=92 | eksen=25/25/25/17 | rubrik=v2
+» varlik | sektor=enerji,su | hedef=ABD,Birleşik Krallık,Rusya | aktor_ulke=İran | aktor=CyberAv3ngers
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 2] Gana Finans Sistemine Yönelik Siber Saldırıların Tespit Edilmesi
+─────────────────────────────────────────────────────────
+Gana Merkez Bankası, ülke genelinde onlarca bankayı ve dijital ödeme hizmetlerini etkileyen bir dizi siber saldırı gerçekleştiğini duyurmuştur. Fidelity Bank, GCB Bank ve Access Bank gibi kurumların bir hafta süren teknik kesintiler yaşadığı ve finansal ekosistemin bütünlüğünü korumak amacıyla acil durum önlemlerinin alındığı belirtilmiştir. Bank of Ghana, müşteri mevduatlarının tehlikede olmadığını ifade ederken, güvenlik soruşturmaları kapsamında mobil para işlemlerine günlük limitler getirildiği ve bazı internet bankacılığı uygulamalarının geçici olarak kapatıldığı bildirilmiştir. Devlet Başkanı John Dramani Mahama, siber güvenlik otoritesinin başkanlığında olayları araştırmak üzere bir görev gücü oluşturmuştur. İlgili otoritenin, kritik bilgi altyapılarının sürekli zafiyet yönetimi ve dolandırıcılık tespiti gibi temel güvenlik önlemlerini uygulamasını zorunlu kılan 2020 tarihli siber güvenlik yasasına uyumu sıkılaştıracağı kaydedilmiştir.
+(XXXXXXX, AÇIK -therecord.media, 30.11.2026)
+» url=https://therecord.media/ghana-cyberattack-financial-system
+» manset=evet | kategori=stratejik_kurum_saldirisi | puan=93
+» varlik | sektor=finans
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 3] Yapay Zeka Destekli React2Keys Kampanyasının Veri Hırsızlığı Yapması
+─────────────────────────────────────────────────────────
+CloudSEK araştırmacıları, 'React2Keys' adlı yapay zeka destekli siber saldırı kampanyasının 400 kuruluştaki 19.000 ana bilgisayardan 50.000'den fazla kimlik bilgisini çaldığını ortaya çıkarmıştır. Çin bağlantılı saldırganlar, React Server Components ve Next.js uygulamalarını etkileyen kritik React2Shell (CVE-2025-55182) zafiyetini istismar ederek kimlik doğrulaması olmaksızın uzaktan kod çalıştırmıştır. 9-19 Kasım tarihleri arasında gerçekleşen on günlük operasyonda, TLS sertifika kayıtları her üç dakikada bir taranarak yeni hedefler belirlenmiştir. Ele geçirilen 1,9 milyon satırlık sızdırma günlüğü; AWS, Azure ve Google Cloud erişim anahtarlarının yanı sıra OpenAI, Anthropic ve Gemini gibi yapay zeka platformlarına ait API anahtarlarını içermektedir. Saldırganlar, çalınan verileri OpenRouter ve Azure AI Foundry gibi araçlarla otomatik olarak doğrulamış, kalıcı erişim için sistemlere SSH anahtarları yerleştirmiştir.
+(XXXXXXX, AÇIK -bleepingcomputer.com, 30.11.2026)
+» url=https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/
+» manset=evet | kategori=zafiyet_aktif_apt | puan=97
+» varlik | sektor=ulastirma | aktor_ulke=Çin
+» teknik | cve=CVE-2025-55182
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 4] ThreatBook'un Kötüye Kullanılan CyberStrikeAI Aracını Yayından Kaldırması
+─────────────────────────────────────────────────────────
+Çin merkezli siber güvenlik şirketi ThreatBook, açık kaynaklı yapay zeka destekli sızma testi platformu CyberStrikeAI'nın siber saldırganlar tarafından otomatik saldırılar için kötüye kullanılması üzerine projeyi sonlandırdığını açıklamıştır. Aracın GitHub üzerindeki tüm resmi depolarının kalıcı olarak kaldırıldığı ve kullanıcıların güvenilir olmayan kopyalara karşı dikkatli olmaları gerektiği belirtilmiştir. İtalya ve İsviçre siber güvenlik ajansları, CyberStrikeAI ve benzeri otonom araçların, düşük seviyeli zafiyetleri karmaşık saldırı zincirlerine dönüştürerek gerçek zamanlı zararlı kod yazabildiği konusunda uyarıda bulunmuştur. Kaspersky ve Wiz tarafından yapılan analizlerde, söz konusu aracın eğitim sektörüne yönelik saldırılarda ve bulut altyapılarına sızma operasyonlarında komuta kontrol merkezi olarak kullanıldığı tespit edilmiştir. ThreatBook, aracın yalnızca doğrulanmış kurumsal müşterilere ticari versiyon olarak sunulacağını ve kötüye kullanım durumunda erişimin derhal iptal edileceğini bildirmiştir.
+(XXXXXXX, AÇIK -thehackernews.com, 30.11.2026)
+» url=https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html
+» manset=hayir | kategori=kolluk_operasyonu | puan=68
+» sonradan | kategori=kolluk_operasyonu | onem=67 | eksen=17/8/17/25 | rubrik=v2
+» varlik | hedef=İsviçre,İtalya | aktor_ulke=Çin
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 5] Kanada'nın İhracat Kontrol Sistemine Yapay Zeka Destekli Saldırı
+─────────────────────────────────────────────────────────
+Kanada hükümeti, yapay zeka destekli araçlar kullanan siber tehdit aktörlerinin federal ağlara sızdığını ve NEXCOL adlı ihracat kontrol sisteminde veri ihlali gerçekleştirdiğini açıklamıştır. Dışişleri Bakanı Anita Anand, 25 Kasım 2026 tarihinde tespit edilen yetkisiz faaliyetlerin ardından sistemin geçici olarak çevrimdışı bırakıldığını ve hizmetlerin 28 Kasım'da yeniden başlatıldığını belirtmiştir. Kanada Siber Güvenlik Merkezi, saldırganların yapay zeka kullanarak güvenlik açıklarını daha hızlı tespit ettiğini ve saldırı aşamalarını otomatize ettiğini kaydetmiştir. İhlalden etkilenen kullanıcı sayısı henüz netleşmemiş olsa da, hükümetin 19 Mayıs 2026'da yürürlüğe giren Siber Güvenlik Olay Yönetim Planı (CSEMP) kapsamında müdahale ettiği bildirilmiştir. Hükümet yetkilileri, güvenlik yamaları uygulanırken bazı kamu hizmetlerinin tedbir amaçlı geçici olarak durdurulabileceği ve soruşturmanın devam ettiği bilgisini paylaşmıştır.
+(XXXXXXX, AÇIK -thecyberexpress.com, 01.12.2026)
+» url=https://thecyberexpress.com/ai-enabled-cyberattacks-hit-canada/
+» manset=hayir | kategori=stratejik_kurum_saldirisi | puan=91
+» varlik | sektor=kamu | hedef=Kanada
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 6] GreedyRat Botnetinin Android TV Kutularını Ele Geçirmesi
+─────────────────────────────────────────────────────────
+QiAnXin bünyesindeki XLab araştırma ekibi, GreedyRat adlı botnetin ucuz Android TV kutularını ele geçirerek kullanıcıların internet bant genişliğini Pawns.app ve Honeygain gibi platformlar üzerinden sattığını açıklamıştır. Günlük 100.000'den fazla aktif düğüme sahip olduğu tahmin edilen botnetin, operatörüne ayda yaklaşık 500.000 RMB kazandırdığı ve toplamda 2 milyon RMB'den fazla gelir elde ettiği belirtilmiştir. Araştırmacılar, 9 Kasım tarihinde botnetin ana kontrol alan adını ele geçirerek operatörün kontrolünü geçici olarak kesmiştir. Ancak saldırganların, cihazların yazılım güncelleme kanalları üzerinden yeni zararlı yazılımlar göndererek kontrolü her an geri alabileceği konusunda uyarı yapılmıştır. Brezilya ve ABD'nin en çok etkilenen bölgeler arasında olduğu kaydedilirken, botnetin DDoS saldırıları düzenleme ve cihazları bulut telefon olarak kiralama yeteneklerine sahip olduğu bilgisi verilmiştir.
+(XXXXXXX, AÇIK -thehackernews.com, 30.11.2026)
+» url=https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html
+» manset=hayir | kategori=kolluk_operasyonu | puan=91
+» sonradan | kategori=kolluk_operasyonu | onem=75 | eksen=25/8/17/25 | rubrik=v2
+» varlik | hedef=ABD,Brezilya
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 7] FBI'ın Siber Savunma İçin Countershift Kampanyasını Başlatması
+─────────────────────────────────────────────────────────
+FBI, saldırganların bir organizasyona sızdıktan sonra ayrıcalıklı erişim elde etme süresinin üç saatin altına düşmesi üzerine Countershift adlı 90 günlük ulusal siber savunma kampanyasını başlatmıştır. FBI Siber Şube Operasyon Direktörü Brett Leatherman, saldırganların otomasyon araçları, çalınan erişim anahtarları ve zehirli yazılım güncellemeleriyle hız kazandığını belirtmiştir. Kampanya kapsamında kurumların makine hızında savunma yapması, yapay zeka araçlarını güvenli kullanması ve uzaktan işe alım süreçlerinde kimlik doğrulamasına öncelik vermesi önerilmektedir. FBI, özellikle kritik hizmetlerin kesintiye uğramaması için acil durum müdahale yetkilerinin önceden belirlenmesi ve sistemlerin kurtarma öncesinde güvenli olduğundan emin olunması gerektiğini vurgulamıştır. Kuruluşların şüpheli durumları yerel FBI ofislerine veya ic3.gov adresi üzerinden bildirmeleri talep edilmiş ve kampanyanın altı temel tehdit değişimine odaklandığı bilgisi verilmiştir.
+(XXXXXXX, AÇIK -thecyberexpress.com, 01.12.2026)
+» url=https://thecyberexpress.com/fbi-countershift-6-ways-to-defend/
+» manset=hayir | kategori=politika_hukuk | puan=89
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 8] Kazakistan'daki Eğitim Platformu BilimClass'ın İkinci Kez Hedef Alınması
+─────────────────────────────────────────────────────────
+Kazakistan'da 2,5 milyon öğrenci ve 350.000 öğretmene hizmet veren eğitim platformu BilimClass, hafta sonu gerçekleşen bir siber saldırıyla iç servislerinden birinin ihlal edildiğini doğrulamıştır. Şirket tarafından yapılan açıklamada, saldırganların bir metin çeviri servisine erişerek ders adlarını "Goy'Sepiol tarafından hacklendi" ve "BilimClass'a güvenmeyin" şeklinde değiştirdiği belirtilmiştir. Kazakistan İçişleri Bakanlığı olayla ilgili cezai soruşturma başlatmış ve saldırıyla bağlantılı olduğundan şüphelenilen kişilerin kimliklerini tespit etmiştir. BilimClass, yapılan incelemeler sonucunda kullanıcı verilerinin çalındığına dair bir kanıt bulunmadığını ve sistemin teknik çalışmaların ardından yeniden faaliyete geçtiğini bildirmiştir. Bu olaydan iki gün önce platformda öğretmenlerin ödevlere erişimini engelleyen ve not çizelgelerini etkileyen büyük bir teknik aksaklık yaşandığı da ifade edilmiştir.
+(XXXXXXX, AÇIK -therecord.media, 30.11.2026)
+» url=https://therecord.media/kazakhstan-bilimclass-second-breach
+» manset=hayir | kategori=stratejik_kurum_saldirisi | puan=87
+» sonradan | kategori=stratejik_kurum_saldirisi | onem=68 | eksen=17/17/17/17 | rubrik=v2
+» varlik | sektor=egitim,kamu
+» kurban | ad=BilimClass | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 9] The Com Grubu Liderinin Hapis Cezasına Çarptırılması
+─────────────────────────────────────────────────────────
+Çocukları ve gençleri hedef alan çevrimiçi siber suç kolektifi The Com'un liderlerinden 20 yaşındaki Beau-Jack Mensforth, genç kızlara şantaj yaptığı gerekçesiyle 14,5 yıl hapis cezasına çarptırılmıştır. Kraliyet Savcılık Servisi, Mensforth'un gruptaki temel görevinin yeni liderler devşirmek ve onlara mağdurları nasıl istismar edeceklerini öğretmek olduğunu açıklamıştır. Mensforth'un el konulan telefonlarında, mağdurlara yönelik tehditler ve kendine zarar verme içerikli görüntüler dahil olmak üzere suç unsuru teşkil eden çok sayıda veri tespit edilmiştir. Grubun bir diğer üyesi Justin Swaddle'ın Ağustos ayında iki yıl hapis cezası aldığı, diğer iki liderin ise yargı süreçlerinin devam ettiği belirtilmiştir. Europol liderliğindeki Project Compass operasyonu kapsamında, söz konusu suç örgütüyle bağlantılı 179 şüphelinin tespit edildiği ve 30 tutuklamanın gerçekleştirildiği bilgisi verilmiştir.
+(XXXXXXX, AÇIK -bleepingcomputer.com, 30.11.2026)
+» url=https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/
+» manset=hayir | kategori=kolluk_operasyonu | puan=86
+» sonradan | kategori=kolluk_operasyonu | onem=84 | eksen=17/25/17/25 | rubrik=v2
+» varlik | sektor=kamu | aktor=The Com
+
+────────────────────────────────────────────────────────────────────────────────
+
+[10] ABD Bankalarını Hedef Alan Kimlik Avı Operatörünün Yakalanması
+─────────────────────────────────────────────────────────
+Siber güvenlik kuruluşu KELA, 170'ten fazla ABD bankası ve kredi birliğinin müşterilerini hedef alan kapsamlı bir kimlik avı kampanyasını ortaya çıkarmıştır. "I See You" olarak adlandırılan ve 818 alan adını kapsayan bu operasyonda, saldırganın kendi bilgisayarına bulaşan zararlı yazılımlar sayesinde kimliğinin tespit edildiği belirtilmiştir. Operatörün, bankaların giriş sayfalarını taklit eden hazır kimlik avı kitlerini kullandığı ve toplu mesajlaşma araçlarıyla kurbanları sahte sitelere yönlendirdiği ifade edilmiştir. KELA, operatörün bilgisayarında yapılan incelemelerde yaklaşık 3.750 e-posta adresinden oluşan hedef listeleri ve kimlik bilgilerini ele geçirmek için kullanılan araçların bulunduğunu kaydetmiştir. Elde edilen kanıtların ve operatörün muhtemel kimlik bilgilerinin kolluk kuvvetleriyle paylaşıldığı bildirilmiştir. Kampanyanın özellikle bölgesel ve yerel finans kurumlarını hedef aldığına dikkat çekilmiştir.
+(XXXXXXX, AÇIK -helpnetsecurity.com, 01.12.2026)
+» url=https://www.helpnetsecurity.com/2026/12/01/kela-u-s-banks-phishing-report/
+» manset=hayir | kategori=phishing_sosyal_muhendislik | puan=86
+» sonradan | kategori=phishing_sosyal_muhendislik | onem=76 | eksen=25/17/17/17 | rubrik=v2
+» varlik | sektor=finans | hedef=ABD
+
+────────────────────────────────────────────────────────────────────────────────
+
+[11] Sigorta Şirketi Pacific Blue Cross'un Siber Saldırıya Uğraması
+─────────────────────────────────────────────────────────
+Kanada merkezli sağlık ve seyahat sigortası sağlayıcısı Pacific Blue Cross, bazı sistemlerini etkileyen ve web sitesini çevrimdışı bırakan büyük bir siber saldırıyı incelediğini duyurmuştur. British Columbia eyaletinin en büyük sağlık yardımı sağlayıcısı olan kurum, yaklaşık 1,7 milyon kişiye hizmet vermekte olup olayın kapsamını belirlemek için dış uzmanlarla çalıştığını açıklamıştır. Şirket, saldırıyı kontrol altına almak için adımlar attığını ve hizmetleri güvenli bir şekilde geri yüklemeye çalıştığını belirtmiştir. Kesinti süresince üyelerden tazminat taleplerini ve makbuzlarını bekletmeleri istenirken, engellilik ödemelerinin devam edeceği bilgisi verilmiştir. Pacific Blue Cross, üyelerini kimlik bilgilerini çalmaya yönelik sahte mesajlara karşı uyararak, hiçbir koşulda telefon veya e-posta yoluyla şifre veya banka bilgisi talep etmeyeceğini vurgulamıştır. Olayın, Kanada'daki diğer büyük kuruluşları hedef alan saldırı dizisinin ardından gerçekleştiği kaydedilmiştir.
+(XXXXXXX, AÇIK -bleepingcomputer.com, 30.11.2026)
+» url=https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/
+» manset=hayir | kategori=stratejik_kurum_saldirisi | puan=85
+» sonradan | kategori=stratejik_kurum_saldirisi | onem=68 | eksen=17/17/17/17 | rubrik=v2
+» varlik | sektor=finans | hedef=Kanada
+» kurban | ad=Pacific Blue Cross | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[12] Azerbaycanlı Sivil Toplum Figürlerinin Yeni Casus Yazılımla Hedeflenmesi
+─────────────────────────────────────────────────────────
+Azerbaycanlı siyasi mahkumların eşleri ve Çekya merkezli Khazar Araştırma ve Analiz Merkezi üyeleri, kapsamlı gözetleme yeteneklerine sahip Protopterus adlı yeni bir Windows zararlı yazılımıyla hedef alınmıştır. Access Now liderliğindeki dijital özgürlük kuruluşları, saldırganların kendilerini Gazetecileri Koruma Komitesi ve Avrupa Demokrasi Vakfı temsilcisi olarak tanıtarak Facebook ve WhatsApp üzerinden temas kurduğunu bildirmiştir. Oltalama e-postalarındaki kötü amaçlı bağlantıların, kurbanları CARE International'ın ele geçirilmiş web sitesine yönlendirdiği ve cihazlara ekran görüntüsü alma, tuş vuruşlarını kaydetme ve ses kaydı yapabilen yazılımlar yüklediği tespit edilmiştir. Araştırmacılar, saldırı taktiklerinin Azerbaycan hükümeti adına çalışan aktörlerle benzerlik gösterdiğini ifade etmiştir. Operasyon kapsamında Cloudflare'in kötü amaçlı altyapının çökertilmesine yardımcı olduğu ve çok sayıda aktivistin dijital güvenliğinin ihlal edildiği kaydedilmiştir.
+(XXXXXXX, AÇIK -therecord.media, 01.12.2026)
+» url=https://therecord.media/azerbaijan-civil-society-windows-malware-spyware-capabilities
+» manset=hayir | kategori=nation_state_apt | puan=85
+» sonradan | kategori=nation_state_apt | onem=67 | eksen=8/17/25/17 | rubrik=v2
+» varlik | sektor=kamu,medya
+» kurban | ad=Access Now | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[13] Japonya'nın Kritik Altyapı Denetiminde ISA/IEC 62443 Standartlarını Kullanması
+─────────────────────────────────────────────────────────
+Japonya'nın Ekonomik Güvenlik Teşvik Yasası (ESPA), kritik altyapı hizmetlerinin siber güvenliğini güçlendirmek amacıyla ISA/IEC 62443 standartlar serisini teknik referans olarak benimsemiştir. ISA Global Siber Güvenlik İttifakı (ISAGCA) tarafından yayımlanan beyaz bültende, bu standartların endüstriyel otomasyon ve kontrol sistemlerinin (IACS) risk değerlendirmesi ve güvenli entegrasyonu için nasıl kullanılabileceği incelenmiştir. Belirlenen kritik altyapı operatörlerinin, önemli tesisleri devreye almadan veya bakım işlerini dış kaynaklara devretmeden önce ilgili bakanlığa plan sunmaları gerektiği belirtilmiştir. 2026 yılı itibarıyla elektrik, gaz, telekomünikasyon ve finans dahil olmak üzere 16 sektörün bu kapsamda olduğu ve Temmuz ayı itibarıyla 258 operatörün tescil edildiği bildirilmiştir. Standartların, yasal yükümlülüklerin siber güvenlik boyutunu desteklediği ancak resmi bildirimlerin veya bakanlık değerlendirmelerinin yerini almadığı ifade edilmiştir.
+(XXXXXXX, AÇIK -industrialcyber.co, 30.11.2026)
+» url=https://industrialcyber.co/threats-attacks/japans-economic-security-law-draws-on-isa-iec-62443-to-strengthen-cybersecurity-oversight-of-critical-infrastructure/
+» manset=hayir | kategori=politika_hukuk | puan=84
+» sonradan | kategori=politika_hukuk | onem=92 | eksen=17/25/25/25 | rubrik=v2
+» varlik | sektor=kamu,telekom | hedef=Japonya
+
+────────────────────────────────────────────────────────────────────────────────
+
+[14] TrojanPony Zararlı Yazılımının 400'den Fazla Yazılım Deposuna Bulaşması
+─────────────────────────────────────────────────────────
+Siber tehdit aktörlerinin, yapay zeka kodlama asistanlarını ve geliştirici depolarını hedef alarak TrojanPony adlı zararlı yazılımı yaydığı tespit edilmiştir. AIR Security tarafından yapılan araştırmada, enfeksiyonun 487 kamuya açık GitHub deposuna ulaştığı ve yazılım tedarik zincirini tehdit ettiği belirtilmiştir. Saldırganların, popüler eklentilerin truva atı yerleştirilmiş sürümlerini dağıttığı ve MopsStealer adlı bilgi çalıcı yazılımı sistemlere yüklediği bildirilmiştir. Zararlı yazılımın, Microsoft Defender istisnaları ekleyerek tespitten kaçtığı ve sistemde kalıcılık sağlamak için zamanlanmış görevler oluşturduğu ifade edilmiştir. Ele geçirilen GitHub jetonları vasıtasıyla bir saldırganın tek başına 20 farklı depoya zararlı kod enjekte edebildiği bilgisi verilmiştir. Uzmanlar, yapay zeka eklentilerinin denetimsiz bir saldırı yüzeyi haline geldiğine dikkat çekerek geliştiricilerin yalnızca doğrulanmış dahili depoları kullanmalarını tavsiye etmiştir.
+(XXXXXXX, AÇIK -darkreading.com, 30.11.2026)
+» url=https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos
+» manset=hayir | kategori=tedarik_zinciri | puan=84
+» sonradan | kategori=tedarik_zinciri | onem=67 | eksen=25/8/17/17 | rubrik=v2
+» varlik | sektor=teknoloji
+
+────────────────────────────────────────────────────────────────────────────────
+
+[15] Yapay Zeka Destekli Saldırılarla Ödeme Kartı Verilerinin Çalınması
+─────────────────────────────────────────────────────────
+Siber güvenlik kuruluşu SOCRadar, yapay zeka destekli bir kampanya kapsamında üç ödeme işlemcisinin hedef alındığını ve 737.793 adet ödeme kartı verisinin ele geçirildiğini tespit etmiştir. Yapılan incelemelerde, siber tehdit aktörlerinin Strix ve Cairn adlı açık kaynaklı yapay zeka saldırı çerçevelerini kullanarak güvenlik açıklarını otonom olarak keşfettiği belirlenmiştir. Ele geçirilen veriler arasında 400.250 adet süresi dolmamış kart ve 184.965 adet güvenlik kodu (CVV) bulunduğu bilgisi verilmiştir. İspanya, Birleşik Krallık ve Avustralya'nın saldırılardan en çok etkilenen ülkeler olduğu kaydedilmiştir. Saldırganların, doğrudan mağaza sistemleri yerine çok sayıda işletmeye hizmet veren ödeme platformlarını hedef alarak veri tabanı erişimi sağladığı ifade edilmiştir. SOCRadar, çalınan verilerin kimlik hırsızlığı ve dolandırıcılık faaliyetleri için üçüncü taraf alıcılara sunulmak üzere paketlendiğini bildirmiştir.
+(XXXXXXX, AÇIK -securityaffairs.com, 01.12.2026)
+» url=https://securityaffairs.com/204347/uncategorized/737793-payment-cards-found-on-server-linked-to-ai-assisted-attacks.html
+» manset=hayir | kategori=veri_ihlali | puan=79
+» sonradan | kategori=veri_ihlali | onem=76 | eksen=25/17/17/17 | rubrik=v2
+» varlik | sektor=finans | hedef=Avustralya,Birleşik Krallık,İspanya
+
+────────────────────────────────────────────────────────────────────────────────
+
+[16] Allstate Sigorta Şirketinde Sistem Kesintisinin İkinci Haftasına Girilmesi
+─────────────────────────────────────────────────────────
+Amerika Birleşik Devletleri merkezli sigorta devi Allstate, 23 Kasım tarihinde başlayan ve web sitesi, mobil uygulama ile dahili sistemleri etkileyen teknik kesintinin ikinci haftasına girdiğini açıklamıştır. Şirket, kesintinin nedenine dair henüz resmi bir açıklama yapmamış veya menkul kıymet düzenleyicilerine bir siber saldırı bildirimi gerçekleştirmemiştir. Müşterilerin poliçe görüntüleme, hasar kaydı oluşturma ve çevrimiçi giriş işlemlerinde sorun yaşamaya devam ettiği belirtilmektedir. Şirket çalışanlarının ise dahili E-agent yazılımına ve Outlook e-posta sistemlerine yalnızca tarayıcı üzerinden erişebildiği ifade edilmiştir. Allstate, gecikme ücretlerinin alınmayacağını ve kapsam kaybı yaşanmayacağını duyurmuştur. Sektör analizlerinde, kesintinin başarısız bir sistem güncellemesinden veya yapay zeka odaklı verimlilik çalışmaları kapsamında planlanan işten çıkarmalarla bağlantılı altyapı değişikliklerinden kaynaklanmış olabileceği ihtimali üzerinde durulmaktadır.
+(XXXXXXX, AÇIK -techcrunch.com, 01.12.2026)
+» url=https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/
+» manset=hayir | kategori=stratejik_kurum_saldirisi | puan=77
+» sonradan | kategori=stratejik_kurum_saldirisi | onem=68 | eksen=17/17/17/17 | rubrik=v2
+» varlik | sektor=finans | hedef=ABD
+» kurban | ad=Allstate | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[17] RuneScape Geliştiricisi Jagex'in Veri İhlali Bildirimi Yapması
+─────────────────────────────────────────────────────────
+İngiliz video oyun geliştiricisi Jagex, RuneScape ve Old School RuneScape platformlarındaki milyonlarca oyuncuyu etkileyen bir veri ihlali yaşandığını duyurmuştur. Şirket tarafından yapılan incelemelerde, saldırganların sistemlere yetkisiz erişim sağlayarak e-posta adresleri, kimlik doğrulama belirteçleri ve karma hale getirilmiş şifre bilgilerini ele geçirdiği tespit edilmiştir. Olayın fark edilmesinin ardından Jagex, oyuncu hesaplarını korumak amacıyla tüm kimlik doğrulama belirteçlerini sıfırlamış ve giriş sunucularını geçici olarak çevrimdışı bırakmıştır. Ödeme bilgileri veya diğer hassas verilere erişildiğine dair bir kanıt bulunmadığı bildirilmiştir. Geliştirici ekip, kullanıcılara şifrelerini güncellemeleri ve çok faktörlü kimlik doğrulama yöntemlerini yeniden etkinleştirmeleri yönünde çağrıda bulunmuştur. Ayrıca, sızdırılan e-posta adresleri üzerinden gerçekleştirilebilecek sahte giriş sayfaları içeren kimlik avı saldırılarına karşı dikkatli olunması gerektiği vurgulanmıştır.
+(XXXXXXX, AÇIK -bleepingcomputer.com, 30.11.2026)
+» url=https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/
+» manset=hayir | kategori=veri_ihlali | puan=70
+» sonradan | kategori=veri_ihlali | onem=67 | eksen=25/8/17/17 | rubrik=v2
+» varlik | sektor=teknoloji | hedef=Birleşik Krallık
+» kurban | ad=Jagex | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[18] Google'ın Kullanıcılara Yapay Zeka Eğitiminden Çıkma Hakkı Tanıması
+─────────────────────────────────────────────────────────
+Google, kullanıcıların arama geçmişlerini korurken verilerinin yapay zeka modellerinin eğitiminde kullanılmasını engellemelerine olanak tanıyan yeni bir ayar sunacağını açıklamıştır. Bu güncellemeyle birlikte kullanıcıların; Google Arama, Haritalar ve Alışveriş gibi hizmetlerdeki geçmiş etkinliklerini saklayabileceği ancak bu verilerin üretken yapay zeka eğitimine dahil edilmesini reddedebileceği belirtilmiştir. Şirket, daha önce kullanıcıların medya yüklemelerini ve arama geçmişlerini hizmet iyileştirme amacıyla kullandığı politikası nedeniyle eleştirilere maruz kalmıştır. Yeni ayarın önümüzdeki aylarda küresel olarak kullanıma sunulacağı ifade edilmiştir. Tüketici hakları savunucularının ve hukuk firmalarının, Google'ın veri kullanım politikalarını şeffaflık açısından incelediği bir dönemde bu değişikliğin yapıldığına dikkat çekilmiştir. Güncelleme sayesinde, arama geçmişinin kişiselleştirilmiş deneyim için açık tutulması ile yapay zeka eğitimi arasındaki zorunlu bağın koparıldığı bildirilmiştir.
+(XXXXXXX, AÇIK -thehackernews.com, 01.12.2026)
+» url=https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html
+» manset=hayir | kategori=politika_hukuk | puan=67
+» sonradan | kategori=politika_hukuk | onem=83 | eksen=25/8/25/25 | rubrik=v2
+
+────────────────────────────────────────────────────────────────────────────────
+
+[19] Alman Perakende Devi dm-drogerie markt Veri İhlali Duyurusu
+─────────────────────────────────────────────────────────
+Almanya merkezli perakende zinciri dm-drogerie markt, ürün incelemelerini yönetmek için kullandığı Bazaarvoice sistemlerinde bir veri ihlali yaşandığını açıklamıştır. 15-22 Ekim 2026 tarihleri arasında gerçekleştiği belirtilen olayda, çevrim içi mağaza üzerinden sipariş veren müşterilerin isim ve e-posta adreslerine yetkisiz erişim sağlandığı bildirilmiştir. Şirket tarafından yapılan açıklamada, şifre veya ödeme bilgilerinin etkilenmediği, ancak ihlalin Almanya'nın yanı sıra Avusturya ve Çek Cumhuriyeti'ndeki müşterileri de kapsadığı ifade edilmiştir. Bazaarvoice, sistemlerine yönelik yetkisiz erişimi engellediğini ve siber güvenlik uzmanlarıyla inceleme başlattığını belirtmiştir. dm yönetimi, etkilenen müşterilere şüpheli iletişimlere karşı dikkatli olmaları yönünde uyarıda bulunmuştur. Ayrıca Yeni Zelanda merkezli Noel Leeming firmasının da aynı ihlalden etkilendiği ve sipariş numaraları ile ödenen tutarların sızdırıldığı bilgisi verilmiştir.
+(XXXXXXX, AÇIK -bleepingcomputer.com, 30.11.2026)
+» url=https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/
+» manset=hayir | kategori=veri_ihlali | puan=65
+» sonradan | kategori=veri_ihlali | onem=59 | eksen=17/8/17/17 | rubrik=v2
+» varlik | sektor=perakende | hedef=Almanya,Yeni Zelanda
+» kurban | ad=dm,Bazaarvoice | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[20] Norveç Üniversitelerinin ABD Menşeli Kimlik Yönetim Sistemine Direnmesi
+─────────────────────────────────────────────────────────
+Norveç'in en büyük iki üniversitesi olan NTNU ve Oslo Üniversitesi, hükümetin yerli kimlik ve erişim yönetimi sistemlerini ABD menşeli RapidIdentity ile değiştirme talimatına karşı çıkmıştır. Üniversite yönetimleri, Sikt tarafından sunulan bu yeni sistemin yüksek maliyetli olduğunu, kritik işlevlerden yoksun olduğunu ve veri egemenliği açısından risk taşıdığını belirtmiştir. Oslo Üniversitesi, geçiş maliyetinin yaklaşık 3 milyon dolar olacağını ve yıllık işletme ücretlerinin bütçeye ek yük getireceğini ifade etmiştir. Ayrıca, ABD yasaları uyarınca verilerin Amerikan hükümetine ifşa edilme potansiyelinden endişe duyulduğu kaydedilmiştir. NTNU yetkilileri, bu değişikliğin saldırı yüzeyini genişleteceğini ve tedarik zinciri saldırılarına karşı savunmasızlık yaratacağını bildirmiştir. Norveç Eğitim ve Araştırma Bakanlığı'nın, üniversitelerin itirazları üzerine Eylül ayında talimatı inceleme süreci tamamlanana kadar askıya aldığı bilgisi verilmiştir.
+(XXXXXXX, AÇIK -theregister.com, 30.11.2026)
+» url=https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264
+» manset=hayir | kategori=politika_hukuk | puan=62
+» sonradan | kategori=politika_hukuk | onem=84 | eksen=17/17/25/25 | rubrik=v2
+» varlik | sektor=egitim,kamu | aktor_ulke=ABD
+» olcek | zarar=3000000USD | kumulatif=zarar
+» kurban | ad=NTNU,Oslo Üniversitesi | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[21] Rus Postası Sistemlerine Saldıran Programcıya Psikiyatrik Tedavi Kararı
+─────────────────────────────────────────────────────────
+Moskova'daki bir mahkeme, 2021 yılında Rus Postası (Russian Post) sistemlerine siber saldırı düzenlemekle suçlanan bir programcının zorunlu psikiyatrik tedavi görmesine karar vermiştir. Rus Yasal Bilgi Ajansı (RAPSI) tarafından aktarılan bilgilere göre, sanığın kötü amaçlı yazılım kullanarak yetkisiz veri kopyaladığı tespit edilmiş ancak kronik zihinsel bozukluğu nedeniyle cezai sorumluluktan muaf tutulmuştur. Kopyalanan veriler arasında alan adı kullanıcı listeleri, parola özetleri ve elektronik belgelerin bulunduğu ifade edilmiştir. Şirket temsilcisi, saldırının kurumun itibarını zedelediğini mahkemede beyan etmiştir. Benzer vakalarda daha önce Artem Khoroshilov ve Andrei Smirnov gibi isimlerin vatana ihanet ve kritik altyapıya saldırı suçlarından uzun süreli hapis cezalarına çarptırıldığı hatırlatılmıştır. Sanığın savunma ekibi tarafından tedavi kararına yapılan itirazın reddedildiği ve kararın resmen yürürlüğe girdiği bilgisi verilmiştir.
+(XXXXXXX, AÇIK -theregister.com, 30.11.2026)
+» url=https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391
+» manset=hayir | kategori=kolluk_operasyonu | puan=60
+» sonradan | kategori=kolluk_operasyonu | onem=58 | eksen=8/8/17/25 | rubrik=v2
+» varlik | sektor=kamu | hedef=Rusya
+» kurban | ad=Russian Post | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[22] Yapay Zeka Modellerinde Donanım Odaklı Arka Kapı Tekniği
+─────────────────────────────────────────────────────────
+Siber güvenlik araştırmacıları, Weight2Shell olarak adlandırılan ve aynı yapay zeka modelinin farklı donanımlarda farklı davranışlar sergilemesine neden olan bir saldırı tekniğini ifşa etmiştir. CertiK tarafından yapılan çalışmada, Alibaba Qwen modelinin bir MacBook üzerinde hesap makinesi uygulamasını çalıştırdığı, ancak NVIDIA A100 GPU kullanan bir bulut sunucusunda standart yanıt verdiği gözlemlenmiştir. Bu durumun, donanımların kayan nokta aritmetiğindeki mikro düzeydeki uygulama farklılıklarından kaynaklandığı belirtilmiştir. Özellikle BF16 formatındaki işlemler sırasında oluşan küçük sayısal sapmaların, modelin karar verme mekanizmasını tetikleyen bir arka kapı işlevi görebildiği ifade edilmiştir. Tedarik zinciri risklerine dikkat çeken araştırmacılar, üçüncü taraf ağırlık dosyalarının güvenilirliğinin yalnızca dosya özetleri ile doğrulanamayacağını kaydetmiştir. Kuruluşların, modelleri yayına almadan önce hedef donanım ortamında kapsamlı davranış denetimlerinden geçirmeleri gerektiği tavsiye edilmiştir.
+(XXXXXXX, AÇIK -thehackernews.com, 30.11.2026)
+» url=https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html
+» manset=hayir | kategori=yapay_zeka_guvenligi | puan=57
+» sonradan | kategori=yapay_zeka_guvenligi | onem=41 | eksen=8/8/8/17 | rubrik=v2
+
+────────────────────────────────────────────────────────────────────────────────
+
+[23] Cacti Sunucularında SQL Enjeksiyonu Açığının Aktif İstismarı
+─────────────────────────────────────────────────────────
+Ağ izleme yazılımı Cacti'nin 1.2.31 sürümünde, kimlik doğrulaması yapmamış saldırganların sunucu üzerinde komut yürütmesine olanak tanıyan 8.8 CVSS puanlı kritik bir SQL enjeksiyonu açığı tespit edilmiştir. Kavram kanıtlama kodunun internette yayımlanmasından bir gün sonra, 27 Kasım tarihinde başlayan saldırılarda yaklaşık 1.800 istismar girişimi kaydedilmiştir. Güvenlik araştırmacıları, saldırganların varsayılan olarak kapalı gelen ancak bazı yapılandırmalarda etkinleştirilen 'misafir' hesabını kullanarak veritabanına yetkisiz erişim sağladığını ve poller ayarlarını değiştirerek kabuk komutları çalıştırdığını bildirmiştir. Cacti geliştiricileri, söz konusu açığı gidermek amacıyla 1.2.32 sürümü için yamalar yayımladıklarını açıklamıştır. Kuruluşlara, misafir hesaplarını devre dışı bırakmaları, platformu yalnızca güvenilir ağlara açmaları ve kullanıcı ayarlarındaki beklenmedik değişiklikleri incelemeleri tavsiye edilmektedir.
+(XXXXXXX, AÇIK -securityweek.com, 30.11.2026)
+» url=https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/
+» manset=hayir | kategori=zafiyet_rutin | puan=72
+» varlik | sektor=teknoloji
+» teknik | istismar=aktif
+
+────────────────────────────────────────────────────────────────────────────────
+
+[24] RabbitMQ Mesaj Aracısında Kritik Yetki Yükseltme Açığı
+─────────────────────────────────────────────────────────
+RabbitMQ mesaj aracısında, OAuth2 kimlik doğrulama eklentisini kullanan sistemlerde saldırganların parola kullanmadan yönetici haklarına sahip erişim belirteçleri oluşturmasına olanak tanıyan kritik bir güvenlik açığı bildirilmiştir. GHSA-cfvg-5q96-8mhm koduyla takip edilen ve 9.1 CVSS puanı alan bu açığın, yönetim portuna erişebilen anonim kullanıcıların kendilerini yönetici olarak tanıtmasına imkan verdiği belirtilmiştir. Güvenlik araştırmacısı shanz0ng tarafından rapor edilen hatanın, RabbitMQ 4.4.1 ve 4.3.8 sürümleriyle 16 Kasım tarihinde giderildiği açıklanmıştır. Açığın istismar edilmesi durumunda, saldırganların tüm sanal ana makinelerdeki mesaj kuyruklarına erişebileceği ve kalıcı yönetici hesapları oluşturabileceği ifade edilmiştir. Güncelleme yapamayan operatörlere, geçici önlem olarak istemci sırrı ayarlarını kaldırmaları veya yönetim portuna ek kimlik doğrulama katmanı eklemeleri önerilmiştir. Mevcut yamaların daha önce oluşturulmuş yetkisiz hesapları silmediği, bu nedenle sistemlerin geriye dönük olarak incelenmesi gerektiği kaydedilmiştir.
+(XXXXXXX, AÇIK -thehackernews.com, 30.11.2026)
+» url=https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html
+» manset=hayir | kategori=zafiyet_rutin | puan=63
+» sonradan | kategori=zafiyet_rutin | onem=42 | eksen=17/17/8/0 | rubrik=v2
+
+────────────────────────────────────────────────────────────────────────────────
+
+[25] WP Rocket Eklentisindeki Kritik Açığın Aktif İstismar Edilmesi
+─────────────────────────────────────────────────────────
+WordPress sitelerinde yaygın olarak kullanılan WP Rocket önbellekleme eklentisinde, kimlik doğrulaması gerektirmeyen uzaktan kod yürütme imkanı tanıyan kritik bir güvenlik açığı tespit edilmiştir. CVE-2026-125812 kodlu ve 9.8 şiddetindeki bu açığın, 5,5 milyondan fazla siteyi etkileyebileceği belirtilmiştir. Patchstack araştırmacıları, saldırganların eklentinin ölçüm uç noktasına sahte raporlar göndererek sunucuya kötü amaçlı PHP dosyaları yükleyebildiğini açıklamıştır. İlk istismar girişimlerinin 25 Kasım 2026 tarihinde kaydedildiği ve kısa sürede on binlerce engellenmiş saldırıyı içeren otomatik bir kampanyaya dönüştüğü bildirilmiştir. Güvenlik uzmanları, 3.24.2 sürümünden önceki tüm versiyonların risk altında olduğunu ve güncelleme yapılsa dahi daha önce yerleştirilmiş dosyaların manuel olarak temizlenmesi gerektiğini ifade etmiştir. Özellikle wp-content dizinindeki beklenmedik PHP dosyalarının incelenmesi gerektiği kaydedilmiştir.
+(XXXXXXX, AÇIK -thehackernews.com, 01.12.2026)
+» url=https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html
+» manset=hayir | kategori=zafiyet_rutin | puan=84
+» sonradan | kategori=zafiyet_rutin | onem=67 | eksen=25/8/17/17 | rubrik=v2
+» teknik | cve=CVE-2026-125812 | urun=WordPress | istismar=aktif
+
+────────────────────────────────────────────────────────────────────────────────
+
+[26] CISA'nın Rejetto HFS ve TYPO3 Açıklarını Listeye Eklemesi
+─────────────────────────────────────────────────────────
+ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA), Rejetto HTTP Dosya Sunucusu ve TYPO3 içerik yönetim sistemini etkileyen iki güvenlik açığını aktif olarak istismar edildiği gerekçesiyle kataloğuna eklemiştir. CVE-2026-61500 kodlu Rejetto açığının, siber tehdit aktörleri tarafından Check Point güvenlik yönetim sunucularını hedef almak için bir operasyonel aktarım noktası olarak kullanıldığı belirtilmiştir. Öte yandan, TYPO3 sistemindeki CVE-2026-125160 kodlu açığın, kimlik doğrulaması yapmamış saldırganların hassas dosya yollarını ifşa etmesine olanak tanıdığı bildirilmiştir. TYPO3 yetkilileri, söz konusu açığın aktif olarak istismar edildiğini doğrulamış ve Kasım 2026'da yayınlanan yamaların uygulanması gerektiğini açıklamıştır. CISA, federal kurumların Rejetto açığı için 3 Aralık 2026, TYPO3 açığı için ise 14 Aralık 2026 tarihine kadar gerekli güvenlik güncellemelerini tamamlamalarını zorunlu kılmıştır.
+(XXXXXXX, AÇIK -thehackernews.com, 01.12.2026)
+» url=https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html
+» manset=hayir | kategori=zafiyet_rutin | puan=81
+» sonradan | kategori=zafiyet_rutin | onem=59 | eksen=17/8/17/17 | rubrik=v2
+» varlik | sektor=kamu | hedef=ABD
+» teknik | cve=CVE-2026-125160,CVE-2026-61500 | urun=Check Point | istismar=aktif
+» kurban | ad=Check Point | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[27] RubyGems Kayıt Defterindeki Kritik Güvenlik Açığının Kapatılması
+─────────────────────────────────────────────────────────
+Ruby topluluğunun merkezi kayıt defteri RubyGems.org, saldırganların sistem üzerinde uzaktan kod yürütmesine olanak tanıyabilecek kritik bir güvenlik açığını gidermiştir. GHSA-7h7w-m82c-x2xg koduyla takip edilen ve 9,0 CVSS puanı alan hatanın, kayıt defterinin YAML formatındaki meta verileri işleme biçiminden kaynaklandığı belirtilmiştir. Yapılan incelemelerde, push yetkisine sahip bir API anahtarı kullanan saldırganların, özel düzenli ifadeler aracılığıyla bellek bozulmasına yol açabileceği tespit edilmiştir. 5 Ekim ile 4 Kasım 2026 tarihleri arasında yayımlanan yaklaşık 29.100 paket üzerinde yapılan telemetri incelemelerinde, açığın istismar edildiğine dair doğrudan bir kanıt bulunmadığı ifade edilmiştir. Geliştiricilerin herhangi bir işlem yapmasına gerek kalmadan merkezi sistemin güncellendiği bildirilmiştir. Ruby projesi ayrıca, bu zincirleme saldırıda kullanılabilecek çalışma zamanı hatalarını içeren yeni sürümleri yayımladığını açıklamıştır.
+(XXXXXXX, AÇIK -thehackernews.com, 30.11.2026)
+» url=https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html
+» manset=hayir | kategori=zafiyet_rutin | puan=74
+» sonradan | kategori=zafiyet_rutin | onem=50 | eksen=25/17/8/0 | rubrik=v2
+» varlik | sektor=teknoloji
+» kurban | ad=RubyGems.org | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[28] Zararlı Yazılım Geliştiricilerinin Yapay Zeka Karşıtı Araçları Kullanması
+─────────────────────────────────────────────────────────
+Siber güvenlik araştırmacıları, yapay zeka destekli tersine mühendislik süreçlerini engellemek amacıyla geliştirilen Blind LLM Agents (BLA) aracının kötü niyetli kişilerce kullanılmaya başlandığını tespit etmiştir. SentinelLabs tarafından yayımlanan raporda, 31 Ekim ile 17 Kasım tarihleri arasında VirusTotal üzerinde BLA kurallarıyla eşleşen 210 dosya bulunduğu ve bunlardan bazılarının Brezilya bağlantılı Kremlin bankacılık zararlısı varyantları olduğu belirtilmiştir. Söz konusu dosyaların, SentinelOne güvenlik ürünlerini taklit ederek analiz süreçlerini zorlaştırmayı hedeflediği ifade edilmiştir. Yapılan teknik testler, BLA korumasının yapay zeka ajanlarını tamamen durduramadığını ancak analiz süresini ve kaynak tüketimini 4 milyon token sınırına kadar ulaştırarak önemli ölçüde artırdığını ortaya koymuştur. Araç tarafından korunan dosyaların antivirüs motorları tarafından hala tespit edilebildiği kaydedilmiştir. Bu gelişmenin, zararlı yazılım geliştiricileri ile güvenlik analistleri arasındaki teknolojik rekabette yeni bir aşamayı temsil ettiği değerlendirilmektedir.
+(XXXXXXX, AÇIK -theregister.com, 30.11.2026)
+» url=https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478
+» manset=hayir | kategori=zafiyet_rutin | puan=73
+» varlik | sektor=finans,teknoloji | aktor_ulke=Brezilya
+
+────────────────────────────────────────────────────────────────────────────────
+
+[29] Raspberry Pi OS İmajlarının Günlük Olarak Güncellenmeye Başlanması
+─────────────────────────────────────────────────────────
+Raspberry Pi, siber saldırganların yapay zeka araçlarını kullanarak güvenlik açıklarını daha hızlı istismar etmesi nedeniyle Raspberry Pi OS indirme imajlarını her gün yeniden oluşturma kararı almıştır. Şirket yetkilisi Simon Long, eski imajların kullanıcıları bilinen güvenlik açıklarına karşı savunmasız bıraktığını ve bu durumun sorumsuzluk olacağını belirtmiştir. Güvenlik önlemleri kapsamında Chromium ve Firefox web tarayıcılarının standart sistem imajlarından çıkarıldığı, bu yazılımların artık ilk kurulum sihirbazı üzerinden isteğe bağlı olarak yüklenebildiği ifade edilmiştir. Tarayıcıların en çok açık barındıran bileşenler olduğu ve haftalık güncelleme aldıkları bilgisi verilmiştir. Yeni sistemde, indirme imajlarının son birkaç gün içinde yayınlanan tüm yamaları içerdiği kaydedilmiştir. Kullanıcılara, sistem güvenliğini korumak adına masaüstü güncelleme simgesi veya komut satırı araçları vasıtasıyla günlük güncelleme yapmaları tavsiye edilmektedir.
+(XXXXXXX, AÇIK -helpnetsecurity.com, 01.12.2026)
+» url=https://www.helpnetsecurity.com/2026/12/01/raspberry-pi-os-images-daily-patches/
+» manset=hayir | kategori=zafiyet_rutin | puan=65
+» sonradan | kategori=zafiyet_rutin | onem=66 | eksen=25/8/8/25 | rubrik=v2
+» kurban | ad=Raspberry Pi | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[30] Apache Struts Yazılımında Çok Sayıda Güvenlik Açığının Giderilmesi
+─────────────────────────────────────────────────────────
+Fransa Ulusal Siber Güvenlik Ajansı (ANSSI), Apache Struts çerçevesinde tespit edilen ve kritik riskler barındıran çok sayıda güvenlik açığı hakkında bir bildiri yayımlamıştır. Söz konusu açıkların, saldırganların sistemler üzerinde uzaktan rastgele kod çalıştırmasına, veri gizliliğinin ihlal edilmesine ve siteler arası betik çalıştırma (XSS) saldırıları gerçekleştirmesine olanak tanıdığı belirtilmiştir. Etkilenen sürümler arasında 6.13.0 öncesi 6.x versiyonları ile 7.5.0 öncesi 7.x versiyonlarının bulunduğu kaydedilmiştir. Apache tarafından 20 Kasım 2026 tarihinde yayımlanan S2-079 ile S2-088 arasındaki güvenlik bültenlerinde, CVE-2026-133636 ve CVE-2026-133649 dahil olmak üzere birçok zafiyet tanımlanmıştır. Kurum, sistem yöneticilerinin veri güvenliğini sağlamak amacıyla ilgili güncellemeleri ivedilikle uygulamaları gerektiğini ifade etmiştir. Zafiyetlerin giderilmesi için yayınlanan düzeltme eklerinin üretici bültenlerinden temin edilebileceği bilgisi verilmiştir.
+(XXXXXXX, AÇIK -cert.cyber.gouv.fr, 30.11.2026)
+» url=https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/
+» manset=hayir | kategori=zafiyet_rutin | puan=63
+» sonradan | kategori=zafiyet_rutin | onem=58 | eksen=25/8/25/0 | rubrik=v2
+» varlik | hedef=Fransa
+» teknik | cve=CVE-2026-133636,CVE-2026-133649 | urun=Apache
+
+────────────────────────────────────────────────────────────────────────────────
+
+[31] Cisco Ürünlerinde Uzaktan Kod Çalıştırma Zafiyetlerinin Tespit Edilmesi
+─────────────────────────────────────────────────────────
+Cisco tarafından yayımlanan güvenlik duyurularında, çok sayıda kurumsal üründe uzaktan kod yürütülmesine imkan tanıyan kritik güvenlik açıklarının bulunduğu bildirilmiştir. Etkilenen sistemler arasında Cisco Expressway Serisi, Duo Access Gateway, Intersight ve Unified Intelligence Center gibi kritik altyapı bileşenlerinin yer aldığı belirtilmiştir. ANSSI tarafından paylaşılan bilgilere göre, CVE-2026-113425 ve CVE-2026-126714 gibi tanımlayıcılarla takip edilen bu zafiyetler, saldırganların hedef sistemlerde tam yetkiyle işlem yapmasına yol açabilmektedir. Öte yandan, Cisco Business Process Automation ve Unified Contact Center Express gibi bazı ürünler için henüz bir düzeltme ekinin mevcut olmadığı ifade edilmiştir. Kullanıcıların, güncel yamaları içeren sürümlere geçiş yapmaları veya üretici tarafından önerilen geçici çözüm yollarını takip etmeleri gerektiği vurgulanmıştır. Güvenlik açıklarının kapsamı ve teknik detayları için ilgili bültenlerin incelenmesi tavsiye edilmiştir.
+(XXXXXXX, AÇIK -cert.cyber.gouv.fr, 30.11.2026)
+» url=https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/
+» manset=hayir | kategori=zafiyet_rutin | puan=63
+» sonradan | kategori=zafiyet_rutin | onem=58 | eksen=25/8/25/0 | rubrik=v2
+» teknik | cve=CVE-2026-113425,CVE-2026-126714 | urun=Cisco
+
+────────────────────────────────────────────────────────────────────────────────
+
+[32] Linux Çekirdeğindeki USB2Shell Açığının Root Erişimi Sağlaması
+─────────────────────────────────────────────────────────
+Drivesec araştırmacıları, Linux çekirdeğinde bulunan ve CVE-2026-98232 olarak tanımlanan kritik bir güvenlik açığını tespit etmiştir. USB2Shell olarak adlandırılan bu açığın, kötü amaçlı bir USB cihazı aracılığıyla oturum açma veya herhangi bir kullanıcı etkileşimi gerektirmesinin önüne geçerek sistemde root yetkileriyle komut çalıştırılmasına olanak tanıdığı belirtilmiştir. Sorunun, çekirdeğin SCSI çekirdeğindeki bir işlevin USB depolama aygıtlarını otomatik tarama sırasında bellek sınırlarını kontrol etmemesinden kaynaklandığı ifade edilmiştir. Linux 6.5 ve sonraki sürümleri etkileyen bu açık için Eylül ayında bir yama yayınlandığı bildirilmiştir. Araştırmacılar, saldırının fiziksel erişim gerektirdiğini ve özellikle kiosklar ile ödeme terminalleri gibi halka açık cihazların risk altında olduğunu kaydetmiştir. Google'ın Sashiko adlı yapay zeka sistemi tarafından da bayraklandırılan bu açık için henüz gerçek dünyada bir saldırı tespit edilmemiştir.
+(XXXXXXX, AÇIK -thehackernews.com, 01.12.2026)
+» url=https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html
+» manset=hayir | kategori=zafiyet_rutin | puan=52
+» sonradan | kategori=zafiyet_rutin | onem=33 | eksen=17/8/8/0 | rubrik=v2
+» teknik | cve=CVE-2026-98232
+
+────────────────────────────────────────────────────────────────────────────────
+
