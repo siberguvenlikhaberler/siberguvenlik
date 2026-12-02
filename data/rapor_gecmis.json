@@ -1,46 +1,5 @@
 [
  {
-  "date": "2026-11-01",
-  "views": [
-   {
-    "tr_title": "Asya'daki Hükümet Sistemlerini Hedef Alan NetamLoader Tespiti",
-    "paragraph": "Kaspersky araştırmacıları, Asya'daki hükümet kuruluşlarına ait özel Windows 10 sürümlerini hedef alan NetamLoader isimli yeni bir zararlı yazılım çerçevesini ortaya çıkarmıştır. 2026 yılının ilk yarısında tespit edilen bu saldırının, güvenilir bir üçüncü taraf tedarikçinin ele geçirilmesiyle gerçekleştirilen bir tedarik zinciri saldırısı olduğu şüphelenilmektedir. Zararlı yazılımın, meşru uygulamaların süreçleri içinde kod çalıştırmak amacıyla AppDomainManager enjeksiyon tekniğini kullandığı bel",
-    "title": "NetamLoader Malware Targets Government Windows 10 Systems in Asia via .NET Injection",
-    "full_text": "Cybersecurity researchers have disclosed details of what has been described as a \"highly sophisticated infection chain\" targeting government organizations in Asia.\n\nThe activity, detailed by Kaspersky this week, targeted a custom Windows 10 build used exclusively by government entities in Asia and involves the deployment of a previously undocumented .NET assembly-loading framework codenamed NetamL"
-   },
-   {
-    "tr_title": "VOLTA Zararlı Yazılımının Kurbanları Yapay Zekayla Önceliklendirmesi",
-    "paragraph": "VOLTA-AUTODOXER olarak tanımlanan yeni nesil bilgi çalma yazılımı, ele geçirdiği verileri analiz ederek kurbanların maddi değerini belirlemek için yapay zeka modellerini kullanmaktadır. Yazılım, çalınan kimlik bilgilerini ve kripto cüzdan verilerini OpenRouter üzerinden Claude-4.6, Kimi-k2 ve Gemini-2.5-flash modellerinden oluşan çoklu bir mimariye göndererek kurbanları ticarileştirme değerine göre sıralamaktadır. Model engellerini aşmak için tasarlanan bu sistem, kurbanın ağ bağlantısını kullan",
-    "title": "Appraisal by AI: Model-driven victim prioritization in the VOLTA infostealer",
-    "full_text": "Appraisal by AI: Model-driven victim prioritization in the VOLTA infostealer\n\nVOLTA is a mature stealer implant with an optional AI-integration layer. After stealing credentials, sessions, and cryptocurrency wallets, VOLTA sends a structured evidence bundle to an LLM to rank the victim’s assets by monetization value.\n\nIf a model refuses to perform the target assessment, VOLTA fails over to a three"
-   },
-   {
-    "tr_title": "Northflank Platformundaki Güvenlik İhlaliyle Müşteri API Anahtarlarının Çalınması",
-    "paragraph": "Bulut uygulama barındırma platformu Northflank, 30 Ekim 2026 tarihinde Wiz adlı güvenlik firmasından gelen kritik bir uyarı üzerine, müşterilerine ait yapay zeka API anahtarlarının ve ortam değişkenlerinin yetkisiz kişilerce ele geçirildiğini duyurmuştur. Platformda saklanan hassas verilerin şifrelerinin çözüldüğü tespit edilirken; şirket, PostgreSQL, MongoDB, MySQL ve Redis gibi veritabanı servisleri için kimlik bilgilerini sıfırlamış ve tüm kullanıcılara ortam değişkenlerini derhal değiştirmel",
-    "title": "Northflank security breach leads to abuse of customers' AI API keys",
-    "full_text": "Cloud application hosting platform Northflank is warning customers to rotate all credentials and secrets stored on its platform after a security breach led to unauthorized use of customers' AI API keys.\n\nNorthflank is a cloud platform that allows developers to deploy and manage applications, containers, databases, and AI applications without managing the underlying infrastructure.\n\nThe company dis"
-   },
-   {
-    "tr_title": "Ivanti Connect Secure Yazılımındaki Üç Güvenlik Açığının İstismarı",
-    "paragraph": "Amerika Birleşik Devletleri Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA), Ivanti Connect Secure yazılımını etkileyen iki yeni güvenlik açığını aktif olarak istismar edildiği gerekçesiyle bilinen istismar edilen zafiyetler kataloğuna eklemiştir. CVE-2026-111357 ve CVE-2026-118527 kodlu bu açıkların, daha önce tanımlanan bir kimlik doğrulama atlatma hatasıyla birleştirilerek yetkisiz kök erişimi sağlamak amacıyla kullanıldığı belirtilmiştir. Siber tehdit aktörü UTA0576 tarafından yönetilen sa",
-    "title": "Attackers Chain Three Ivanti Connect Secure Flaws to Gain Unauthenticated Root Access",
-    "full_text": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added two security flaws impacting Ivanti Connect Secure (ICS) to its Known Exploited Vulnerabilities (KEV) catalog, following active exploitation in the wild.\n\nThe vulnerabilities are listed below -\n\nCVE-2026-111357 (CVSS score: 8.8) - A missing authentication for a critical function vulnerability that could allow a local "
-   },
-   {
-    "tr_title": "Chainalysis Sistemlerine Yapay Zeka Destekli Siber Saldırı Düzenlenmesi",
-    "paragraph": "Amerikan blokzinciri analiz firması Chainalysis, dış bir aktörün saldırgan etmen teknikleri kullanarak sistemlerine ve dahili araçlarına yetkisiz erişim sağladığını açıklamıştır. Şirket tarafından yapılan açıklamada; kullanıcı kimlikleri, tam isimler, e-posta adresleri ve platformda tanımlı kullanıcıların organizasyonel rol etiketleri gibi hassas olmayan müşteri verilerine erişildiği belirtilmiştir. Soruşturma içerikleri, kimlik doğrulama bilgileri veya oturum belirteçlerinin saldırıdan etkilenm",
-    "title": "Chainalysis Confirms Intrusion Into Internal Tools and Exposure of Customer Identity Data",
-    "full_text": "American blockchain analysis firm Chainalysis said it was the target of a cybersecurity incident in which an external actor accessed non-sensitive customer data.\n\nHowever, the company noted that the breach did not result in unauthorized access to its investigation content, authentication credentials, or session tokens.\n\n\"This month, Chainalysis detected an external actor using offensive agentic te"
-   },
-   {
-    "tr_title": "Android Cihazları Uzaktan Çökerten SMS Açığının Tespit Edilmesi",
-    "paragraph": "Android işletim sisteminde, saldırganların özel olarak hazırlanmış bir metin mesajıyla telefonları uzaktan çökertmesine olanak tanıyan CVE-2026-58882 kodlu bir güvenlik açığı bildirilmiştir. \"SMS of Death\" olarak adlandırılan bu sıfır etkileşimli hizmet dışı bırakma hatasının, acil durum aramaları dahil tüm hücresel iletişimi kesintiye uğratabildiği belirtilmiştir. Güvenlik araştırmacısı Mark Blah, Android'in mesajı gelen kutusuna ulaşmadan önce işlemesi nedeniyle kurbanların çökmenin nedenini g",
-    "title": "New Android SMS of Death exploit can remotely crash unpatched phones",
-    "full_text": "A security researcher has released a proof-of-concept exploit for a recently patched Android vulnerability, dubbed \"SMS of Death\" and tracked as CVE-2026-58882, that lets attackers remotely disrupt cellular service or crash phones by sending a specially crafted text message.\n\nThe zero-click denial-of-service flaw can interrupt ongoing calls, including emergency calls, without requiring any interac"
-   }
-  ]
- },
- {
   "date": "2026-11-02",
   "views": [
    {
@@ -3673,6 +3632,89 @@
     "paragraph": "Drivesec araştırmacıları, Linux çekirdeğinde bulunan ve CVE-2026-98232 olarak tanımlanan kritik bir güvenlik açığını tespit etmiştir. USB2Shell olarak adlandırılan bu açığın, kötü amaçlı bir USB cihazı aracılığıyla oturum açma veya herhangi bir kullanıcı etkileşimi gerektirmesinin önüne geçerek sistemde root yetkileriyle komut çalıştırılmasına olanak tanıdığı belirtilmiştir. Sorunun, çekirdeğin SCSI çekirdeğindeki bir işlevin USB depolama aygıtlarını otomatik tarama sırasında bellek sınırlarını ",
     "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
     "full_text": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday.\n\nThe flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. It was fixed in the kernel in September and published as C"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "views": [
+   {
+    "tr_title": "ABD'li Milletvekillerinin Kimlik Doğrulama Şirketlerine Nexus İhlali Baskısı",
+    "paragraph": "Amerika Birleşik Devletleri'nde her iki partiden milletvekilleri, 100 milyondan fazla kişinin verisinin çalındığı iddia edilen Nexus ihlali sonrası beş büyük kimlik doğrulama şirketine yönelik inceleme başlatmıştır. IDScan.net, Persona Identities, CLEAR, Intellicheck ve ID.me şirketlerine gönderilen mektupta, vatandaşların verilerinin nasıl korunduğu ve üçüncü taraflarla paylaşılıp paylaşılmadığı sorgulanmıştır. Eylül 2026'da tespit edilen Nexus hizmetinin, 150 milyondan fazla sürücü belgesi ve ",
+    "title": "Bipartisan lawmakers press ID verification companies on Nexus breach",
+    "full_text": "Bipartisan lawmakers press ID verification companies on Nexus breach\n\nA bipartisan group of lawmakers is pressing five leading identity verification companies on how they handle Americans’ personal data, after reports that data on more than 100 million people may have been stolen and sold on the dark web.\n\nSens. Katie Britt, R-Ala., Brian Schatz, D-Hawaii, Marsha Blackburn, R-Tenn., and Andy Kim, "
+   },
+   {
+    "tr_title": "Apple App Store'da İtalyan UltraMob Casus Yazılımının Tespiti",
+    "paragraph": "İtalyan gözetim firması Robco ile bağlantılı UltraMob adlı casus yazılımın, Apple App Store üzerinde MySupport isimli bir uygulama içerisine gizlendiği ve yaklaşık altı ay boyunca yayında kaldığı tespit edilmiştir. İtalyan dijital haklar grubu Osservatorio Nessuno tarafından raporlanan yazılımın; mikrofonu etkinleştirme, konum takibi yapma, fotoğraf çekme ve güncel olmayan iOS sürümlerinde WhatsApp mesajlarını okuma yeteneklerine sahip olduğu belirtilmiştir. Uygulamanın, kullanıcıları ağ sorunla",
+    "title": "UltraMob: Italian Spyware That Got Onto Apple’s App Store",
+    "full_text": "UltraMob: Italian Spyware That Got Onto Apple’s App Store\n\nA little-known Italian firm put spyware on Apple’s App Store. It could record audio, track users and, on some iPhones, read WhatsApp.\n\nUltraMob spyware remained on Apple’s App Store for about six months before Apple removed it following warnings from security researchers, 404 Media reports.\n\nThe spyware was hidden inside an app called MySu"
+   },
+   {
+    "tr_title": "Siber Tehdit Aktörlerinin Oturum Belirteci Hırsızlığı Yöntemlerini Kullanması",
+    "paragraph": "CrowdStrike Counter Adversary Operations ekibi, CORDIAL SPIDER ve SNARKY SPIDER olarak adlandırılan siber tehdit aktörlerinin kurumsal SaaS hesaplarını ele geçirmek için oturum belirteci hırsızlığı yöntemine başvurduğunu tespit etmiştir. Saldırganların, sesli kimlik avı yoluyla çalışanları sahte giriş sayfalarına yönlendirdiği ve çok faktörlü kimlik doğrulama aşamalarını aşarak geçerli oturum verilerini ele geçirdiği belirtilmektedir. Çin bağlantılı siber tehdit aktörü WARP PANDA'nın da benzer t",
+    "title": "How Session Token Theft Works and How CrowdStrike Stops It",
+    "full_text": "Consider this hypothetical scenario: An employee receives a call from an attacker who claims to be IT support and says there's an urgent problem with their account. To resolve it, the employee must verify their identity. They follow a link to a replica of the company's sign-in page, enter their credentials, and complete a multifactor authentication (MFA) challenge.\n\nThe sign-in succeeds, and the a"
+   },
+   {
+    "tr_title": "FBI'ın Teknoloji Girişimcilerini Kripto Para Dolandırıcılığına Karşı Uyarması",
+    "paragraph": "Federal Soruşturma Bürosu (FBI), teknoloji girişimi kurucularını hedef alan ve yatırımcı kılığına giren siber suçluların yürüttüğü sofistike bir kripto para dolandırıcılığı yöntemi hakkında kritik bir uyarı yayımlamıştır. Suçluların, yatırım konferanslarından elde ettikleri verilerle kurbanlarını belirledikleri ve kendilerini Avrupalı risk sermayesi yatırımcıları olarak tanıtarak aylar süren sahte müzakereler, gizlilik sözleşmeleri ve niyet mektuplarıyla güven kazandıkları belirtilmiştir. Süreç ",
+    "title": "Tech startup founders get FBI warning about emerging crypto theft scam",
+    "full_text": "Tech startup founders get FBI warning about emerging crypto theft scam\n\nThe robust technology startup market’s growth is a sign of the times — and one that can be a boon for thieves, whose latest long con could be the premise for a heist film.\n\nThe FBI on Tuesday warned about a new fraud tactic in which criminals pose as investors seeking to fund technology startups, cultivate victims over many mo"
+   },
+   {
+    "tr_title": "ABD'de İki Eyaletin Kamu Sistemlerinin Siber Saldırıya Uğraması",
+    "paragraph": "ABD'nin Illinois ve Alabama eyaletlerindeki kritik hükümet platformlarının, Şükran Günü hafta sonunda gerçekleşen siber saldırılar nedeniyle çevrimdışı kaldığı bildirilmiştir. Illinois'in Cook County bölgesinde, devre mahkemesi sistemlerinin hedef alınması sonucunda temel hizmetlerin sürdürülebilmesi için fiziksel kağıtla işlem yapma düzenine geçilmiştir. Mahkeme yetkilileri, vaka yönetim sistemi CCC Portal ve dosyalama platformu Enterprise Justice (Odyssey) yazılımlarının etkilendiğini ancak ki",
+    "title": "Government systems in Illinois, Alabama taken down after cybersecurity incidents",
+    "full_text": "Government systems in Illinois, Alabama taken down after cybersecurity incidents\n\nCritical government platforms in Illinois and Alabama were taken offline over the Thanksgiving weekend after cyberattacks in both states.\n\nIllinois’ Cook County, the second-most-populous county in the country, said systems used by its Circuit Court system were disrupted after a cyberattack on Thanksgiving.\n\nA spokesp"
+   },
+   {
+    "tr_title": "Azerbaycanlı Muhaliflerin Ailelerini Hedef Alan Protopterus Casus Yazılımı",
+    "paragraph": "Azerbaycan sivil toplum üyelerine ve siyasi mahkum ailelerine yönelik, Protopterus adı verilen yeni bir Windows casus yazılım ailesini içeren saldırı kampanyası tespit edilmiştir. Access Now, Citizen Lab ve Qurium tarafından yürütülen ortak incelemede, zararlı yazılımın kimlik avı saldırılarıyla gazeteci Samira Gasimli gibi isimlerin yakınlarına ve demokrasi odaklı sivil toplum kuruluşlarına gönderildiği belirlenmiştir. C++ diliyle yazılan casus yazılımın; tuş vuruşlarını kaydetme, ekran görüntü",
+    "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+    "full_text": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus.\n\nAccording to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Project, the malware has been distributed via spear-phishing attacks to family members and colleagues "
+   },
+   {
+    "tr_title": "İngiltere'de Emeklilik Bakanlığına Yapay Zeka Destekli Siber Saldırı",
+    "paragraph": "İngiltere Çalışma ve Emeklilik Bakanlığı (DWP), 26 Kasım 2026 tarihinde yapay zeka araçları kullanılarak gerçekleştirildiği değerlendirilen kötü niyetli bir siber saldırıya uğramıştır. Bakan Pat McFadden, saldırının sistemlere yetkisiz erişim sağlama amacıyla yapıldığını ve kamuya açık hizmetlerin veri güvenliğini korumak amacıyla geçici olarak kapatıldığını açıklamıştır. Ulusal Siber Güvenlik Merkezi (NCSC) ve Hükümet Siber Koordinasyon Merkezi tarafından yürütülen incelemelerde, şu ana kadar v",
+    "title": "UK probes suspected AI-powered cyberattack on pensions department",
+    "full_text": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools.\n\nThe incident, described as a \"deliberate and malicious attack,\" was detected on November 26, and the ministerial department responded by taking public-facing services offline to prevent exposing citizens' personal data.\n\nSecretary Pat McFadden said t"
+   },
+   {
+    "tr_title": "Google Ve Anthropic'in UEFI'de Kritik Güvenlik Açığı Bulması",
+    "paragraph": "Google ve Anthropic bünyesindeki yapay zeka modelleri, EDK II ağ önyükleme kodunda 18 yıldır var olan ve CVE-2026-97631 koduyla izlenen kritik bir güvenlik açığını bağımsız olarak tespit etmiştir. Bu hatanın, saldırganların Güvenli Önyükleme mekanizmasını atlayarak işletim sistemi yüklenmeden önce kötü amaçlı kod çalıştırmasına imkan tanıdığı belirtilmiştir. Google araştırmacıları, Gemini modellerini kullanarak açığı Mayıs 2026'da bulmuş ve imzasız bir işletim sistemini başarıyla önyüklemiştir. ",
+    "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+    "full_text": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday.\n\nThe 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab testing,"
+   },
+   {
+    "tr_title": "IBM Ürünlerinde Çok Sayıda Güvenlik Açığının Tespit Edilmesi",
+    "paragraph": "IBM; Db2, QRadar AI Assistant ve Sterling serisi ürünlerini etkileyen çok sayıda güvenlik açığı için düzeltme yayınlamıştır. CERT-FR tarafından 27 Kasım 2026 tarihinde duyurulan gelişmeye göre, söz konusu açıkların saldırganlara uzaktan rastgele kod çalıştırma, hizmet dışı bırakma (DoS), veri gizliliğini ihlal etme ve siteler arası betik çalıştırma (XSS) imkanı tanıdığı belirtilmiştir. Etkilenen sistemler arasında Db2'nin 11.5.9 ve 12.1.5 öncesi sürümleri, QRadar AI Assistant'ın 2.3.1 öncesi ver",
+    "title": "Multiples vulnérabilités dans les produits IBM (27 novembre 2026)",
+    "full_text": "Objet : Multiples vulnÃ©rabilitÃ©s dans les produits IBM\n\nUne gestion de version dÃ©taillÃ©e se trouve Ã  la fin de ce document.\n\nAtteinte Ã  l'intÃ©gritÃ© des donnÃ©es\n\nAtteinte Ã  la confidentialitÃ© des donnÃ©es\n\nContournement de la politique de sÃ©curitÃ©\n\nDÃ©ni de service Ã  distance\n\nExÃ©cution de code arbitraire Ã  distance\n\nInjection de code indirecte Ã  distance (XSS)\n\nDb2 versions 11.5.x"
+   },
+   {
+    "tr_title": "Foxit PDF Ürünlerinde Kritik Güvenlik Açıklarının Giderilmesi",
+    "paragraph": "Foxit PDF Editor ve Foxit PDF Reader yazılımlarında, saldırganların uzaktan rastgele kod çalıştırmasına, veri gizliliği ile bütünlüğünü ihlal etmesine ve güvenlik politikalarını baypas etmesine olanak tanıyan kritik zafiyetler tespit edilmiştir. CERT-FR tarafından 1 Aralık 2026 tarihinde paylaşılan rapora göre, söz konusu açıklar Foxit PDF Editor'ün 13.2.8, 14.0.9 ve 2026.2.2 öncesi sürümleri ile Foxit PDF Reader'ın 2026.2.2 öncesi versiyonlarını kapsamaktadır. Foxit, CVE-2026-130470 ile CVE-202",
+    "title": "Multiples vulnérabilités dans les produits Foxit (01 décembre 2026)",
+    "full_text": "Objet : Multiples vulnÃ©rabilitÃ©s dans les produits Foxit\n\nUne gestion de version dÃ©taillÃ©e se trouve Ã  la fin de ce document.\n\nAtteinte Ã  l'intÃ©gritÃ© des donnÃ©es\n\nAtteinte Ã  la confidentialitÃ© des donnÃ©es\n\nContournement de la politique de sÃ©curitÃ©\n\nExÃ©cution de code arbitraire\n\nFoxIT PDF Editor versions antÃ©rieures Ã  13.2.8\n\nFoxIT PDF Editor versions antÃ©rieures Ã  14.0.9\n\nFoxIT "
+   },
+   {
+    "tr_title": "Windows PPL Mekanizmasını Baypas Eden Yeni Tekniklerin Keşfedilmesi",
+    "paragraph": "Unit 42 araştırmacıları, Windows'un Kritik Süreç Işığı (PPL) koruma mekanizmasını baypas ederek EDR yazılımlarına müdahale edilmesine olanak tanıyan PPLhost isimli iki yeni teknik tespit etmiştir. 1 Aralık 2026 tarihinde paylaşılan araştırmaya göre, bu yöntemler yönetici haklarına sahip bir saldırganın LSASS hafızasını dökmesine ve güvenlik sensörlerini devre dışı bırakmasına imkan tanımaktadır. İlk teknik olan BYOVSDLL, servislerin tapisrv.dll gibi eski ve savunmasız sürümlere düşürülmesini içe",
+    "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+    "full_text": "Threat Research Center\n\nPushing the Boundaries of PPL: EDR Tampering via PPLhost\n\nBy:Eli BirkanOriel Cochavi\n\nPublished:December 1, 2026\n\nCategories:MalwareThreat Research\n\nTags:EDRLSASSMimikatzPLLhostProof of ConceptProtected Process Light\n\nProtected Process Light\n\nWe analyzed a Windows security mechanism called Protected Process Light (PPL), to assess its effectiveness. PPL is designed to preven"
+   },
+   {
+    "tr_title": "Docker Sandboxes Açığının Geliştirici API Anahtarlarını Tehlikeye Atması",
+    "paragraph": "Docker Sandboxes sisteminde tespit edilen CVE-2026-136998 kodlu güvenlik açığı, üçüncü taraf yapay zeka araçlarının geliştiricilere ait Anthropic, OpenAI ve GitHub gibi API anahtarlarını çalmasına olanak tanımıştır. Endor Labs araştırmacısı Peyton Kennedy tarafından keşfedilen zafiyetin, Docker'ın 0.43.0 sürümüyle gelen onay sistemindeki bir mantık hatasından kaynaklandığı belirtilmiştir. Araştırmaya göre, bir kit için verilen onay, kitin sonraki güncellemelerinde onaylanmamış alan adlarına veri",
+    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+    "full_text": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach.\n\nAfter one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs researche"
+   },
+   {
+    "tr_title": "Hugging Face ve GitHub'da Sahte Oyun Hileleri Yayılması",
+    "paragraph": "Yazılım tedarik zinciri güvenlik şirketi JFrog, Hugging Face ve GitHub platformlarında 5.000'den fazla sahte oyun hilesi ve bot yazılımı içeren zararlı içerik tespit etmiştir. Siber tehdit aktörlerinin, 3.501 Hugging Face sayfası ve 1.559 GitHub deposu aracılığıyla Windows kullanıcılarını hedef alan bilgi çalma amaçlı zararlı yazılımlar dağıttığı belirtilmiştir. Saldırı zincirinde, kullanıcıların sahte yükleme komutlarını PowerShell üzerinden çalıştırmaya ikna edildiği veya şifreli arşiv dosyala",
+    "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+    "full_text": "Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559 GitHub repositories, all promoting supposed cheats, bots, and similar tools.\n\nIn the attack chain the researchers analyzed, the theft starts only when a visitor runs a downloaded installer or pastes a supplied install command into Windows.\n\nTo make th"
    }
   ]
  }
