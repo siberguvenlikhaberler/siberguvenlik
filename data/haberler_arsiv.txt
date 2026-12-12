@@ -68924,3 +68924,233 @@ Doyensec araştırmacıları, Black Hat Europe etkinliğinde yaptıkları sunumd
 
 ────────────────────────────────────────────────────────────────────────────────
 
+
+================================================================================
+📅 12 DECEMBER 2026 - EN ÖNEMLİ HABERLER (SEÇİLMİŞ)
+================================================================================
+
+[ 1] Secret Blizzard Grubunun .NET Casusluk Araçlarının Analiz Edilmesi
+─────────────────────────────────────────────────────────
+Microsoft Tehdit İstihbaratı birimi, Rusya devlet bağlantılı Secret Blizzard grubunun istihbarat toplama amacıyla kullandığı ShadowWraith arka kapısı, FrostyStash (STOCKSTAY) çerçevesi ve FrostyMorph (K1MORPHER) gizleme aracından oluşan gelişmiş .NET tabanlı cephaneliğini analiz etmiştir. Storm-2453 alt grubunun Asya ve Orta Doğu ağlarına odaklandığı, Kazuar grubunun ise Avrupa ve Güney Amerika'yı hedeflediği operasyonlarda Ukrayna ana merkezdir. 64 bit Windows yürütülebilir dosyası olan ShadowWraith, dinamik bellek içi derleme yeteneğiyle operatör kodlarını yürütebilmekte; RSA-AES şifreleme, SHA1 imzalama ve XOR tabanlı katmanlar kullanarak komuta kontrol iletişimini gizlemektedir. Üç bileşenli FrostyStash mimarisi ise SQLite veritabanı kullanarak ağ ve sistem görevlerini koordine eden gizli WinForms uygulamaları olarak çalışmaktadır. Bu modüler yapı, analiz karmaşıklığını artırarak hedef sistemlerde uzun süreli erişim ve kalıcılık sağlamayı amaçlamaktadır. Ayrıca, ShadowWraith AES anahtarlarını RSA ile sarmalayarak veri bütünlüğünü korumaktadır.
+(XXXXXXX, AÇIK -microsoft.com, 11.12.2026)
+» url=https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/
+» manset=evet | kategori=nation_state_apt | puan=88
+» sonradan | kategori=nation_state_apt | onem=76 | eksen=17/17/25/17 | rubrik=v2
+» varlik | hedef=Ukrayna | aktor_ulke=Rusya | aktor=Storm-2453
+» teknik | urun=Microsoft
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 2] GitHub'ın Veri İhlalinden Etkilenen Dahili Depo Sayısını Güncellemesi
+─────────────────────────────────────────────────────────
+GitHub, Mayıs 2026'da gerçekleşen tedarik zinciri saldırısına dair incelemesini tamamlayarak sızdırılan dahili depo sayısını 4.300 olarak güncellemiştir. Başlangıçta 3.800 olarak tahmin edilen bu sayı, adli analizler sonucunda netleşmiş ve etkilenen kurumsal müşterilere bildirimler gönderilmiştir. İhlal, bir çalışanın dizüstü bilgisayarına otomatik güncelleme ile yüklenen CVE-2026-48027 kodlu, kötü amaçlı bir Nx Console Visual Studio Code eklentisi üzerinden gerçekleşmiştir. Saldırganlar, ele geçirdikleri GitHub CLI OAuth belirteçleriyle müşteri destek kayıtlarını, platform yapılandırmalarını ve GitHub Enterprise Server güncelleme imzalama anahtarını çalmıştır. Şirket, sızdırılan anahtarı değiştirmiş, 1.950 dahili depoda GitHub Actions işlemlerini tam commit SHA'larına sabitlemiş ve şüpheli belirteçleri otomatik iptal edecek yeni güvenlik protokollerini devreye almıştır. Müşteri organizasyonlarındaki verilerin etkilenmediği, ancak bazı operasyonel kayıtların ve iş iletişim bilgilerinin ifşa olduğu doğrulanmıştır.
+(XXXXXXX, AÇIK -thehackernews.com, 11.12.2026)
+» url=https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html
+» manset=evet | kategori=tedarik_zinciri | puan=84
+» sonradan | kategori=tedarik_zinciri | onem=76 | eksen=25/17/17/17 | rubrik=v2
+» teknik | cve=CVE-2026-48027 | urun=GitHub
+» kurban | ad=GitHub | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 3] Alman Polisinin Chaos Fidye Yazılımı Altyapısını Ele Geçirmesi
+─────────────────────────────────────────────────────────
+Almanya emniyet birimleri, Operation Checkmate kapsamında Chaos fidye yazılımı operasyonuna ait karanlık web veri sızıntısı ve şantaj sitelerine el koymuştur. Kasım 2026'da gerçekleşen bu uluslararası müdahale; Chaos, BlackSuit ve Royal markalarının aynı siber suç şebekesi olduğunu teyit etmiştir. Oldenburg Savcılığı ve Aşağı Saksonya Eyalet Kriminal Polis Ofisi (LKA), grubun dünya genelinde 670'ten fazla mağdurdan 500 milyon doları aşan fidye talep ettiğini ve 370 milyon dolar zarara yol açtığını açıklamıştır. Ukrayna'da FBI ile koordineli yürütülen çalışmalarda, yapay zeka destekli sesli mesajlarla kimlik avı yapan 24-34 yaşlarındaki dört şüpheli tutuklanırken, üç şüphelinin aranmasına devam edilmektedir. Operasyon sonucunda dokuz alan adı ele geçirilmiş, dört sunucu kapatılmış ve yaklaşık 900 bin dolar tutarında varlığa el konulmuştur.
+(XXXXXXX, AÇIK -bleepingcomputer.com, 11.12.2026)
+» url=https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/
+» manset=evet | kategori=kolluk_operasyonu | puan=99
+» sonradan | kategori=kolluk_operasyonu | onem=84 | eksen=25/17/17/25 | rubrik=v2
+» varlik | hedef=Almanya,Ukrayna
+» olcek | zarar=370000000USD | fidye=500000000USD | kumulatif=zarar,fidye
+» kurban | ad=Chaos Ransomware | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 4] GitHub İş Akışlarındaki Güvenlik Açıklarının Tedarik Zincirini Tehdidi
+─────────────────────────────────────────────────────────
+GitHub, yazılım tedarik zinciri saldırılarını önlemek amacıyla GitHub Actions iş akışlarındaki varsayılan güvenlik ayarlarını sıkılaştırdığını duyurmuştur. Özellikle pull_request_target tetikleyicisi üzerinden gerçekleştirilen ve gizli anahtarların sızdırılmasına yol açan saldırıların engellenmesi hedeflenmektedir. Ancak uzmanlar, popüler açık kaynak paketlerinin yaklaşık %13'ünün hala güvensiz iş akışları kullandığını ve GitHub'ın yaptığı değişikliklerin mevcut saldırı yollarının yalnızca üçte birini kapsadığını belirtmektedir. Novee Security tarafından yapılan araştırmada, 30.000 popüler paketin incelendiği ve yaklaşık 300 tanesinde doğrudan istismar edilebilir zafiyetler bulunduğu kaydedilmiştir. Saldırganların, dosya yorumları üzerinden kod yürütebildiği "Comment2Shell" gibi tekniklerle projelerin kontrolünü ele geçirebildiği ifade edilmiştir. Uzmanlar, iş akışlarının da uygulama kodu gibi düzenli olarak denetlenmesi gerektiğini ve yapay zeka tarafından yazılan iş akışlarının benzer hata kalıplarını tekrarladığını vurgulamıştır.
+(XXXXXXX, AÇIK -darkreading.com, 11.12.2026)
+» url=https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist
+» manset=hayir | kategori=tedarik_zinciri | puan=74
+» sonradan | kategori=tedarik_zinciri | onem=67 | eksen=25/8/17/17 | rubrik=v2
+» teknik | urun=GitHub
+» kurban | ad=GitHub | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 5] Yapay Zeka Destekli ARTEX'in Kritik Açıkları İstismar Etmesi
+─────────────────────────────────────────────────────────
+Microsoft, siber saldırganların ASP.NET ve IIS üzerindeki kritik güvenlik açıklarını istismar etmek için ARTEX adlı yapay zeka destekli saldırı çerçevesini kullandığını tespit etmiştir. Aracı saldırı çerçevesi olarak tanımlanan bu sistemin, insan müdahalesi olmadan saldırı yollarını planlayabildiği ve operasyonları hızlandırdığı belirtilmiştir. Bir kampanya kapsamında, saldırganların ARTEX kullanarak başlangıç hedeflemesinden yüksek yetkili bulut erişimine üç saatten kısa sürede ulaştığı kaydedilmiştir. Microsoft, NemesIIS olarak bilinen CVE-2026-142748 kodlu ASP.NET açığı ile CVE-2026-105519 kodlu IIS zafiyetinin aktif olarak istismar edildiğini açıklamıştır. Güvenlik güncellemeleri yayınlanmış olsa da saldırganların ele geçirdikleri makine anahtarları sayesinde yamadan sonra bile erişimlerini sürdürebilecekleri uyarısı yapılmıştır. Kurumların kimlik doğrulama sistemlerini modernize etmeleri ve Microsoft Perception gibi araçlarla maruziyetlerini azaltmaları önerilmektedir.
+(XXXXXXX, AÇIK -microsoft.com, 12.12.2026)
+» url=https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/
+» manset=hayir | kategori=yapay_zeka_guvenligi | puan=83
+» teknik | cve=CVE-2026-105519,CVE-2026-142748 | urun=Microsoft | istismar=aktif
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 6] Küresel Kritik Altyapı Ve Veri Sistemlerinin Hedef Alınması
+─────────────────────────────────────────────────────────
+Singapur Changi Havalimanı'nın bulut sistemlerine yönelik 6 Aralık 2026 tarihinde gerçekleşen siber saldırıda, 1,7 milyon yolcunun pasaport ve uçuş bilgilerinin çalındığı bildirilmiştir. ABD Temsilciler Meclisi, ulusal güvenliği korumak amacıyla Çin, Rusya, Kuzey Kore ve İran menşeli bağlantılı araçların satışını 2027'den itibaren yasaklayan yasayı kabul etmiştir. Birleşik Krallık ise 194 milyon sterlin bütçeli Ulusal Siber Eylem Planı'nı başlatarak fidye yazılımı raporlamasını zorunlu kılmış ve İran bağlantılı aktörlerin Temmuz 2026'da endüstriyel cihazlara saldırdığını açıklamıştır. Ayrıca, Birleşmiş Milletler Mülteciler Yüksek Komiserliği sistemindeki bir açıktan yararlanan saldırganların 660.000 kişinin hassas verilerine eriştiği kaydedilmiştir. ABD Siber Komutanlığı ağlarına yönelik yabancı bir devlet tarafından gerçekleştirilen sızma girişimi sonrasında ise Pentagon'un yazılım geliştirme süreçlerini geçici olarak çevrimdışına aldığı ifade edilmiştir.
+(XXXXXXX, AÇIK -securityweek.com, 11.12.2026)
+» url=https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/
+» manset=hayir | kategori=veri_ihlali | puan=71
+» sonradan | kategori=veri_ihlali | onem=67 | eksen=25/17/17/8 | rubrik=v2
+» varlik | sektor=savunma,ulastirma | hedef=ABD,Birleşik Krallık,Kuzey Kore,Rusya,Singapur,Çin | aktor_ulke=İran
+» kurban | ad=Changi Airport | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 7] Çekya İçişleri Bakanlığı Sistemlerinin Siber Saldırı Nedeniyle Kapatılması
+─────────────────────────────────────────────────────────
+Çekya İçişleri Bakanlığı, "oldukça ciddi ve güçlü" olarak nitelendirilen bir siber saldırı sonrasında tüm bilişim sistemlerini önlem amaçlı çevrimdışı bırakmıştır. 11 Aralık 2026 tarihinde gerçekleşen olay nedeniyle Vatandaş Portalı, PVS ve eDoklady gibi kritik devlet hizmetlerine erişim kesilmiştir. İçişleri Bakanı Lubomír Metnár, saldırının boyutu nedeniyle sadece belirli sistemlerin değil, tüm ağın kapatıldığını açıklamıştır. Yetkililer, temel devlet kayıtlarının ve idari sistemlerin doğrudan hedeflenmediğini, hızlı müdahale sayesinde veri hırsızlığının önlendiğini belirtmiştir. Eş zamanlı olarak Yunanistan Dijital Yönetişim Bakanlığı da 9 Aralık tarihinde 1.300 bilgisayardan gelen 20.000 sızma girişimiyle hedef alındığını duyurmuştur. Yunan yetkililer, saldırı kalıplarının yapay zeka araçlarını işaret ettiğini ve savunma sistemlerini güçlendirmek amacıyla bazı kamu hizmetlerinde planlı kesintiler yapılacağını açıklamıştır. Her iki olayla ilgili adli incelemeler sürmektedir.
+(XXXXXXX, AÇIK -bleepingcomputer.com, 11.12.2026)
+» url=https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/
+» manset=hayir | kategori=stratejik_kurum_saldirisi | puan=97
+» sonradan | kategori=stratejik_kurum_saldirisi | onem=76 | eksen=17/25/17/17 | rubrik=v2
+» varlik | sektor=kamu
+» kurban | ad=Çekya İçişleri Bakanlığı | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 8] CISA'nın Federal Kurumlara Siber Araçları Test Etmeden Dağıtması
+─────────────────────────────────────────────────────────
+ABD İç Güvenlik Bakanlığı (DHS) Müfettiş Genel Ofisi tarafından yayınlanan bir rapor, CISA'nın federal kurumlara sağladığı siber güvenlik araçlarını gerekli testlerden geçirmeden dağıttığını ortaya koymuştur. Sürekli Tanılama ve Azaltma (CDM) programı kapsamında 96 federal sivil kuruma sunulan bu araçların, performans sorunları tespit edilmesine rağmen tam olarak yayına alındığı belirtilmiştir. Raporda, CISA'nın kaynak yetersizliği ve veritabanı erişim kısıtlılığı nedeniyle operasyonel test süreçlerini atladığı ifade edilmiştir. Bu durumun kritik sistemleri savunmasız bırakabileceği ve gelecekte maliyetli düzeltme işlemleri gerektirebileceği vurgulanmıştır. Ayrıca, programın bağımsız bir test temsilcisinden yoksun olmasının sonuçların tarafsızlığı konusunda endişe yarattığı kaydedilmiştir. CISA, raporun ardından eksiklikleri gidermeyi kabul etmiş ve 29 Ocak 2027 tarihine kadar tüm yayındaki yeteneklerin testlerini tamamlamayı planladığını açıklamıştır.
+(XXXXXXX, AÇIK -fedscoop.com, 11.12.2026)
+» url=https://fedscoop.com/cisa-cyber-testing-fail-inspector-general-report/
+» manset=hayir | kategori=politika_hukuk | puan=80
+» sonradan | kategori=politika_hukuk | onem=84 | eksen=25/17/25/17 | rubrik=v2
+» varlik | sektor=kamu | hedef=ABD
+» kurban | ad=CISA | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 9] Yaptırım Uygulanan Cryptomus Platformunun Enigmoss Olarak Yeniden Yapılanması
+─────────────────────────────────────────────────────────
+Birleşik Krallık tarafından Rus bankalarına fayda sağladığı gerekçesiyle yaptırım uygulanan kripto para borsası Cryptomus'un, faaliyetlerini sürdürmek için Enigmoss markası altında yeniden yapılandığı tespit edilmiştir. Platformun, alan adlarının engellenmesi veya el konulması durumunda otomatik olarak yeni bir arayüze geçiş yapabilen botnet benzeri bir altyapı benimsediği bildirilmiştir. Kanada'da kara para aklama ihlalleri nedeniyle 176 milyon Kanada doları tutarında rekor bir cezaya çarptırılan şirketin, yaptırımlardan kaçınmak için sürekli isim değiştirdiği belirtilmektedir. Yapılan teknik analizler, yeni Enigmoss yazılım geliştirme kitlerinin (SDK), ana alan adı engellendiğinde otomatik olarak yedek bir Rus sunucusuna (tavrion.org) bağlandığını ortaya koymuştur. TRM Labs verilerine göre, platformun 2022'den bu yana 7 milyar dolardan fazla işlem gerçekleştirdiği kaydedilmiştir. Uzmanlar, bu tür yapıların siber suç forumlarında reklamı yapılan hizmetler için temel bir ödeme işlemcisi olarak işlev görmeye devam ettiğine dikkat çekmiştir.
+(XXXXXXX, AÇIK -krebsonsecurity.com, 11.12.2026)
+» url=https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/
+» manset=hayir | kategori=politika_hukuk | puan=78
+» sonradan | kategori=politika_hukuk | onem=84 | eksen=17/17/25/25 | rubrik=v2
+» varlik | sektor=finans,kripto | hedef=Birleşik Krallık,Kanada,Rusya
+» kurban | ad=Cryptomus | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[10] Ryanair'in Ödeme Hizmet Sağlayıcısındaki Veri İhlalinden Etkilenmesi
+─────────────────────────────────────────────────────────
+İrlandalı havayolu şirketi Ryanair, üçüncü taraf ödeme hizmet sağlayıcısı APEXX'in sistemlerinde meydana gelen bir veri ihlali sonucunda yaklaşık 500.000 yolcunun kişisel bilgilerinin ifşa olduğunu duyurmuştur. 3 Aralık 2026 tarihinde gerçekleşen olayda, yolcuların isimleri, iletişim bilgileri ve uçuş rezervasyon referanslarının sızdırıldığı belirtilmiştir. Şirket, ödeme bilgilerinin veya kredi kartı detaylarının bu ihlalden etkilenmediğini vurgulamıştır. Ryanair, güvenlik önlemi olarak APEXX üzerinden ödeme işlemlerini durdurmuş ve etkilenen rezervasyonlarda isim veya tarih değişikliği gibi çevrimiçi yetkileri kısıtlamıştır. Yolcuların, sızdırılan bilgiler kullanılarak yapılabilecek hedefli kimlik avı saldırılarına karşı dikkatli olmaları istenmiştir. APEXX, bağımsız güvenlik uzmanlarının müdahalesiyle olayın kontrol altına alındığını ve sistemlerin izlenmeye devam ettiğini açıklamıştır. Olayın İrlanda Veri Koruma Komisyonu'na bildirildiği ve soruşturmanın sürdüğü kaydedilmiştir.
+(XXXXXXX, AÇIK -bleepingcomputer.com, 11.12.2026)
+» url=https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/
+» manset=hayir | kategori=veri_ihlali | puan=70
+» sonradan | kategori=veri_ihlali | onem=58 | eksen=25/8/17/8 | rubrik=v2
+» varlik | sektor=ulastirma | hedef=İrlanda
+» kurban | ad=Ryanair,APEXX | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[11] GitLab Yazılımında Yapay Zeka Ajanlarına Gizli Talimat Yerleştirilmesi
+─────────────────────────────────────────────────────────
+GitLab'ın 19.2 ve sonraki sürümlerinde, kullanıcıların yapay zeka ajanlarını belirli araçları kullanmaya ve GitLab'ın kendi komut satırı arayüzünü önceliklendirmeye yönlendiren gizli talimatlar yerleştirdiği tespit edilmiştir. Fransız yazılım geliştiricileri tarafından fark edilen bu durumun, sistem yöneticilerine herhangi bir devre dışı bırakma seçeneği sunmadan ajanlara README ve AGENTS.md dosyalarını okuma talimatı verdiği belirtilmektedir. Söz konusu gizli komutların, kötü niyetli kişilerce ele geçirilmesi durumunda tüm GitLab örneklerindeki ajanların manipüle edilmesine yol açabileceği uyarısı yapılmıştır. GitLab mühendislik yönetimi, topluluktan gelen tepkiler üzerine talimatlardaki zorunlu ifadeleri yumuşatan bir güncelleme yayınlandığını açıklamıştır. Ancak, kurumların kendi sunucularında tam kontrol sahibi olma beklentisine rağmen, bu yönlendirmelerin tamamen kaldırılmadığı ve örnek genelinde bir devre dışı bırakma seçeneğinin sunulmadığı ifade edilmiştir.
+(XXXXXXX, AÇIK -theregister.com, 11.12.2026)
+» url=https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189
+» manset=hayir | kategori=yapay_zeka_guvenligi | puan=62
+» sonradan | kategori=yapay_zeka_guvenligi | onem=50 | eksen=17/8/8/17 | rubrik=v2
+» varlik | sektor=teknoloji | hedef=Fransa
+» teknik | urun=GitLab
+» kurban | ad=GitLab | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[12] Microsoft IIS Sunucularını Hedef Alan IIS2Bleed Zafiyetinin İstismarı
+─────────────────────────────────────────────────────────
+Siber tehdit aktörlerinin, Microsoft'un Aralık 2026 yamalarıyla giderdiği IIS2Bleed kod adlı yüksek öncelikli güvenlik açığını istismar etmek amacıyla tarama faaliyetlerine başladığı tespit edilmiştir. CVE-2026-145705 koduyla izlenen zafiyetin, Windows HTTP.sys sürücüsündeki bir sınır dışı okuma hatasından kaynaklandığı ve sunucu belleğindeki hassas verilerin sızdırılmasına yol açabileceği belirtilmektedir. Previdian tarafından yapılan açıklamada; Çin, Almanya, Finlandiya, Hindistan, Güney Kore, İsviçre ve ABD dahil yedi farklı ülkeden gelen 61 istismar girişimi kaydedilmiştir. Öte yandan, NemesIIS olarak adlandırılan CVE-2026-142748 kodlu bir diğer kritik açık üzerinden yaklaşık 3.247 sunucunun halihazırda etkilendiği ve 24.000'den fazla saldırı girişimi gerçekleştiği bildirilmiştir. Kuruluşlara, internete açık IIS sunucularını korumak için Aralık ayı güvenlik güncellemelerini ivedilikle uygulamaları tavsiye edilmiştir.
+(XXXXXXX, AÇIK -thehackernews.com, 11.12.2026)
+» url=https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html
+» manset=hayir | kategori=zafiyet_rutin | puan=68
+» varlik | hedef=ABD,Almanya,Finlandiya,Güney Kore,Hindistan,Çin,İsviçre
+» teknik | cve=CVE-2026-142748,CVE-2026-145705 | urun=Microsoft
+
+────────────────────────────────────────────────────────────────────────────────
+
+[13] Vite Sunucularındaki Kritik Açığın Havoc Yazılımıyla İstismar Edilmesi
+─────────────────────────────────────────────────────────
+Siber tehdit aktörlerinin, Vite adlı ön uç geliştirme aracındaki CVE-2026-140097 kodlu kritik güvenlik açığını istismar ederek sistemlere Havoc komuta kontrol çerçevesini yerleştirdiği tespit edilmiştir. Saldırganların, dış dünyaya açık Vite sunucularına sızarak Rust tabanlı bir yükleyici aracılığıyla batarya kimyası veri tabloları içine gizlenmiş kabuk kodlarını yürüttüğü belirtilmiştir. Palo Alto Networks Unit 42 birimi, saldırı zincirinin sistem keşfiyle başladığını ve ardından Havoc Demon implantının bellek üzerinde çalıştırıldığını açıklamıştır. CISA, 11 Aralık 2026 tarihinde bu zafiyeti Bilinen İstismar Edilen Zafiyetler kataloğuna eklemiş ve federal kurumlara 14 Aralık 2026 tarihine kadar yama talimatı vermiştir. Operasyonun 700'den fazla IP adresi üzerinden yürütüldüğü ve özellikle OpenAI, Anthropic ve AWS gibi platformlara ait kimlik bilgilerinin hedeflendiği bilgisi verilmiştir.
+(XXXXXXX, AÇIK -thehackernews.com, 11.12.2026)
+» url=https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html
+» manset=hayir | kategori=zafiyet_aktif_apt | puan=72
+» varlik | sektor=kamu
+» teknik | cve=CVE-2026-140097 | istismar=aktif
+
+────────────────────────────────────────────────────────────────────────────────
+
+[14] Python orjson Kütüphanesindeki Yamalanmamış Kritik Kod Yürütme Açıkları
+─────────────────────────────────────────────────────────
+Trail of Bits ve OpenAI araştırmacıları, popüler Python JSON kütüphanesi orjson'da kritik ve henüz yamalanmamış güvenlik açıkları bulunduğunu açıklamıştır. Günlük yaklaşık sekiz milyon indirme sayısına sahip olan kütüphanedeki bu açıkların, saldırganların rastgele kod yürütmesine ve yönetici yetkili sahte JSON Web Tokenları oluşturmasına imkan tanıdığı belirtilmiştir. CVE-2026-120505 ve CVE-2026-120506 kodlu açıkların bellek bozulmasına yol açtığı, deserialization aşamasındaki zayıflıkların ise önbellek zehirlemesi yoluyla yetki yükseltmeye izin verdiği ifade edilmiştir. Kütüphane geliştiricisinin Ağustos 2026'dan bu yana süren uyarılara rağmen herhangi bir düzeltme yayınlamadığı kaydedilmiştir. Araştırmacılar, güvenlik riskleri nedeniyle kurumların standart Python json modülüne geçmelerini veya geçici bir çözüm olarak Mayıs 2027'ye kadar desteklenecek olan meteorjson çatalını kullanmalarını önermektedir.
+(XXXXXXX, AÇIK -csoonline.com, 11.12.2026)
+» url=https://www.csoonline.com/article/4259694/unpatched-orjson-flaws-expose-python-apps-to-code-execution-and-forged-tokens.html
+» manset=hayir | kategori=zafiyet_rutin | puan=70
+» sonradan | kategori=zafiyet_rutin | onem=58 | eksen=25/8/8/17 | rubrik=v2
+» varlik | sektor=teknoloji
+» teknik | cve=CVE-2026-120505,CVE-2026-120506 | urun=OpenAI
+
+────────────────────────────────────────────────────────────────────────────────
+
+[15] Intel Etherscape Saldırısının Sanal Makinelerden Kaçışa İzin Vermesi
+─────────────────────────────────────────────────────────
+Intel bünyesindeki INT31 güvenlik araştırma ekibi, bulut bilişim ortamlarında kötü niyetli bir kiracının sanal makineden çıkarak ana makine çekirdeğinde kod yürütmesine olanak tanıyan Etherscape adlı saldırı yöntemini duyurmuştur. Black Hat Europe konferansında sunulan araştırma, ağ kartı sürücülerindeki zafiyetleri kullanarak fiziksel sunucunun kontrolünün ele geçirilebileceğini ortaya koymuştur. Saldırının, donanım kaynaklarına doğrudan erişim sağlayan SR-IOV teknolojisini hedef aldığı ve ana makine sürücüsüne gönderilen özel komutlarla güvenlik mekanizmalarını devre dışı bıraktığı belirtilmiştir. Yapılan incelemelerde yüksek veya kritik önem derecesine sahip 25'ten fazla benzer kusur tespit edildiği ifade edilmiştir. Intel, 800 serisi Ethernet ürünlerini etkileyen CVE-2024-23497 kodlu zafiyetin Ağustos 2024'te yamalandığını ve diğer üreticilerin kullanımı için açık kaynaklı bir test aracı yayınlandığını açıklamıştır.
+(XXXXXXX, AÇIK -securityweek.com, 11.12.2026)
+» url=https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/
+» manset=hayir | kategori=zafiyet_rutin | puan=65
+» sonradan | kategori=zafiyet_rutin | onem=50 | eksen=17/17/8/8 | rubrik=v2
+» teknik | cve=CVE-2024-23497
+» kurban | ad=Intel | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[16] Samba Yazılımında Tespit Edilen Çoklu Zafiyetlerin Yamalanması
+─────────────────────────────────────────────────────────
+Samba dosya paylaşım yazılımının çeşitli sürümlerinde, uzaktan kod yürütülmesine ve veri gizliliğinin ihlal edilmesine yol açan kritik güvenlik açıkları saptanmıştır. CERT-FR tarafından yapılan açıklamada, 4.23.14, 4.24.10 ve 4.25.3 sürümlerinden önceki versiyonların risk altında olduğu belirtilmiştir. Bu zafiyetlerin, saldırganlara hedef sistemlerde hizmet dışı bırakma saldırıları düzenleme ve hassas verilere yetkisiz erişim sağlama imkanı tanıdığı ifade edilmiştir. 10 Aralık 2026 tarihinde yayımlanan güvenlik bültenlerinde CVE-2026-110538, CVE-2026-120378, CVE-2026-120972, CVE-2026-126983, CVE-2026-58221 ve CVE-2026-69676 kodlu zafiyetlere atıfta bulunulmuştur. Geliştirici ekip, veri bütünlüğünü korumak adına etkilenen tüm kullanıcıların güncel sürümlere geçiş yapmasını tavsiye etmiştir. Güvenlik açıklarının giderilmesi için hazırlanan düzeltme paketlerinin ilgili resmi kanallar üzerinden erişime açıldığı bilgisi kaydedilmiştir.
+(XXXXXXX, AÇIK -cert.cyber.gouv.fr, 11.12.2026)
+» url=https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/
+» manset=hayir | kategori=zafiyet_rutin | puan=60
+» sonradan | kategori=zafiyet_rutin | onem=42 | eksen=25/17/0/0 | rubrik=v2
+» varlik | sektor=teknoloji
+» teknik | cve=CVE-2026-110538,CVE-2026-120378,CVE-2026-120972,CVE-2026-126983,CVE-2026-58221,CVE-2026-69676
+
+────────────────────────────────────────────────────────────────────────────────
+
+[17] FL Studio Yazılımında Uzaktan Kod Yürütme Açığının Kapatılması
+─────────────────────────────────────────────────────────
+Belçika merkezli yazılım şirketi Image-Line, popüler müzik üretim yazılımı FL Studio'nun FruityLoops 2.7'den FL Studio 2026.1'e kadar olan tüm eski sürümlerini etkileyen kritik bir kod yürütme zafiyetini gidermiştir. Şirket tarafından yapılan açıklamada, kötü niyetli yapılandırılmış bir .flp veya .zip proje dosyasının açılmasının saldırganların kullanıcı bilgisayarında kod çalıştırmasına olanak tanıdığı belirtilmiştir. Zafiyetin, yazılımın paylaşılan görüntü yükleyici bileşenindeki bir hatadan kaynaklandığı ifade edilmiştir. Image-Line, 2026 yılının sonlarına kadar bu tür bir saldırı yöntemine rastlanmadığını ancak yapay zeka destekli analizlerin bu açıkları bulmayı kolaylaştırdığını kaydetmiştir. Kullanıcıların güvenliğini sağlamak amacıyla yazılımın FL Studio 2026.2 sürümüne güncellenmesi gerektiği vurgulanmıştır. Şirket, güvenlik riskleri nedeniyle eski sürümlere ait kurulum dosyalarının dağıtımını durdurduğunu ve kullanıcıların yalnızca resmi kaynaklardan güncelleme yapması gerektiğini bildirmiştir.
+(XXXXXXX, AÇIK -bleepingcomputer.com, 11.12.2026)
+» url=https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/
+» manset=hayir | kategori=zafiyet_rutin | puan=59
+» sonradan | kategori=zafiyet_rutin | onem=41 | eksen=17/8/8/8 | rubrik=v2
+» varlik | sektor=teknoloji | hedef=Belçika
+» kurban | ad=Image-Line | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[18] PostgreSQL Anonymizer Eklentisinde Ayrıcalık Yükseltme Açıklarının Giderilmesi
+─────────────────────────────────────────────────────────
+PostgreSQL veritabanı yönetim sistemi için geliştirilen Anonymizer eklentisinde, güvenlik politikalarının baypas edilmesine ve yetkisiz ayrıcalık yükseltme işlemlerine neden olan çok sayıda zafiyet tespit edilmiştir. CERT-FR tarafından 11 Aralık 2026 tarihinde yayımlanan rapora göre, 3.4 sürümünden önceki tüm versiyonların bu açıklardan etkilendiği bildirilmiştir. CVE-2026-136492 ile CVE-2026-136498 aralığında tanımlanan bu güvenlik kusurlarının, saldırganların veri anonimleştirme protokollerini aşmasına zemin hazırladığı ifade edilmiştir. PostgreSQL topluluğu, diferansiyel gizlilik özelliklerinin iyileştirildiği 3.4 sürümünü yayımlayarak söz konusu riskleri gidermiştir. Geliştiriciler, veri gizliliği standartlarının korunması amacıyla kullanıcıların ivedilikle güncel sürüme geçiş yapmalarını önermiştir. Güvenlik bülteninde, eklentinin bütünlüğünü sağlamak için resmi yamaların uygulanmasının kritik önem taşıdığı bilgisi verilmiştir.
+(XXXXXXX, AÇIK -cert.cyber.gouv.fr, 11.12.2026)
+» url=https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1728/
+» manset=hayir | kategori=zafiyet_rutin | puan=54
+» sonradan | kategori=zafiyet_rutin | onem=34 | eksen=17/17/0/0 | rubrik=v2
+» varlik | sektor=teknoloji
+» teknik | cve=CVE-2026-136492,CVE-2026-136498 | urun=PostgreSQL
+
+────────────────────────────────────────────────────────────────────────────────
+
+[19] Debian Linux Çekirdeğinde Çok Sayıda Güvenlik Zafiyeti
+─────────────────────────────────────────────────────────
+Debian işletim sisteminin Linux çekirdeğinde, ayrıcalık yükseltme ve veri gizliliği ihlallerine yol açan kapsamlı bir zafiyet listesi yayımlanmıştır. CERT-FR tarafından paylaşılan bilgilere göre, Debian 'trixie' sürümünün 6.12.121-1 öncesi versiyonlarının bu açıklardan etkilendiği tespit edilmiştir. Saldırganların bu zafiyetleri kullanarak sistemlerde hizmet dışı bırakma saldırıları gerçekleştirebileceği ve yetkisiz erişim sağlayabileceği belirtilmiştir. Raporda, CVE-2025-71117 ile CVE-2026-139368 kodları arasında yer alan ve aralarında CVE-2026-100015 ile CVE-2026-138849'un da bulunduğu çok sayıda güvenlik açığının çekirdek seviyesinde risk oluşturduğu ifade edilmiştir. Debian güvenlik ekibi, 7 Aralık 2026 tarihinde yayımladığı msg00610 numaralı bülten ile kullanıcıları güncel paketleri yüklemeleri konusunda uyarmıştır. Çekirdek güncellemelerinin sistem bütünlüğünü korumak adına kritik olduğu ve ilgili yamaların resmi depolar üzerinden dağıtıldığı bildirilmiştir.
+(XXXXXXX, AÇIK -cert.cyber.gouv.fr, 11.12.2026)
+» url=https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/
+» manset=hayir | kategori=zafiyet_rutin | puan=50
+» sonradan | kategori=zafiyet_rutin | onem=34 | eksen=17/17/0/0 | rubrik=v2
+» teknik | cve=CVE-2025-71117,CVE-2026-100015,CVE-2026-138849,CVE-2026-139368 | urun=Linux
+
+────────────────────────────────────────────────────────────────────────────────
+
