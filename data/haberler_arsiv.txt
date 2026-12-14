@@ -69227,3 +69227,85 @@ Donanım cüzdanı üreticisi Ledger, yazılım geliştirme kitindeki (SDK) bir 
 
 ────────────────────────────────────────────────────────────────────────────────
 
+
+================================================================================
+📅 14 DECEMBER 2026 - EN ÖNEMLİ HABERLER (SEÇİLMİŞ)
+================================================================================
+
+[ 1] Cloudflare'in Belçika'daki 1.1.1.1 DNS Hizmetini Durdurma Kararı Alması
+─────────────────────────────────────────────────────────
+Cloudflare, telif hakkı ihlali yapan web sitelerini engellemeye yönelik mahkeme kararı nedeniyle 2 Ocak 2027 tarihinden itibaren Belçika'daki 1.1.1.1 DNS hizmetini sonlandıracağını açıklamıştır. Brüksel Ticaret Mahkemesi, DAZN ve The 12th Player'ın talebi üzerine şirkete içerik engelleme zorunluluğu getirmiş ve uyulmaması durumunda günlük 100.000 Euro'ya kadar para cezası uygulanmasına hükmetmiştir. Cloudflare, DNS seviyesinde engellemenin teknik olarak uygun olmadığını ve gizlilik ilkeleriyle çeliştiğini savunarak karara itiraz etmiştir. Hizmetin durdurulmasının Belçika'daki hastaneler, bankalar ve kamu kurumları gibi meşru sitelere erişimi de olumsuz etkileyebileceği belirtilmiştir. Ayrıca, DNS ayarları sabitlenmiş olan nesnelerin interneti (IoT) cihazlarının işlevsiz kalabileceği uyarısı yapılmıştır. Benzer bir durumun Fransa'da Quad9 servisinin başına geldiği ve şirketin hizmetlerini geri çektiği hatırlatılmıştır. Google ve Cisco'nun DNS servislerinin de aynı mahkeme kararının hedefinde olduğu ifade edilmiştir.
+(XXXXXXX, AÇIK -bleepingcomputer.com, 13.12.2026)
+» url=https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/
+» manset=evet | kategori=politika_hukuk | puan=66
+» sonradan | kategori=politika_hukuk | onem=75 | eksen=17/8/25/25 | rubrik=v2
+» varlik | sektor=finans,kamu,saglik | hedef=Belçika,Fransa
+» olcek | ceza=100000EUR
+» kurban | ad=Cloudflare | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 2] Siber Saldırıya Uğrayan Woolworths'ün Manuel Tedarik Süreçlerine Geçmesi
+─────────────────────────────────────────────────────────
+Avustralya'nın perakende devi Woolworths, 4 Aralık ve 8 Aralık tarihlerinde gerçekleşen iki ayrı siber saldırı nedeniyle lojistik operasyonlarında ciddi aksamalar yaşandığını duyurmuştur. İlk saldırı şirketin sadakat programını devre dışı bırakırken, ikinci saldırı e-ticaret faaliyetlerinin geçici olarak durdurulmasına ve Avustralya ile Yeni Zelanda genelindeki mağazalarda ürün bulunabilirliğinin azalmasına yol açmıştır. Avustralya gıda pazarının yüzde 35'ini kontrol eden kurum, Noel öncesi yoğun dönemde stok akışını sürdürebilmek adına Google Sheets gibi manuel prosedürler ve sistem odaklı çözümlerin bir kombinasyonunu kullanmaya başlamıştır. Dağıtım merkezleri açık kalsa da sistemlerin güvenli şekilde eski haline getirilmesi için çalışmalar sürmektedir. Şirket, tedarik zincirindeki kesintileri gidermek amacıyla kaynak yönetimini eyalet bazında ve ürün kategorilerine göre kademeli olarak optimize etmektedir.
+(XXXXXXX, AÇIK -theregister.com, 14.12.2026)
+» url=https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291
+» manset=evet | kategori=stratejik_kurum_saldirisi | puan=86
+» varlik | sektor=perakende,ulastirma | hedef=Avustralya,Yeni Zelanda
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 3] HTML Etiketlerinde Gizlenen Çok Aşamalı Kimlik Avı Saldırısı
+─────────────────────────────────────────────────────────
+"December Salaris Bonus" temalı e-postalarla yayılan ve içinde zararlı ikili dosya yerine gelişmiş bir kimlik avı kiti barındıran HTML dosyası tespit edilmiştir. Güvenlik tarayıcılarını ve itibar crawler araçlarını atlatmak amacıyla "wildwoodlandingfl[.]com" adresindeki meşru bir emlak sitesinin içeriği, "display: none" stiliyle görünmez kılınan bir bölme içerisinde sunulmaktadır. İki aşamalı saldırıda, Base64 ile kodlanmış URL'yi çözen ilk aşama, "obfuscator.io" ile gizlenmiş "bel.js" dosyasını yükleyerek sayfayı sahte bir Microsoft giriş ekranına dönüştürmektedir. Kurbanların coğrafi konumlarını takip eden sistem, çalınan şifreleri iki kez 7041724610 numaralı Telegram botuna iletmektedir. Analizi zorlaştırmak amacıyla F12, Ctrl+U, Ctrl+S ve sağ tık gibi kritik kısayolların engellendiği saldırıda, kullanıcılar giriş sonrası Adobe InDesign "Publish Online" üzerinden yayınlanan bir belgeye ve kendi e-posta alan adlarına otomatik olarak yönlendirilmektedir.
+(XXXXXXX, AÇIK -isc.sans.edu, 14.12.2026)
+» url=https://isc.sans.edu/diary/rss/33622
+» manset=evet | kategori=phishing_sosyal_muhendislik | puan=35
+» sonradan | kategori=phishing_sosyal_muhendislik | onem=24 | eksen=0/8/8/8 | rubrik=v2
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 4] NemesIIS Açığının ABD Kurumları Dahil 96 Kuruluşu Etkilemesi
+─────────────────────────────────────────────────────────
+Microsoft'un 8 Aralık'ta yamaladığı CVE-2026-142748 kodlu NemesIIS güvenlik açığının, ABD federal hükümet birimleri dahil 96 kuruluşu etkilediği tespit edilmiştir. SOCRadar tarafından yayımlanan rapora göre, saldırganlar kamuya açık istismar kodunun yayınlanmasından yaklaşık beş buçuk saat sonra saldırılara başlamıştır. Operatörlerin 30'dan fazla ABD eyaletinde yerel ve federal sistemlere sızarak 150 adet web kabuğu yerleştirdiği ve 38 ana bilgisayarda SYSTEM seviyesinde yetki kazandığı bildirilmiştir. Saldırganların sistemlerden ASP.NET MachineKeys verilerini ele geçirdiği, bu durumun yama uygulandıktan sonra bile yeniden sızma riski oluşturduğu ifade edilmiştir. Analizler, saldırıların yapay zeka destekli otomasyon araçlarıyla hızlandırılmış olabileceğine dikkat çekmektedir. CISA, söz konusu zafiyeti aktif istismar edilenler kataloğuna eklemiştir.
+(XXXXXXX, AÇIK -securityaffairs.com, 14.12.2026)
+» url=https://securityaffairs.com/205454/hacking/nemesiis-exploitation-hits-96-organizations-including-us-government.html
+» manset=hayir | kategori=zafiyet_aktif_apt | puan=95
+» varlik | sektor=kamu | hedef=ABD
+» teknik | cve=CVE-2026-142748 | urun=Microsoft | istismar=aktif
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 5] F5 BIG-IP Erişim Politikası Yöneticisinde Kritik Zafiyet Tespiti
+─────────────────────────────────────────────────────────
+F5, BIG-IP Erişim Politikası Yöneticisi (APM) ürününde Sanal Masaüstü Altyapısı (VDI) profili yapılandırılmış sistemleri etkileyen CVE-2026-145717 kodlu kritik bir güvenlik açığı yayımlamıştır. Kimlik doğrulaması gerektirmeyen bu zafiyetin, saldırganların cihaz üzerinde rastgele kod çalıştırmasına imkan tanıdığı ve aktif olarak istismar edildiği bildirilmiştir. Sorunun, dinamik olarak değerlendirilen kodlardaki yönergelerin düzgün şekilde etkisiz hale getirilmemesinden kaynaklandığı ifade edilmiştir. CERT-EU, özellikle internete açık olan ve VDI profili kullanan örneklerin öncelikli olarak yamalanması gerektiğini vurgulamıştır. Yönetim arayüzüne erişimin kısıtlanmasının, veri düzlemindeki bu açığa karşı koruma sağlamadığı belirtilmiştir. Uzmanlar, sistemlerdeki yapılandırma dosyalarında beklenmedik değişikliklerin ve günlük kayıtlarındaki şüpheli etkinliklerin kontrol edilmesini önermiştir. Geçici bir çözüm olarak VDI profilinin kaldırılması veya özel kuralların uygulanması tavsiye edilmiştir. Cihazın tam güvenliği için ilgili mühendislik düzeltmelerinin yapılması gerektiği kaydedilmiştir.
+(XXXXXXX, AÇIK -, )
+» url=https://cert.europa.eu/publications/security-advisories/2026-025/
+» manset=hayir | kategori=zafiyet_aktif_apt | puan=87
+» sonradan | kategori=zafiyet_aktif_apt | onem=68 | eksen=17/17/17/17 | rubrik=v2
+» teknik | cve=CVE-2026-145717 | urun=F5 | istismar=aktif
+» kurban | ad=F5 | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 6] Vite Güvenlik Açığıyla Yapay Zeka Araçlarının Hedef Alınması
+─────────────────────────────────────────────────────────
+Siber tehdit aktörlerinin, Vite geliştirme çerçevesindeki CVE-2026-140097 kodlu kritik güvenlik açığını istismar ederek yapay zeka tabanlı kodlama araçlarını hedef aldığı tespit edilmiştir. Lupovis tarafından yayımlanan raporda, saldırganların Claude Code, OpenAI Codex ve Gemini CLI gibi araçlara ait kimlik bilgilerini çalmak amacıyla özel bir zararlı yazılım kullandığı belirtilmiştir. Söz konusu açığın, internete açık geliştirme sunucularında yetkisiz kod yürütülmesine ve hassas dosyaların okunmasına imkan tanıdığı ifade edilmiştir. Saldırganların Docker soketlerini kullanarak sistemde root yetki seviyesine ulaştığı ve çalınan verileri doğrudan HTTP istekleri üzerinden dışarı aktardığı kaydedilmiştir. CISA'nın söz konusu açığı aktif istismar edilen zafiyetler listesine eklediği ve federal kurumlara 14 Aralık 2026 tarihine kadar güncelleme talimatı verdiği bildirilmiştir.
+(XXXXXXX, AÇIK -thehackernews.com, 14.12.2026)
+» url=https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html
+» manset=hayir | kategori=zafiyet_rutin | puan=84
+» varlik | sektor=kamu,ulastirma
+» teknik | cve=CVE-2026-140097 | istismar=aktif
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 7] AB Dijital Kimlik Cüzdanı Kimlik Bilgileriyle Rüşvet Verilmesi
+─────────────────────────────────────────────────────────
+Araştırmacılar, Avrupa Birliği Dijital Kimlik Cüzdanı gibi sistemlerden alınan imzalı kimlik bilgilerinin otomatik rüşvet eylemleri için kanıt olarak kullanılabileceğini ortaya koymuştur. Hazırlanan dört farklı saldırı yöntemiyle, imzalı bir kaydın akıllı sözleşmeler veya güvenli donanımlarla eşleştirilerek tarafların birbirine güvenmesine gerek kalmadan ödeme yapılabildiği tespit edilmiştir. Bu durumun cüzdan sahiplerini ve veri toplayan hizmetleri risk altında bıraktığı belirtilmektedir. Avusturya'daki vatandaş girişimleri ve e-reçete sistemleri üzerinden yapılan simülasyonlarda, sistemin sunduğu imzalı makbuzların blokzinciri tabanlı programlar aracılığıyla rüşvet kanıtına dönüştürülebildiği ifade edilmiştir. Uzmanlar, bu tür suistimalleri önlemek amacıyla hizmet sağlayıcıların yalnızca gerekli durumlarda doğrulanabilir kayıtlar tutmasını ve inkar edilebilirlik özelliklerinin sisteme entegre edilmesini önermektedir.
+(XXXXXXX, AÇIK -helpnetsecurity.com, 14.12.2026)
+» url=https://www.helpnetsecurity.com/2026/12/14/digital-identity-bribery-eu-wallet-credentials/
+» manset=hayir | kategori=zafiyet_rutin | puan=63
+» varlik | sektor=kripto | hedef=AB
+
+────────────────────────────────────────────────────────────────────────────────
+
