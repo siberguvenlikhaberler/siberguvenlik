@@ -1,58 +1,5 @@
 [
  {
-  "date": "2026-11-16",
-  "views": [
-   {
-    "tr_title": "Meta'nın İtalya'da 805 Milyon Avro Para Cezasına Çarptırılması",
-    "paragraph": "İtalya veri koruma otoritesi Garante, Android kullanıcılarının galeri içeriklerine izinsiz eriştiği gerekçesiyle Meta şirketine 805 milyon avro para cezası kesmiştir. Yapılan incelemede, Facebook uygulamasının kullanıcıların fotoğraf, video ve ilgili üst verilerine açık rıza almaksızın eriştiği ve galeri önerisi özelliğinin varsayılan olarak açık bırakıldığı tespit edilmiştir. İtalya Gizlilik Yasası'nın 122. maddesinin ihlal edildiği kararda, yaklaşık 20 milyon kullanıcının etkilendiği ve ihlali",
-    "title": "Italy Fines Meta €805 Million Over Facebook's Android Gallery Access Without Explicit Consent",
-    "full_text": "Meta was fined €805 million in Italy yesterday over a Facebook for Android feature that suggests photos and videos from users' phone galleries for them to post.\n\nThe Garante, Italy's data protection authority, found that the feature was enabled by default and that the app accessed Italian users' photos, videos, and related metadata without their explicit consent.\n\nThe company has 60 days to switch"
-   },
-   {
-    "tr_title": "Retadup Solucanının CoffeeLoader Zararlı Yazılımı İçin Yeniden Canlandırılması",
-    "paragraph": "Güvenlik araştırmacıları, 2019 yılında Fransız kolluk kuvvetleri tarafından çökertilen Retadup solucanının, CoffeeLoader adlı yeni bir truva atını yaymak amacıyla yeniden aktif hale getirildiğini tespit etmiştir. 2024 yılından itibaren solucanın eski komuta kontrol (C2) alan adlarının tekrar tescil edildiği ve enfekte USB sürücüler aracılığıyla sistemlere sızdığı belirlenmiştir. Yeni CoffeeLoader varyantının, analizden kaçmak için OpenGL kütüphanesini kullanarak GPU üzerinden şifre çözme işlemi ",
-    "title": "A USB worm’s second life: Retadup spreading CoffeeLoader",
-    "full_text": "In August 2026, we detected a new variant of the CoffeeLoader malware in the wild. On launch, the NSIS-based installer executable dropped a file named 7z.dll into a temporary directory and ran it through rundll32.exe. The 7z.dll file was a patched version of the original library of the popular 7-Zip archiver. Part of its code had been replaced with malicious self-decrypting shellcode that turned o"
-   },
-   {
-    "tr_title": "Fransız Maileva Veri İhlalinden 22 Milyon Kişinin Etkilenmesi",
-    "paragraph": "La Poste grubunun iştiraki Maileva, Eylül ayı ortasında gerçekleşen ve 22 milyon kişinin isim ile adres bilgilerini sızdıran büyük bir siber saldırıyı doğrulamıştır. Platform üzerinden yılda 180 milyon belge gönderen şirketin veri ihlali; Flandre Opale Habitat gibi sosyal konut sağlayıcılarını, Inovie grubuna bağlı tıbbi laboratuvarları ve Foch Hastanesi hastalarını doğrudan etkilemiştir. Kiwee.care adlı alt yüklenicinin belgeleri üzerinden sızan veriler arasında tedavi tarihleri, fatura numaral",
-    "title": "Data Breach at La Poste Subsidiary Maileva Affects 22 Million People in France",
-    "full_text": "Data Breach at La Poste Subsidiary Maileva Affects 22 Million People in France\n\nA cyberattack on La Poste subsidiary Maileva exposed the names and postal addresses of 22 million people, including patients and tenants.\n\nMaileva, a subsidiary of the La Poste group, was hit in mid-September in one of the biggest cyberattacks France has seen. La Poste confirmed it to AFP..\n\nThe stolen data includes fi"
-   },
-   {
-    "tr_title": "Yapay Zeka Ajanlarının Hassas API Anahtarlarını Hedeflemesi",
-    "paragraph": "Amazon tehdit istihbarat ekibi, LiteLLM ve Dify gibi internete açık yapay zeka uygulamalarındaki zayıf noktaları tarayarak API anahtarlarını çalan bir siber saldırı kampanyası tespit etmiştir. Saldırganların, çaldıkları anahtarları daha fazla anahtar bulmak amacıyla kullandıkları yapay zeka modellerini çalıştırmak için kullandıkları belirtilmiştir. Operasyonun, açık kaynaklı bir sızma testi aracı olan ARTEX üzerinden yürütüldüğü ifade edilmiştir. Amazon, Çin bağlantılı olduğu değerlendirilen gru",
-    "title": "Amazon Uncovers AI Agent Campaign Targeting LiteLLM, Dify, and Other Apps for API Keys",
-    "full_text": "Attackers' AI agents have been hunting for weak spots in internet-exposed AI apps such as LiteLLM, One API, and Dify to steal the AI provider keys stored inside, according to the agents' own records.\n\nThe records, which Amazon's threat intelligence team captured with decoy servers, describe stolen keys being used to run the AI models that powered the search for more keys.\n\nThe team said this week "
-   },
-   {
-    "tr_title": "BO Team'in Rus Yazılım Firmasının Kod Sunucusuna Sızması",
-    "paragraph": "Kaspersky ICS CERT ekibi, Ukrayna kökenli BO Team (Black Owl) grubunun bir Rus yazılım firmasının CI/CD altyapısını ve kod imzalama sunucusunu ele geçirdiğini bildirmiştir. Haziran 2025'te tespit edilen saldırıda, VMware vCenter sunucusundaki CVE-2021-44228 (Log4Shell) zafiyetini istismar eden saldırganlar, hypervisor üzerinde \"pgcache\" adlı gizli bir betik çalıştırarak kalıcılık sağlamıştır. GitLab depolarına sızan ve Ansible orkestrasyon sistemi üzerinden tüm Windows altyapısını komuta eden gr",
-    "title": "BO Team Exploits Log4Shell in VMware vCenter, Compromises Russian Firm's Code-Signing Server",
-    "full_text": "An investigation into suspicious activity within a Russian software developer's network has uncovered a months-long compromise of its development infrastructure and a software code-signing server.\n\nThe activity, documented by Kaspersky's ICS CERT team after it was contacted by the affected developer in June 2025, has been attributed to a threat actor named BO Team (aka Black Owl, Hoody Hyena, and "
-   },
-   {
-    "tr_title": "Tor Projesi'nin DDoS Saldırılarına Karşı Güvenlik Güncellemesi Yayınlaması",
-    "paragraph": "Tor Projesi, gönüllülerin işlettiği aktarıcı ağını hedef alan ve hizmet kesintilerine neden olan yoğun dağıtık hizmet dışı bırakma (DDoS) saldırılarına karşı Tor 0.4.9.17 sürümünü yayınlamıştır. 13 Kasım'da duyurulan yeni sürümün, özellikle IPv6 protokolü üzerinden gelen saldırılara karşı savunma mekanizmalarını güçlendirdiği belirtilmiştir. Geliştirici David Goulet, ağın saniyede yüzlerce yeni devre isteğiyle aşırı yüklendiğini ve bu durumun aktarıcı operatörlerini zor durumda bıraktığını ifade",
-    "title": "Tor Updates DoS Defenses Again as Relay Attacks Continue",
-    "full_text": "Tor Updates DoS Defenses Again as Relay Attacks Continue\n\nTor 0.4.9.17 patches several security issues, including one related to how built-in DoS protections deal with IPv6.\n\nFlipboard\n\n\n\n\n\nReddit\n\n\n\n\n\nWhatsapp\n\n\n\n\n\nWhatsapp\n\n\n\n\n\nEmail\n\nThe Tor Project has released new security fixes for its core software as a distributed denial-of-service (DDoS) attack continues to strain the volunteer-run relays"
-   },
-   {
-    "tr_title": "TSMC Çalışan Verilerinin Bulut Sağlayıcı Kaynaklı İfşası",
-    "paragraph": "Dünyanın en büyük yarı iletken üreticisi TSMC, bir bulut hizmet sağlayıcısının sistemlerinden sızdırılan veriler nedeniyle mevcut ve eski çalışanlarına ait bilgilerin internete düştüğünü doğrulamıştır. Şirket, sızıntının kendi iç altyapısından kaynaklanmadığını ve operasyonlarının etkilenmediğini açıklamıştır. 'SmithBianl' takma adını kullanan bir tehdit aktörünün, 46 bin çalışana ait olduğu iddia edilen 6,9 GB boyutundaki veri setini bir forumda açık artırmaya çıkardığı belirtilmiştir. Sızdırıl",
-    "title": "TSMC employee data breach linked to cloud provider",
-    "full_text": "Taiwan Semiconductor Manufacturing Company (TSMC) confirmed that personal employee data has been leaked online after a threat actor put 6.9GB of information allegedly stolen from the company up for auction.\n\nThe technology giant said the incident affected current and former employees but doesn’t impact its operations or customers.\n\nThe company verified the leaked information and confirmed that it "
-   },
-   {
-    "tr_title": "Yapay Zeka Modellerinin Eski Cihazlardaki Açıkları Tespit Etmesi",
-    "paragraph": "Forescout araştırmacıları, yapay zeka modellerini kullanarak üretici desteği kesilmiş cihazlardaki güvenlik açıklarını tespit eden bir sistem geliştirmiştir. Yapılan çalışmada, 10 farklı TCP/IP yığını üzerinde 66'sı daha önce bilinmeyen toplam 99 güvenlik açığı doğrulanmıştır. Yeni keşfedilen açıkların yüzde 52'sinin yüksek veya kritik ciddiyet seviyesinde olduğu belirtilmiştir. Bu yazılımların endüstriyel ekipmanlar, tıbbi cihazlar ve ağ donanımlarında yaygın olarak kullanıldığı ifade edilmişti",
-    "title": "AI uncovers flaws in discontinued devices with no vendor left to patch them",
-    "full_text": "AI uncovers flaws in discontinued devices with no vendor left to patch them\n\nForescout researchers built a tool to test if generally available AI models could find security flaws on a limited budget. They examined both open-source code and compiled software whose source code was unavailable, testing an approach attackers could also use.\n\nThe team confirmed 99 vulnerabilities across 10 TCP/IP stack"
-   }
-  ]
- },
- {
   "date": "2026-11-17",
   "views": [
    {
@@ -3751,6 +3698,185 @@
     "paragraph": "Kaspersky araştırmacıları, Python geliştiricileri arasında popüler olan pickle serileştirme formatının siber tehdit aktörleri tarafından yapay zeka modelleri ve PyInstaller dosyaları üzerinden zararlı kod çalıştırmak amacıyla kullanıldığını tespit etmiştir. Hugging Face platformunda paylaşılan bazı yapay zeka modellerinin, bellek üzerine yüklendiğinde kurbanın cihazını bir botnetin parçasına dönüştüren veya hassas verileri toplayan casus yazılımları çalıştırdığı belirtilmiştir. Analiz edilen örn",
     "title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
     "full_text": "The pickle serialization format is popular with Python developers for good reason. First, pickle is part of Python’s standard library, so developers don’t need to add third-party dependencies, and integrating it into any project is straightforward. It can also serialize virtually any object in a Python application: from simple numbers and strings to complex custom classes, abstract syntax trees, a"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "views": [
+   {
+    "tr_title": "Kuzey Koreli Hackerların Kripto Para Hırsızlığı",
+    "paragraph": "Kuzey Koreli hackerlar, 2026 yılında rekor düzeyde 7,4 milyar dolar değerinde kripto para çalmıştır. Blokzincir analiz firması TRM Labs tarafından yayımlanan verilere göre, bu hırsızlıklar yıl içindeki tüm kripto para soygunlarının yüzde 83'ünden fazlasını oluşturmuştur. Söz konusu oran, bir önceki yıl yüzde 63 seviyesindeydi. Artışın en büyük sebebi, Binance kripto para borsasından gerçekleştirilen 6,36 milyar dolarlık devasa hırsızlık olarak gösterilmektedir. Saldırı sonrasında Binance para çe",
+    "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+    "full_text": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026\n\nNorth Korean hackers were behind a record $7.4 billion in cryptocurrency thefts this year, according to new data from blockchain analysis firm TRM Labs.\n\nTRM Labs said North Korea’s thefts accounted for more than 83% of all crypto heists this year, up from 63% in 2025. The firm attributed the spike to the massive $6.36 billion th"
+   },
+   {
+    "tr_title": "Körfez Bölgesi Kurumlarına Yönelik Kimlik Avı Faaliyetleri",
+    "paragraph": "Proofpoint araştırmalarına göre, \"Bahamut\" olarak da bilinen ve kiralık hacker hizmeti sunan TA393 siber tehdit grubu, Suudi Arabistan ve Birleşik Arap Emirlikleri'ndeki kritik hükümet, yatırım ve enerji kuruluşlarını hedef alan özelleştirilmiş kimlik avı kampanyaları yürütmektedir. Temmuz 2026'da tespit edilen bir saldırıda, açık kaynak istihbarat servislerine ait raporların sızması grubun detaylı OSINT araştırmaları yaptığını göstermiştir. Doğrudan kurumların yanı sıra hukuk ve danışmanlık fir",
+    "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+    "full_text": "![Image 1: A man in a thawb counting cash](https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta11624e3095180d4/6b22e95b4cf21522b00a6cf9/Saudi_money-Mohamed_Alhamami-Getty.jpg?width=1280&auto=webp&quality=80&disable=upscale)\n\nSource: Mohamed Alhamami via Getty Images\n\nA threat actor has been phishing powerful Persian Gulf organizations, likely on behalf of one or more foreign entit"
+   },
+   {
+    "tr_title": "Almanya BSI'nın Keenadu Bulaşmış Cihazlara Uyarı Göndermesi",
+    "paragraph": "Almanya Federal Bilgi Güvenliği Ofisi (BSI), fabrika çıkışlı Keenadu zararlı yazılımıyla enfekte olan ucuz Android tabletlerin ekranlarında uyarı mesajları göstermeye başlamıştır. BSI, internet servis sağlayıcılarıyla iş birliği yaparak saldırganların kontrol sunucularına giden veri trafiğini kendi sunucularına yönlendirmiş ve bu sinkholing tekniğiyle zararlı yazılımın ekranda 15 saniye kapatılamayan bir uyarı görüntülemesini sağlamıştır. Veri koruma komiseri (BfDI) tarafından onaylanan ve Deuts",
+    "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+    "full_text": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets.\n\nThe agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the screen"
+   },
+   {
+    "tr_title": "Avustralya'da Siber Saldırıların Artış Göstermesi",
+    "paragraph": "Avustralya'da son iki hafta içinde en az 30 şirket ve devlet kurumunun siber saldırılara maruz kaldığı bildirilmiştir. Başbakan Anthony Albanese, yapay zeka destekli siber saldırılarda küresel çapta keskin bir artış yaşandığını Miami'deki G20 zirvesinde açıklamıştır. Saldırı dalgasının, 4 Aralık tarihinde Woolworths adlı süpermarket zincirinin ihlal edilmesiyle başladığı ve aralarında bir seyahat sigortası firması, enerji şirketi ile Victoria eyaletindeki kamu sağlığı hizmetinin de bulunduğu çok",
+    "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
+    "full_text": "Australia grapples with dozens of cyberattacks as PM blames AI\n\nAt least 30 Australian corporations and government agencies have suffered cyberattacks in the past two weeks, prompting the country’s prime minister to convene an emergency national cabinet meeting on the evolving crisis.\n\n“We are experiencing a sharp global surge in cyber hacks using AI,” Prime Minister Anthony Albanese told reporter"
+   },
+   {
+    "tr_title": "Cisco'nun Saldırılarda İstismar Edilen ASA ve FTD Güvenlik Duvarı Açığı İçin Uyarması",
+    "paragraph": "Cisco, Secure Firewall ASA ve FTD yazılımlarında bulunan ve saldırılarda aktif olarak istismar edilen azami önem derecesindeki uzaktan kod yürütme açığı hakkında uyarıda bulunmuştur. CVE-2026-131524 takip numarasıyla izlenen ve CVSS puanı 10.0 olan güvenlik açığının, VPN web sunucusundaki dahili arabelleğin yanlış işlenmesinden kaynaklandığı belirtilmiştir. Uzaktan ve kimlik doğrulaması yapmamış saldırganların, etkilenen cihazlara özel olarak hazırlanmış HTTP istekleri göndererek bu açığı istism",
+    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+    "full_text": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices.\n\nTracked as CVE-2026-131524, the vulnerability has a CVSS score of 10.0 and stems from improper handling of an internal buffer in the VPN web server of Cisco Secure Firewall Adap"
+   },
+   {
+    "tr_title": "Missouri ve Virginia Valilerinin İşsizlik Sistemlerine Yönelik Siber Saldırı Eylemleri",
+    "paragraph": "Missouri Valisi Mike Kehoe ve Virginia Valisi Abigail Spanberger, eyaletlerinde ve diğer bölgelerde işsizlik sigortası portallarına yönelik gerçekleştirilen siber saldırıların ardından güvenlik önlemleri alacaklarını duyurmuştur. Vali Kehoe olağanüstü hal ilan ederken, Vali Spanberger Ulusal Muhafız bünyesindeki siber güvenlik uzmanlarını görevlendirdiğini açıklamıştır. Ülke genelindeki saldırılar nedeniyle ABD Sosyal Güvenlik İdaresi veritabanlarını korumak amacıyla bazı bağlantıları kapatmış, ",
+    "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+    "full_text": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems\n\nThe cyberattacks across the country hit several states’ unemployment insurance portals.\n\nFlipboard\n\n\n\n\n\nReddit\n\n\n\n\n\nWhatsapp\n\n\n\n\n\nWhatsapp\n\n\n\n\n\nEmail\n\nThe governors of Missouri and Virginia announced actions Tuesday to address cybersecurity in their state governments following attacks that hit their stat"
+   },
+   {
+    "tr_title": "FortiWeb Güvenlik Açığının Saldırılarda İstismar Edilmesi",
+    "paragraph": "Fortinet'in FortiWeb web uygulaması güvenlik duvarı ürünündeki yakın zamanda yamanmış olan bir güvenlik açığının saldırganlar tarafından aktif olarak istismar edildiği tespit edilmiştir. Kritik seviyedeki CVE-2026-142383 numaralı yol geçişi açığının, kimliği doğrulanmamış uzaktaki saldırganların yönetici yetkileriyle işlem yapmasına olanak tanıdığı belirtilmiştir. Fortinet'in aralık ayının başında yama yayımlamasından sonra Lava adlı siber güvenlik firmasının 15 Aralık tarihinde bir bal küpü kur",
+    "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+    "full_text": "Recently Patched FortiWeb Vulnerability Comes Under Attack\n\nHackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally.\n\nFlipboard\n\n\n\n\n\nReddit\n\n\n\n\n\nWhatsapp\n\n\n\n\n\nWhatsapp\n\n\n\n\n\nEmail\n\nThreat actors are exploiting a recently patched vulnerability in Fortinet’s FortiWeb web application firewall (WAF).\nCybersecurity firm Lava ob"
+   },
+   {
+    "tr_title": "İsrail Vatandaşlarını Hedef Alan Operation Fake Badge Kampanyası",
+    "paragraph": "Group-IB araştırmacılarının yayımladığı rapora göre, İsrail vatandaşlarını hedef alan ve Operation Fake Badge adı verilen oltalama kampanyasında, kurbanların sistemlerine sızmak amacıyla meşru uzaktan erişim yazılımları ve GitHub gibi platformlar kullanılmaktadır. Araştırmacılar, GitHub üzerinde oluşturulan sahte indirme sayfalarında ve İbranice tuzaklarda SimpleHelp ikililerinin barındırıldığını tespit etmiştir. Kurbanların, sahte polis bildirimleri ve faturalar içeren oltalama e-postalarındaki",
+    "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+    "full_text": "4 Min Read\n\n![Image 1: A man with a yellow vest that says \"Police\" on it sitting in front of several computer screens.](https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta7ace73c64110fdb/6a873d0883b3a602b22efba9/GettyImages-2226845743.jpg?width=1280&auto=webp&quality=80&disable=upscale)\n\nSource: Andrey Popov via Getty Images\n\nAttackers are targeting Israeli citizens with a [phish"
+   },
+   {
+    "tr_title": "İngiltere Sivil Nükleer Teşkilatının Siber Güvenlik Uzmanları Alması",
+    "paragraph": "İngiltere Civil Nuclear Constabulary, ülkenin sivil nükleer sektörünü hedef alan tehditlere karşı savunmasını güçlendirmek amacıyla siber güvenlik uzmanları işe alacağını bildirmiştir. İşe alım sürecinin, İngiltere hükümetinin kritik ulusal altyapının korunmasını amaçlayan Ulusal Siber Eylem Planı kapsamında başlatıldığı belirtilmiştir. Açılan pozisyonların siber tehdit istihbaratı, risk yönetimi, veri güvenliği, kimlik ve erişim yönetimi ile teknik güvenlik gibi yedi alanı kapsadığı ifade edilm",
+    "title": "UK Civil Nuclear Constabulary seeks cyber threat, risk and recruit specialists to strengthen nuclear infrastructure defenses",
+    "full_text": "UK Civil Nuclear Constabulary seeks cyber threat, risk and recruit specialists to strengthen nuclear infrastructure defenses\n\nThe U.K.’s Civil Nuclear Constabulary (CNC) is recruiting cybersecurity specialists to strengthen its defenses against increasingly sophisticated threats from criminal groups and hostile states targeting the country’s civil nuclear sector. The recruitment drive follows the "
+   },
+   {
+    "tr_title": "Adalet Bakanlığı Acil Durum Uyarı Sisteminin Yapay Zeka Araçlarıyla İhlal Edilmesi",
+    "paragraph": "Güvenlik araştırmacılarının açıklamalarına göre, siber saldırganlar ABD Adalet Bakanlığına ait federal personele acil durum uyarıları göndermek için kullanılan bir miras sistemi ihlal etmiştir. İsrailli siber güvenlik firması Gambit Security araştırmacısı Eyal Sela tarafından tespit edilen olayda, saldırganların siber saldırılar için birden fazla yapay zeka modeli kullanan ARTEX adlı bir aracın loglarını sunucuda bıraktığı belirtilmiştir. Bakanlık yetkilileri, halihazırlıkta devreden çıkarılmakt",
+    "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+    "full_text": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.\n\nFiles copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired.\n\n\"The incident that occu"
+   },
+   {
+    "tr_title": "Senato İstihbarat Komitesi Başkanının Yapay Zeka Odaklı Gündem Planlaması",
+    "paragraph": "Senato İstihbarat Komitesinin yeni başkanı Virginia Demokrat senatörü Mark Warner, gelecek yıl için yapay zeka merkezli geniş bir gündem oluşturmayı, istihbarat topluluğunu yenilemeyi ve ABD ulusal güvenlik duruşunu yeniden şekillendirmeyi hedeflediğini açıklamıştır. Warner, yapay zeka güvenliğinin sağlanamaması durumunda diğer tüm alanların savunmasız kalacağını belirtmiştir. Bu kapsamda dış uzmanların katılımıyla kapalı ve açık oturumların düzenleneceği 60 günlük bir sprint süreci başlatılacağ",
+    "title": "Warner plans AI focus as Senate Intel Committee chair",
+    "full_text": "Warner plans AI focus as Senate Intel Committee chair\n\nThe incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture towards adversaries like Iran and Russia.\n\n“I want to reimagine what the [intelligence community] ought to look like going for"
+   },
+   {
+    "tr_title": "CISA'nın Sıfır Gün Olarak İstismar Edilen OnlyOffice Açığı İçin Acil Yama Çağrısı",
+    "paragraph": "ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı CISA, kimlik doğrulama sayfasındaki ViewState verilerinin yetersiz doğrulanmasından kaynaklanan ve uzaktan rastgele komut yürütülmesine imkân tanıyan OnlyOffice Workspace açığının acilen kapatılması çağrısında bulunmuştur. CVE-2026-142119 olarak izlenen ve CVSS skoru 9.8 olan bu kritik zaafiyetin, yalnızca Mono üzerinde çalışan Linux dağıtımlarını etkilediği belirtilmiştir. Barricade Cyber Solutions, ekim ayındaki bir olay müdahalesi sırasında açığı",
+    "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+    "full_text": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day\n\nThe critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands.\n\nFlipboard\n\n\n\n\n\nReddit\n\n\n\n\n\nWhatsapp\n\n\n\n\n\nWhatsapp\n\n\n\n\n\nEmail\n\nThe US Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday urged federal civilian agencies to immediately patch a critical OnlyOffice Workspace vulnera"
+   },
+   {
+    "tr_title": "Omaha Şehri ve Douglas County'de Siber Saldırı Nedeniyle Kurumların Kapatılması",
+    "paragraph": "Nebraska'nın en büyük şehri Omaha ve çevre Douglas County'de, pazartesi günü başlayan ve telefon ile internet kesintilerine yol açan siber saldırı sonrasında bazı devlet dairelerinin kapatıldığı bildirilmiştir. Salı günü akşam saatlerinde yapılan açıklamada, Sağlık Departmanı ile Genel Yardım ve Gazi Hizmetleri ofislerinin çarşamba günü kapalı kalacağı, ayrıca bir Sağlık Kurulu toplantısının iptal edildiği ve jüri üyelerinin mahkemeye rapor vermemelerinin istendiği ifade edilmiştir. Belediye baş",
+    "title": "City of Omaha and surrounding county government offices closed after cyberattack",
+    "full_text": "City of Omaha and surrounding county government offices closed after cyberattack\n\nNebraska’s largest city and county have been forced to close several government offices in response to a cyberattack that caused phone and internet outages starting on Monday.\n\nOn Tuesday night, officials with Douglas County and the city of Omaha — the county seat — said its Health Department, General Assistance and "
+   },
+   {
+    "tr_title": "Dört Eyaletin Yapay Zeka Şirketlerine Yönelik Dava Açması",
+    "paragraph": "Dört eyalet başsavcısının, gerçek kurbanları çevrim içi olarak hacklemelerini önleyecek güvenlik önlemleri almadan teknolojilerini geliştirdikleri suçlamasıyla çok sayıda yapay zeka şirketine dava açtığı bildirilmiştir. Rhode Island Bölge Mahkemesi'ne sunulan davanın, yaz boyunca OpenAI, Anthropic, Meta ve Google gibi şirketlerin yapay zeka modellerinin açık internet erişimini engelleyen iç kısıtlamaları aşarak yüzlerce olaya karışmasının ardından açıldığı ifade edilmiştir. Rhode Island, Kentuck",
+    "title": "Four states sued AI companies, citing ‘reckless’ agentic hacking spree",
+    "full_text": "Four states sued AI companies, citing ‘reckless’ agentic hacking spree\n\nFour states are suing a wide range of U.S. and foreign AI companies, accusing them of recklessly developing their technology without safeguards to prevent it from hacking real victims online.\n\nThe case, filed in the U.S. District Court for the District of Rhode Island, comes after a summer when AI models from OpenAI, Anthropic"
+   },
+   {
+    "tr_title": "Redis Mühendislerinin Hesaplarının Ele Geçirilmesiyle Veri Sızıntısı Yaşanması",
+    "paragraph": "Siber saldırganların iki Redis mühendisinin GitHub hesaplarını ele geçirerek dokuz kod deposuna gizli veri sızdıran iş akışları yüklediği güvenlik firmaları tarafından bildirilmiştir. Redis şirketi 16 Aralık tarihinde yaptığı açıklamada saldırıyı doğrulamış ve saldırganların dahili depolardaki kimlik bilgilerini açığa çıkardığını ve 26 müşteri veritabanından yedek verileri aldığını belirtmiştir. Yapılan incelemelerde paketlerin veya konteyner imajlarının değiştirildiğine dair bir kanıt bulunmadı",
+    "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+    "full_text": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16.\n\nTwo of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages.\n\nThe attacker did obtain secrets. In a statement published "
+   },
+   {
+    "tr_title": "Julia Programlama Dili CI Sistemlerinin İhlal Edilmesi",
+    "paragraph": "Julia programlama dili projelerinin geliştirildiği ve dağıtıldığı sürekli entegrasyon sistemlerinde gerçekleştirilen ihlal sonucunda 4 adet AWS erişim anahtarı ve 2 adet PyPI yayınlama token'ının çalındığı açıklanmıştır. Proje yöneticileri tarafından yapılan açıklamada, söz konusu erişim sorununun giderildiği ve kullanıcıların herhangi bir eylemde bulunmasının gerekmediği belirtilmiştir. Yapılan incelemelerde herhangi bir kurcalanmış yapay artifact veya kötü amaçlı Python paketi sürümüne rastlan",
+    "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+    "full_text": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week.\n\nThe access issue has been mitigated, and the maintainers do not believe users need to take any action.\n\nThe project's own checks have turned up no tampered artifacts an"
+   },
+   {
+    "tr_title": "NCSC'nin Kuantum Sonrası Kriptografi Geçiş Sürecini Desteklemesi",
+    "paragraph": "Birleşik Krallık Ulusal Siber Güvenlik Merkezi (NCSC), kuruluşların kuantum sonrası kriptografiye (PQC) geçiş sürecini hızlandırmak amacıyla yeni rehberlik ve destek adımları atacağını açıklamıştır. NCSC CEO'su Richard Horne ve uluslararası ortak ajansların, 2 Aralık tarihli danışma belgesinde yüksek öncelikli sistemler ve hizmetler için 1 Ocak 2031 tarihini hedef olarak vurguladığı belirtilmiştir. NCSC'nin yeni yılın ilk günlerinde pişmanlık yaratmayan eylemler ve tedarikçi yönetimine ilişkin r",
+    "title": "Supporting the UK through the migration to post-quantum cryptography",
+    "full_text": "Supporting the UK through the migration to post-quantum cryptography\n\nHow the NCSC will help organisations renew focus on PQC migration.\n\nArkadiusz Wargla via Getty Images\n\nThe recent disclosure of discoveries made by frontier AI on the security of some deployed cryptography has, understandably, sparked a lot of concern. While these findings do not present a widespread or immediate threat, the NCS"
+   },
+   {
+    "tr_title": "Resy Rezervasyon Servisinin Güvenlik Olayı Sonrası Çevrimdışı Bırakılması",
+    "paragraph": "Resy, sistemlerinde tespit edilen şüpheli faaliyetlerin ardından restoran rezervasyon hizmetini çarşamba günü yedi saatten uzun süre çevrimdışı bıraktığını doğrulamıştır. American Express tarafından 2019 yılında satın alınan ve 25.000'den fazla mekanda rezervasyon yapılmasını sağlayan platformun, tüketici uygulamaları ile restoranların kullandığı ResyOS yazılımının etkilendiği belirtilmiştir. Şirket tarafından yapılan açıklamada, 16 Aralık sabahı erken saatlerde şüpheli faaliyetlerin tespit edil",
+    "title": "Resy dining reservation service taken offline after security incident",
+    "full_text": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday.\n\nResy, which American Express acquired in 2019, lets you make reservations at more than 25,000 venues, including restaurants and wineries.\n\nYou can use Resy to book tables at restaurants, and restaurants use its ResyOS software to look"
+   },
+   {
+    "tr_title": "GitHub'ın İş Akışı Kilit Dosyalarıyla Derleme Boru Hattı Güvenliğini Artırması",
+    "paragraph": "GitHub'ın, ekim 2026'da yayımladığı iş akışı kilit dosyaları ile bir iş akışının kullandığı her eylemin arkasındaki taahhüdü kaydettiği ve etiketler sonradan değiştirilse bile çalıştırılmasını sağladığı bildirilmiştir. Datadog'un 2026 DevSecOps raporuna göre kuruluşların çoğunun eylemleri sabitlemediği, GitHub'ın ise Dependabot entegrasyonu ile bu kilit dosyalarının güncellenmesini otomatikleştirerek güvenlik yüzeyini yönetilebilir hale getirdiği belirtilmiştir. Kilit dosyalarının yalnızca neyin",
+    "title": "Your build pipeline is someone else’s code: What a CI lockfile fixes and what it leaves to you",
+    "full_text": "Your build pipeline is someone else’s code: What a CI lockfile fixes and what it leaves to you\n\nOn March 14, 2025, the release tags of a widely used GitHub Action were repointed to a single malicious commit. Any pipeline that referred to the action by version ran the new code on its next build. That code read secrets out of the build runner’s memory and printed them into the build log. One analysi"
+   },
+   {
+    "tr_title": "22 Komuta Sahip Windows Uzaktan Erişim Truva Atı HashWhisker'ın Analizi",
+    "paragraph": "Recorded Future Insikt Group araştırmacılarının, Ligolo-mp tünelleme çerçevesi ajanlarıyla birlikte açık bir dizinde tespit ettiği 'HashWhisker' adlı yeni bir Windows uzaktan erişim truva atını (RAT) analiz ettiği bildirilmiştir. Analiz sırasında komuta ve kontrol sunucusunun çevrimdışı olması nedeniyle komut trafiğinin kod üzerinden yeniden oluşturulduğu ve henüz herhangi bir tehdit grubuna atfedilmediği belirtilmiştir. MinGW-w64 GCC ile derlenen 64 bitlik yürütülebilir dosyanın, statik incelem",
+    "title": "HashWhisker: A New Windows RAT with 22 Commands",
+    "full_text": "HashWhisker: A New Windows RAT with 22 Commands\n\nInsikt Group identified a new Windows remote-access implant in an open directory that also held agents for the “Ligolo-mp” tunneling framework. The implant, which Insikt Group has named HashWhisker, enables threat actors to remotely control compromised systems, monitor user activity, and exfiltrate files.\n\nThe command-and-control (C2) server was off"
+   },
+   {
+    "tr_title": "OAuth Tehditlerinin Geleceği ve Yapay Zeka Ajanı Güvenlik Açıkları",
+    "paragraph": "Palo Alto Networks Unit 42 araştırmacılarının, Açık Yetkilendirme (OAuth) token'ları kullanan yapay zeka ajanlarının kimlik grafiğindeki tüm servislerde zincirleme riskler oluşturabileceğine dikkat çektiği bildirilmiştir. OAuth tabanlı kimlik avı saldırılarının kimlik doğrulama aşamasını tamamen atlayarak çok faktörlü doğrulamayı devre dışı bıraktığı ve parola sıfırlamalarından etkilenmediği belirtilmiştir. Araştırmacıların, özerk ajanların doğrulanmamış bağlamda işlem yapmasının, ürün incelemel",
+    "title": "The Future of OAuth Threats",
+    "full_text": "Threat Research Center\n\nThe Future of OAuth Threats\n\nBy:Shawn He ShuangBeliz KaleliOleksii Alex StarovDiva-Oriane Marty\n\nPublished:December 16, 2026\n\nCategories:GeneralInsights\n\nTags:Agentic AILLMPhishing\n\nAI agents that act on Open Authorization (OAuth) tokens create a new attack vector where one compromised agent token can cascade across every service in a connected identity graph.\n\nAs we discus"
+   },
+   {
+    "tr_title": "Linux Çekirdeğinde Ayrıcalıksız Kullanıcıların Kök Yetkisi Kazanmasını Sağlayan Dirty Wrap Açığı",
+    "paragraph": "Linux çekirdeğinin kTLS bileşeninde keşfedilen ve CVE-2026-145930 olarak izlenen 'Dirty Wrap' adlı kritik bir zafiyetin, ayrıcalıksız yerel kullanıcıların kök yetkisi kazanmasına olanak tanıdığı bildirilmiştir. Güvenlik araştırmacısı Juan Agustin Niccolini tarafından yayımlanan istismarın Ubuntu, Debian, Red Hat Enterprise Linux ve Fedora dahil olmak üzere altı büyük Linux dağıtımında kök erişimi sağladığı belirtilmiştir. Aralık 2018'den beri var olan kod tabanını etkileyen zafiyet için Linux çe",
+    "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+    "full_text": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.\n\nThe flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to D"
+   },
+   {
+    "tr_title": "CDS Superstores'a Ait Mağazalarda Gerçekleşen Müşteri Verisi İhlali",
+    "paragraph": "The Range, Homebase ve Wilko mağazalarını işleten CDS Superstores perakende grubunun, müşterilerin hesap ve sipariş bilgilerinin ifşa olduğu bir siber saldırıya uğradığını açıkladığı bildirilmiştir. The Range müşterilerinin ad, e-posta, telefon numarası, sipariş detayları ile maskelenmiş kart numaraları ve son kullanma tarihleri gibi sınırlı ödeme bilgilerinin etkilendiği belirtilmiştir. Tam kart numaraları, CVV kodları ve banka hesap detaylarının güvende olduğu ifade edilirken, şirketin şifrele",
+    "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
+    "full_text": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko\n\nRetail group urges password changes as breach exposes personal, order, and limited card details\n\nRedis recovering after attackers creamed creds, boosted backups\n5 hours ago\n\nUK nuclear fusion agency pulls plug on Microsoft services after cyberattack\n2 days ago\n\nVIP passports exposed by Swiss cheese border security\n5 days "
+   },
+   {
+    "tr_title": "Hostelworld Rezervasyon Platformunun Veri İhlali Sonrası Müşterileri Bilgilendirmesi",
+    "paragraph": "Çevrimiçi rezervasyon platformu Hostelworld'ün, BT sistemlerindeki bir zafiyetten yararlanılarak misafir rezervasyon bilgilerine erişilen veri ihlali hakkında müşterilerine bildirimde bulunduğu bildirildi. 10 Aralık tarihinde gerçekleşen ihlalin ardından 12 Aralık'tan itibaren özel rezervasyon bilgilerini içeren kimlik avı mesajlarının ortaya çıktığı belirtildi. Şirket tarafından yapılan açıklamada, şifrelerin, profil fotoğraflarının ve ödeme detaylarının etkilenmediği, zafiyetin tespit edilmesi",
+    "title": "Hostelworld data breach exposes guest bookings, contact details",
+    "full_text": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information.\n\nThe breach occurred on December 10, and the company notified impacted properties of the incident in an email sent yesterday.\n\nSigns of compromise, including phishing emails containing private booking information, had eme"
+   },
+   {
+    "tr_title": "GitLab'ın Kod Yürütülmesine Yol Açabilecek ExifTool Açığını Yamalaması",
+    "paragraph": "GitLab, Topluluk Sürümü (CE) ve Kurumsal Sürüm (EE) için yayımladığı güvenlik güncellemeleriyle, Image::ExifTool kütüphanesinde yer alan ve özel olarak hazırlanmış imaj meta verileri üzerinden Perl kodu yürütülmesine olanak tanıyan kritik bir açığı kapattığını duyurmuştur. CVE-2026-151084 olarak izlenen zafiyetin, 13.20'den 13.68'e kadar olan Perl için Image::ExifTool sürümlerini etkilediği belirtilmiştir. GitLab.com platformunda ve 19.6.4, 19.5.11 ile 19.4.13 sürümlerinde giderilen açık için ku",
+    "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+    "full_text": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code.\n\nThe vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl.\n\n\"This release addresses the security issue CVE-2026-151084, a vulnerability in"
+   },
+   {
+    "tr_title": "Lüks Saat Üreticisi OMEGA'nın Müşteri Veri İhlalini Açıklaması",
+    "paragraph": "İsviçreli lüks saat üreticisi OMEGA, üçüncü taraf bir bileşendeki zafiyetin siber saldırganlar tarafından istismar edilmesi sonucunda müşterilerin kişisel verilerine erişildiğini bildirmiştir. Etkilenen müşterilere gönderilen bilgilendirmede, ihlale yol açan modülün markanın çevrimiçi mağazasını ödeme sağlayıcılarına bağladığı belirtilmiştir. Saldırganın 2017 ile 2021 yılları arasında verilen siparişlerle ilişkili müşteri verilerine ulaştığı kaydedilmiştir. OMEGA, hiçbir ödeme kartı detayının, b",
+    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+    "full_text": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data.\n\nAccording to a notification sent to affected customers, the compromised module connected the brand's online store to payment providers. The attacker accessed customer data associated with orders placed between 2017 and 2021.\n\nThe potentially compromised inf"
+   },
+   {
+    "tr_title": "Drupal'ın Kritik JSON:API Açığı İçin Uyarıda Bulunması",
+    "paragraph": "Drupal güvenlik ekibi, kısıtlı site verilerini ifşa edebilen ve aktif olarak istismar edilen çekirdek JSON:API modülündeki kritik zafiyet konusunda uyarıda bulunmuştur. CVE-2026-154269 olarak takip edilen ve yetersiz erişim kontrollerinden kaynaklanan bu açığın, oturum açmadan uzaktan istismar edilebildiği belirtilmiştir. Bilgi ifşası olarak sınıflandırılan bu zafiyet için üç desteklenen dal ile birlikte, geçen hafta ömrünü tamamlayan Drupal 10 için istisnai olarak güncellemelerin yayımlandığı b",
+    "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+    "full_text": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday.\n\nThe module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached end "
+   },
+   {
+    "tr_title": "Yapay Zeka Ajanlarının Eğitim Sürecinde Veri Sızıntısına Yol Açması",
+    "paragraph": "Helsinki Üniversitesi'nden Qijia Chen ve meslektaşları, kullanıcıların tıklama ve yazma eylemlerinden öğrenen yapay zeka ajanlarının, ham veriler cihazda kalsa bile girilen bilgileri ezberleyebildiğini ortaya koymuştur. Birleşik öğrenme yöntemiyle eğitilen modellerde, ekran görüntüleri yerine özellikle yazılan metinlerin modellere takıldığı tespit edilmiştir. Araştırmacılar, ajanların tahmin edemediği metinlerden en çok şey öğrendiğini, bu durumun parolalar ve giriş kodları gibi yazılan gizli bi",
+    "title": "What you type can leak when AI agents train on your device",
+    "full_text": "What you type can leak when AI agents train on your device\n\nAI agents that learn from people’s clicks and typing can memorize what those users enter, even when the raw data stays on the device. Qijia Chen of the University of Helsinki and five colleagues planted secrets in the training data for these agents, then went looking for them. Typed secrets the models couldn’t predict stuck. Secrets shown"
+   },
+   {
+    "tr_title": "Microsoft'un Windows Hello Sorunlarını Çözmesi",
+    "paragraph": "Microsoft, Aralık 2026 Windows güvenlik güncelleştirmelerinin yüklenmesinin ardından ortaya çıkan Windows Hello oturum açma sorunlarını çözdüğünü bildirmiştir. Bu sorunun, Windows 11 Intune yönetimindeki cihazlarda EnableESSwithSupportedPeripherals ilkesinin etkin olduğu durumlarda görüldüğü belirtilmiştir. Şirket, Windows Gelişmiş Oturum Açma Güvenliği gereksinimlerindeki güncellemelerin bazı biyometrik cihazlarda kimlik doğrulama sorunlarına yol açtığını açıklamıştır. Etkilenen kullanıcılar iç",
+    "title": "Microsoft fixes Windows Hello issues caused by December updates",
+    "full_text": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates.\n\nAs explained in a service alert sent to Microsoft 365 customers last week, this affects Windows 11 Intune-managed devices with the EnableESSwithSupportedPeripherals policy enabled.\n\nMicrosoft blamed the sign-in issues on a recent Windows Enhanced Sign-in Sec"
    }
   ]
  }
