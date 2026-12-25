@@ -1,42 +1,43 @@
-# KAYNAK SAĞLIK RAPORU — 2026-12-24 12:07
-# aktif=36  üretiyor=18  boş(200/0)=0  hata/timeout=3
-# çıkarım : 199/211 haberin tam metni çıktı (%94)
-# dedup   : 61/199 haber filtreleri geçti (%31)
-# 🚨 DEDUP SIFIR (2) [metin var, filtreler eliyor]: CrowdStrike, CERT-EU
+# KAYNAK SAĞLIK RAPORU — 2026-12-25 12:04
+# aktif=36  üretiyor=10  boş(200/0)=1  hata/timeout=3
+# çıkarım : 188/197 haberin tam metni çıktı (%95)
+# dedup   : 33/188 haber filtreleri geçti (%18)
+# 🚨 ÇIKARIM SIFIR (1) [tam metin çıkmıyor]: CERT-EU
+# 🚨 DEDUP SIFIR (3) [metin var, filtreler eliyor]: Help Net Security, ANSSI (CERT-FR), CrowdStrike
 # KAYNAK                      HAM  KALAN  METİN  HAVUZ  DURUM
-The Hacker News              40     35     35     13  OK
-BleepingComputer             15     15     15      8  OK
-CSO Online                   20     19     19      6  OK
-Help Net Security            10     10     10      5  OK
-The Record                    5      5      5      5  OK
-Dark Reading                 40     14     10      4  OK
-The Register                 40     24     24      3  OK
-Cyberscoop                   10     10     10      2  OK
-Microsoft Security           10      8      8      2  OK
-Securelist (Kaspersky)       10      6      6      2  OK
-SecurityWeek                 10     10      5      2  OK
-Graham Cluley                20      3      3      2  OK
-TechCrunch Security          20      3      3      2  OK
-ANSSI (CERT-FR)              40     10     10      1  OK
-Security Affairs             10     10     10      1  OK
-Unit 42                      15      4      4      1  OK
-BSI                          40      1      1      1  OK
-Krebs on Security            10      1      1      1  OK
-Industrial Cyber              9      9      9      0  ↩️  ZATEN RAPORLANMIŞ (OK)
+The Hacker News              40     40     40      8  OK
+SecurityWeek                 10     10     10      6  OK
+Dark Reading                 40     18     11      4  OK
+The Register                 40     13     13      3  OK
+Cyberscoop                   10     10     10      3  OK
+Security Affairs             10     10     10      3  OK
+CSO Online                   20     20     20      2  OK
+The Record                    5      5      5      2  OK
+BleepingComputer             15     15     15      1  OK
+TechCrunch Security          20      4      4      1  OK
+Help Net Security            10     10     10      0  🚨 DEDUP SIFIR (OK)
+ANSSI (CERT-FR)              40      9      9      0  🚨 DEDUP SIFIR (OK)
+Microsoft Security           10      7      7      0  ↩️  ZATEN RAPORLANMIŞ (OK)
+Industrial Cyber              9      7      7      0  ↩️  ZATEN RAPORLANMIŞ (OK)
+Unit 42                      15      4      4      0  ↩️  ZATEN RAPORLANMIŞ (OK)
+Securelist (Kaspersky)       10      4      4      0  ↩️  ZATEN RAPORLANMIŞ (OK)
 Citizen Lab                  10      3      3      0  ↩️  ZATEN RAPORLANMIŞ (OK)
-NIST                         40      2      2      0  ↩️  ZATEN RAPORLANMIŞ (OK)
-CrowdStrike                  10      2      2      0  🚨 DEDUP SIFIR (OK)
-SANS ISC                      5      3      1      0  ↩️  ZATEN RAPORLANMIŞ (OK)
-CERT-EU                      10      2      1      0  🚨 DEDUP SIFIR (OK)
-Recorded Future              40      1      1      0  ↩️  ZATEN RAPORLANMIŞ (OK)
-Talos Intelligence           15      1      1      0  ↩️  ZATEN RAPORLANMIŞ (OK)
+SANS ISC                      5      3      2      0  ↩️  ZATEN RAPORLANMIŞ (OK)
+BSI                          40      1      1      0  ↩️  ZATEN RAPORLANMIŞ (OK)
+NIST                         40      1      1      0  ↩️  ZATEN RAPORLANMIŞ (OK)
+CrowdStrike                  10      1      1      0  🚨 DEDUP SIFIR (OK)
+Krebs on Security            10      1      1      0  ↩️  ZATEN RAPORLANMIŞ (OK)
+CERT-EU                      10      1      0      0  🚨 ÇIKARIM SIFIR (OK)
 IranWire                     40      0      -      0  OK
+Recorded Future              40      0      -      0  OK
 Mandiant (Google Cloud)      20      0      -      0  OK
 NCSC UK                      20      0      -      0  OK
+Talos Intelligence           15      0      -      0  OK
 Bellingcat                   10      0      -      0  OK
 Proofpoint Threat Insight    10      0      -      0  OK
 SentinelOne Labs             10      0      -      0  OK
 The DFIR Report              10      0      -      0  OK
+Graham Cluley                 0      0      -      0  BOŞ (200/0 madde)
 Infoblox Blog                 0      0      -      0  HATA: HTTP 404
 Schneier on Security          0      0      -      0  HATA: HTTP 403
 The Cyber Express             0      0      -      0  HATA: HTTP 403

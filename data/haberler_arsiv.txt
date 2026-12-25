@@ -71734,3 +71734,207 @@ Linux çekirdek projesi, tek bir günde 548 adet CVE güvenlik açığı duyurmu
 
 ────────────────────────────────────────────────────────────────────────────────
 
+
+================================================================================
+📅 25 DECEMBER 2026 - EN ÖNEMLİ HABERLER (SEÇİLMİŞ)
+================================================================================
+
+[ 1] Pentagon'un Yapay Zeka Tehditlerini Vurgulayan Siber Stratejisini Açıklaması
+─────────────────────────────────────────────────────────
+Amerika Birleşik Devletleri Savunma Bakanlığı, yapay zeka destekli siber saldırılara karşı savunmayı güçlendirmeyi ve bu teknolojileri askeri operasyonlarda kullanmayı amaçlayan yeni siber stratejisinin özetini yayımlamıştır. Savunma Bakanı Pete Hegseth tarafından imzalanan strateji belgesinde, düşman aktörlerin savaş etkileri yaratmak ve askeri avantajı ortadan kaldırmak amacıyla büyük ölçekli siber kampanyalar düzenlediği belirtilmiştir. Stratejide, yapay zeka ve makine öğrenmesindeki benzeri görülmemiş ilerlemelerin siber tehdit aktörlerine silah olarak kullanma imkanı tanıdığı ifade edilmiştir. Savunma Bakanlığı, yapay zekayı siber misyonlar genelinde operasyonelleştirmeyi planlamaktadır. Belgede ayrıca, askeri ağların korunmasında ve operasyonel kapasitenin artırılmasında özel sektörle daha yakın çalışılacağı ve Siber Etkiler Hizmeti konseptinin hayata geçirileceği bilgisi verilmiştir.
+(XXXXXXX, AÇIK -defensescoop.com, 24.12.2026)
+» url=https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/
+» manset=evet | kategori=politika_hukuk | puan=91
+» sonradan | kategori=politika_hukuk | onem=100 | eksen=25/25/25/25 | rubrik=v2
+» varlik | sektor=kamu,savunma | hedef=ABD
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 2] Fransa İçişleri Bakanlığına Düzenlenen Siber Saldırıda Veriler Sızdırıldı
+─────────────────────────────────────────────────────────
+Fransa İçişleri Bakanlığı, polis e-posta hesaplarını ve erişim kodlarını ele geçiren bir siber saldırının gerçekleştiğini doğrulamıştır. İçişleri Bakanı Laurent Nuñez, yaklaşık üç yüz bin kişiyi istihdam eden bakanlık bünyesindeki Place Beauvau e-posta hesaplarının hedef alındığını bir röportajda açıklamıştır. Bakan, yetkililerin failleri bulmak için adli soruşturma yürüttüğünü belirtmiştir. Saldırganların bazı profesyonel e-posta gelen kutularına erişerek erişim kodlarını elde ettiği ve bu kodlar aracılığıyla suç kayıtları işleme sistemi ile aranan şahıslar dosyası gibi hassas dosyalara ulaştığı ifade edilmiştir. Sihirli bir fidye talebinin alınmadığı ve ihlalin vatandaşların hayatını tehlikeye atmadığını vurgulayan bakan, olayla ilgili iç soruşturma başlatıldığını ve veri koruma otoritesine bildirimde bulunulduğunu kaydetmiştir.
+(XXXXXXX, AÇIK -securityaffairs.com, 24.12.2026)
+» url=https://securityaffairs.com/206335/data-breach/cyberattack-on-frances-interior-ministry-exposes-sensitive-police-data.html
+» manset=evet | kategori=stratejik_kurum_saldirisi | puan=88
+» sonradan | kategori=stratejik_kurum_saldirisi | onem=84 | eksen=17/25/25/17 | rubrik=v2
+» varlik | sektor=kamu | hedef=Fransa
+» kurban | ad=Fransa İçişleri Bakanlığı | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 3] Google'ın Linux Anacron Paketindeki Gizli Arka Kapı Tespiti
+─────────────────────────────────────────────────────────
+Siber güvenlik araştırmacıları, Debian ve Ubuntu dağıtımlarında yer alan anacron zamanlayıcı paketinin 2.3-46 ile 2.3-53 arasındaki sürümlerinde kök yetkileriyle gizli kod çalıştırabilen kritik bir arka kapı keşfetmiştir. Google güvenlik araştırmacısı Charlie Schaezlein tarafından oss-security e-posta listesinde duyurulan bu kusur, 16 Aralık 2025 tarihli bir taahhüt sırasında eklenmiştir. "readtab.c" ve "main.c" dosyalarındaki değişikliklerle gizlenen açık, /tmp dizinindeki 4 kilobaytlık bir dosyanın belirli bir SHA-256 karmasıyla eşleşmesi durumunda gizli bir yükün çalıştırılmasına olanak tanımaktadır. CVE-2026-159651 olarak takip edilen ve CVSS puanı 7.0 olan tedarik zinciri zaafiyeti, anacron 2.3-53.1 sürümü ile giderilmiştir. Yerel erişim gerektiren ve XZ Utils olayını anımsatan bu açığın gerçek işlevi ve arkasındaki aktörler henüz bilinmemektedir.
+(XXXXXXX, AÇIK -thehackernews.com, 25.12.2026)
+» url=https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html
+» manset=evet | kategori=tedarik_zinciri | puan=80
+» sonradan | kategori=tedarik_zinciri | onem=67 | eksen=25/17/8/17 | rubrik=v2
+» teknik | cve=CVE-2026-159651
+» kurban | ad=Debian,Ubuntu | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 4] Saldırganların Yüzlerce Ödeme Sayfasına Kart Hırsızlığı Yükleri Yerleştirmesi
+─────────────────────────────────────────────────────────
+Siber güvenlik araştırmacıları, park cezaları, kamu faturaları ve sosyal güvenlik portalları dahil olmak üzere sekiz ülkede 300'den fazla ödeme sayfasını hedef alan geniş çaplı bir kart hırsızlığı operasyonu keşfetmiştir. Guardio Labs ve diğer güvenlik firmaları, PartyLine ve QuickFetch olarak adlandırılan kampanyalarda saldırganların WebRTC veri kanallarını kullanarak çalınan kart bilgilerini gizlice aktardıklarını belirtmiştir. Doğrudan ödeme formlarına veya üçüncü taraf scriptlerine eklenen kötü amaçlı kodların tarayıcı günlüklerinden kaçmak için tasarlandığı kaydedilmiştir. Araştırmacılar, milyonlarca kez talep edilen bu yüklerin e-ticaret siteleri ile biletleme platformlarını etkilediğini vurgulamıştır. Uzmanlar, ödeme sayfalarındaki WebRTC bağlantılarının titizlikle incelenmesi gerektiğini bildirmektedir.
+(XXXXXXX, AÇIK -thehackernews.com, 24.12.2026)
+» url=https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html
+» manset=hayir | kategori=veri_ihlali | puan=64
+» sonradan | kategori=veri_ihlali | onem=67 | eksen=25/8/17/17 | rubrik=v2
+» varlik | sektor=perakende
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 5] Yapay Zeka Görev Gücünün Mevcut Yasaların Kullanılmasını İstemesi
+─────────────────────────────────────────────────────────
+Amerika Birleşik Devletleri Başkanı Donald Trump'ın yapay zeka görev gücü, federal ajanslara yapay zeka risklerine karşı mevcut yasal yetkileri kullanmaları talimatını vermiştir. Salı günü yayınlanan 18 sayfalık belgede, siber saldırılar, kritik altyapı tehditleri, ulusal güvenlik, çocukların korunması ve finansal suçlar olmak üzere dört risk kategorisine dikkat çekilmiştir. Görev gücü, Federal Ticaret Komisyonu ve Adalet Bakanlığı gibi kurumların dolandırıcılık, kimlik hırsızlığı ve haksız ticari uygulamalarla mücadelede mevcut mevzuatı uygulamaya devam etmesini istemiştir. Açıklamada, ajansların yapay zeka gelişmelerini yakından izlemesi ve gerekli kaynakları bu alana ayırması gerektiği vurgulanmıştır. İlgili belgenin federal kurum başkanlarına iletildiği bildirilmiştir.
+(XXXXXXX, AÇIK -fedscoop.com, 24.12.2026)
+» url=https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/
+» manset=hayir | kategori=politika_hukuk | puan=78
+» sonradan | kategori=politika_hukuk | onem=92 | eksen=25/17/25/25 | rubrik=v2
+» varlik | sektor=kamu | hedef=ABD
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 6] Eclipse Adoptium Anahtarının Temurin Piyasasında Kullanılması
+─────────────────────────────────────────────────────────
+Eclipse Adoptium projesine ait bir bot hesabının, popüler Java geliştirme kiti Eclipse Temurin 17'nin Linux sürümü için pazar yeri indirme bağlantısını harici bir web sunucusuna yönlendirdiği bildirilmiştir. StepSecurity araştırmacıları, imzalama anahtarının GitHub günlüklerine sızdırılmasından saatler sonra pazar yeri listelemesinin değiştirildiğini tespit etmiştir. Proje yetkilileri, güvenlik olayını doğrulayarak tüm etkilenen gizli bilgileri değiştirdiklerini ve doğrulama süreçleri tamamlanana kadar API'yi çevrimdışı tuttuklarını açıklamıştır. Yapılan incelemelerde resmi indirme dosyalarının veya SHA-256 sağlama toplamlarının değiştirilmediği ve pazar yerinin değiştirilmiş bağlantıyı sunup sunmadığının kesinleşmediği belirtilmiştir. Proje, yaşanan sızıntının ardından tüm geliştiricilere resmi kılavuzları takip etmeleri yönünde uyarıda bulunmuştur.
+(XXXXXXX, AÇIK -thehackernews.com, 25.12.2026)
+» url=https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html
+» manset=hayir | kategori=tedarik_zinciri | puan=68
+» sonradan | kategori=tedarik_zinciri | onem=50 | eksen=17/17/8/8 | rubrik=v2
+» varlik | sektor=teknoloji
+» kurban | ad=Eclipse Foundation | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 7] Singapur Sağlık Sisteminde Milyon Kişinin Verilerine Erişim
+─────────────────────────────────────────────────────────
+Singapur'un kamu sağlık gruplarından biri olan NHG Health, müşteri ilişkileri yönetimi sistemine yetkisiz erişim gerçekleştiğini ve yaklaşık 1,1 milyon kişinin kişisel bilgilerinin etkilendiğini açıklamıştır. Yetkililer, 22 Aralık tarihindeki kontroller sırasında tespit edilen olayda, hasta deneyimi anketlerini destekleyen harici bir satıcı servisindeki uygulama zayıflığının kullanıldığını belirtmiştir. İncelemelerde, ağustos ve eylül aylarında gerçekleştirilen yetkisiz erişimde bir oturum anahtarının kötüye kullanıldığı tespit edilmiştir. Sağlık bakanlığı ve kurum yetkilileri, tıbbi kayıtlar ile finansal bilgilerin ayrı sistemlerde tutulduğunu ve bu verilere erişildiğine dair kanıt bulunmadığını kaydetmiştir. Kurum, kullanıcıların kimlik avı girişimlerine karşı dikkatli olmalarını istemektedir.
+(XXXXXXX, AÇIK -securityaffairs.com, 25.12.2026)
+» url=https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html
+» manset=hayir | kategori=veri_ihlali | puan=68
+» sonradan | kategori=veri_ihlali | onem=59 | eksen=17/17/8/17 | rubrik=v2
+» varlik | sektor=kamu,saglik | hedef=Singapur
+» olcek | etkilenen=1100000
+» kurban | ad=NHG Health | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 8] Hollanda'da Meta Ray-Ban Gözlüklerinin Satışının Yasaklanması
+─────────────────────────────────────────────────────────
+Hollanda'da bir mahkeme, kullanıcıların habersiz bir şekilde kaydedilmesine yol açtığı gerekçesiyle Meta'nın yapay zeka destekli Ray-Ban akıllı gözlüklerinin satışını yasaklamıştır. Amsterdam mahkemesi, gizlilik ve tüketici gruplarının açtığı davada, kamusal alanda kişisel gizliliğin büyük ölçekte ve yapısal olarak ihlal edilmesinin muhtemel olduğuna hükmetmiştir. Kararın hemen yürürlüğe girdiği ve ihlal durumunda günlük 100.000 euroya varan para cezaları uygulanabileceği belirtilmiştir. Meta kararı kabul etmeyerek temyize gideceğini ve gözlüklerin gizlilik korumalarıyla tasarlandığını açıklamıştır. Şirket, ürünlerinin Avrupa Birliği genel veri koruma düzenlemelerine tam uyumlu olduğunu savunmaktadır.
+(XXXXXXX, AÇIK -securityaffairs.com, 24.12.2026)
+» url=https://securityaffairs.com/206354/security/meta-ray-ban-glasses-face-sales-ban-in-the-netherlands.html
+» manset=hayir | kategori=politika_hukuk | puan=66
+» sonradan | kategori=politika_hukuk | onem=75 | eksen=17/8/25/25 | rubrik=v2
+» varlik | sektor=kamu | hedef=AB,Hollanda
+» kurban | ad=Meta | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 9] Voya Financial'ın Finansal Danışman Verilerinin Sızdığını Açıklaması
+─────────────────────────────────────────────────────────
+Amerika Birleşik Devletleri merkezli finans hizmetleri devi Voya Financial, iki çevrimiçi portalına yetkisiz erişim gerçekleştirildiğini ve finansal danışmanların kişisel bilgilerinin çalındığını duyurmuştur. Şirketin Menkul Kıymetler ve Borsa Komisyonu'na yaptığı bildirime göre, 29 Ekim tarihinde tespit edilen olayda Voya for Professionals portalı hedef alınmıştır. Yetkililer, etkilenen toplam birey sayısını henüz açıklamazken, Teksas ve Güney Carolina eyaletindeki bildirimlerde binlerce kişinin etkilendiği belirtilmiştir. Şirket, müşteri fonlarının güvende olduğunu ve olay sırasında iş operasyonlarının kesintiye uğramadığını ifade etmiştir. Söz konusu sızıntının arkasındaki grubun henüz sorumluluk üstlenmediği kaydedilmiştir.
+(XXXXXXX, AÇIK -securityweek.com, 23.12.2026)
+» url=https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/
+» manset=hayir | kategori=veri_ihlali | puan=64
+» sonradan | kategori=veri_ihlali | onem=59 | eksen=17/17/8/17 | rubrik=v2
+» varlik | sektor=finans | hedef=ABD
+» kurban | ad=Voya Financial | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[10] Araştırmacıların Hugging Face Depolarındaki Yapay Zeka Testlerini İncelemesi
+─────────────────────────────────────────────────────────
+Siber güvenlik araştırmacıları, Hugging Face platformundaki depoların yapay zeka altyapılarını hedef almak amacıyla kötü amaçlı yükler ve test araçlarıyla kötüye kullanıldığını açıklamıştır. JFrog şirketi, kırktan fazla depoda tehlikeli pickle nesneleri, bozulmuş SafeTensors dosyaları ve sunucu tarafı istek sahteciliği bulguları tespit edildiğini bildirmiştir. Operatörlerin fal.ai arka plan altyapısını hedef aldığı ve model işleme boru hattındaki zayıflıkları incelediği belirtilmiştir. Araştırmacılar, iki farklı hesap arasında bağlantılar tespit edildiğini ve bu kişilerin bulut meta verilerini toplamak amacıyla çeşitli saldırı senaryolarını test ettiğini kaydetmiştir. Söz konusu faaliyetlerin model güvenliği üzerinde ciddi riskler oluşturduğu ifade edilmiştir.
+(XXXXXXX, AÇIK -thehackernews.com, 24.12.2026)
+» url=https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html
+» manset=hayir | kategori=yapay_zeka_guvenligi | puan=60
+» sonradan | kategori=yapay_zeka_guvenligi | onem=59 | eksen=17/8/17/17 | rubrik=v2
+» kurban | ad=fal.ai | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[11] Hacker Çiftinin Müşteri Hizmetlerini Kandırarak Telefon Numarasını Çalması
+─────────────────────────────────────────────────────────
+Bir yazılım şirketinin kurucusu ve yöneticisi olan Andreas Huttenrauch'un iş telefonu numarasının, dolandırıcıların mobil operatör müşteri hizmetleri temsilcisini ikna etmesi sonucu çalındığı bildirilmiştir. Dolandırıcıların, operatörün PIN kodunu aşarak numarayı kendi SIM kartlarına taşıdığı ve Huttenrauch'un hesaplarında iki aşamalı doğrulama olarak kullandığı hattı ele geçirmeye çalıştığı belirtilmiştir. Güçlü şifreler sayesinde e-posta hesaplarının korunduğu, ancak gerçek sahibinin numarasını geri alabilmek için iki gün boyunca dört kez arama yapmak zorunda kaldığı ifade edilmiştir. Uzmanlar, SMS tabanlı iki aşamalı doğrulama yöntemlerinin barındırdığı güvenlik risklerine dikkat çekmiştir. Mağduriyetin önlenmesi adına alternatif kimlik doğrulama yöntemlerinin kullanılması önerilmektedir.
+(XXXXXXX, AÇIK -theregister.com, 24.12.2026)
+» url=https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323
+» manset=hayir | kategori=phishing_sosyal_muhendislik | puan=40
+» sonradan | kategori=phishing_sosyal_muhendislik | onem=32 | eksen=8/8/8/8 | rubrik=v2
+» varlik | sektor=teknoloji,telekom
+
+────────────────────────────────────────────────────────────────────────────────
+
+[12] Trellix HX Cihazlarındaki Kritik Komut Yürütme Açıklarının İstismarı
+─────────────────────────────────────────────────────────
+Avrupa siber güvenlik ajansları, Trellix HX cihazlarını etkileyen üç kritik güvenlik açığının aktif biçimde istismar edildiği uyarısında bulunmuştur. Zafiyetlerin host header enjeksiyonu içeren 9.2 CVSS puanlı CVE-2026-107101, yetkisiz dosya yüklemeye izin veren 9.2 CVSS puanlı CVE-2026-107105 ve komut yürütmeye olanak tanıyan 10.0 CVSS puanlı CVE-2026-13403 olduğu açıklanmıştır. Hollanda Ulusal Siber Güvenlik Merkezi (NCSC-NL), açıkların kimlik doğrulaması gerektirmeden kullanılabildiğini ve istismarın güvenilir kaynaklarca doğrulandığını bildirmiştir. Açıkların 16 Aralık 2026 tarihinde Avrupa Birliği Bilinen İstismar Edilen Açıklar (KEV) kataloğuna eklendiği kaydedilmiştir. Trellix şirketinin 5 Aralık 2026 tarihinde doğruladığı sıfır gün açığı için güncellemeler yayımladığı, kullanıcılara HX-DMZ HF1 yamasını uygulama, PKI anahtarlarını yenileme, WebUI ile SSH erişimini kısıtlama ve 3000 yönetim portuna erişimi kısıtlama çağrısında bulunduğu belirtilmiştir.
+(XXXXXXX, AÇIK -thehackernews.com, 24.12.2026)
+» url=https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html
+» manset=hayir | kategori=zafiyet_rutin | puan=84
+» sonradan | kategori=zafiyet_rutin | onem=76 | eksen=17/25/17/17 | rubrik=v2
+» varlik | hedef=AB,Hollanda
+» teknik | cve=CVE-2026-107101,CVE-2026-107105,CVE-2026-13403 | istismar=aktif
+
+────────────────────────────────────────────────────────────────────────────────
+
+[13] iOS Sertifika Açığının Yakındaki Saldırganların Dosya Açmasını Sağlaması
+─────────────────────────────────────────────────────────
+Siber güvenlik firması Calif, iOS işletim sisteminde yer alan bir sertifika kusurunun, yakındaki bir saldırganın AirDrop üzerinden onay gerektirmeyen PDF dosyaları göndermesine olanak tanıdığını bildirmiştir. Apple'ın CVE-2026-114015 koduyla pazartesi günü iOS 27.3.1 sürümünde kapattığı açığın, TLS el sıkışmasındaki kimlik kontrolünü atlattığı belirtilmiştir. Araştırmacılar, saldırganın iPhone sahibini taklit ederek kişilerden gelen dosyaları otomatik olarak kabul eden bir mekanizmayı tetikleyebildiğini göstermiştir. BoringSSL kütüphanesindeki ayrıştırma hatasından kaynaklanan bu kusurun, AirDrop ayarları 'Yalnızca Kişiler' olarak belirlenen test cihazlarında açık dosyaların otomatik açılmasıyla sonuçlandığı ifade edilmiştir. Şirket, kullanıcıların cihazlarını güncellemelerini ve bilinmeyen AirDrop isteklerini reddetmelerini tavsiye etmektedir.
+(XXXXXXX, AÇIK -thehackernews.com, 25.12.2026)
+» url=https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html
+» manset=hayir | kategori=zafiyet_rutin | puan=50
+» sonradan | kategori=zafiyet_rutin | onem=25 | eksen=17/8/0/0 | rubrik=v2
+» teknik | cve=CVE-2026-114015 | urun=Apple
+
+────────────────────────────────────────────────────────────────────────────────
+
+[14] PaperCut Açıklarının Yapay Zeka Saldırılarıyla İstismarı
+─────────────────────────────────────────────────────────
+PaperCut şirketi, NG/MF baskı yönetimi yazılımının internete açık sürümlerindeki birden fazla sıfır gün açığının yapay zeka destekli çok adımlı saldırılarla aktif biçimde istismar edildiğini duyurmuştur. Şirketin Anthropic güvenlik araştırma laboratuvarından gizli brifingler aldığı ve Anthropic araştırmacılarının Claude modelini kullanarak potansiyel istismarları laboratuvarda tespit ettiği açıklanmıştır. Henüz CVE tanımlayıcıları açıklanmayan bu açıklar için 28 Aralık 2026 tarihinde 26.0.8 ve 25.0.15 güncellemelerinin yayımlanacağı bildirilmiştir. Düzeltmelerin sürüm 24 veya öncesine uygulanamayacağı, kullanıcıların sürüm 26'ya yükseltme yapması gerektiği ifade edilmiştir. PaperCut Hive, PaperCut Pocket, Mobility Print ve Print Deploy ürünlerinin bu açıklardan etkilenmediği kaydedilmiştir. Söz konusu durumun son aylardaki ikinci yapay zeka destekli saldırı olduğu, Eylül 2026'da GreyNoise tarafından 48 ülkede en az 440 sunucunun etkilendiğinin açıklandığı belirtilmiştir.
+(XXXXXXX, AÇIK -thehackernews.com, 24.12.2026)
+» url=https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html
+» manset=hayir | kategori=zafiyet_aktif_apt | puan=84
+» sonradan | kategori=zafiyet_aktif_apt | onem=76 | eksen=17/17/25/17 | rubrik=v2
+» teknik | urun=Anthropic | istismar=aktif
+
+────────────────────────────────────────────────────────────────────────────────
+
+[15] CISA'dan Quantum CatDV Açıklarına Acil Yama Talebi
+─────────────────────────────────────────────────────────
+Amerika Birleşik Devletleri siber güvenlik ajansı CISA, Quantum CatDV sunucu yazılımında tespit edilen iki sıfır-gün açığının acil olarak yamanmasını istemiştir. Yetkililer, CVE-2026-156441 ve CVE-2026-156442 kodlu güvenlik açıklarının saldırganlar tarafından yönetici hesapları oluşturmak ve hassas sistem verilerine erişmek amacıyla aktif olarak istismar edildiğini belirtmiştir. Şirket açıklamasına göre, 10.8.1 sürümünde kapatılan bu açıklar, uzaktan komut çalıştırma ve SQL enjeksiyonu gibi riskler barındırmaktadır. CISA, federal sivil kurumların söz konusu açıkları 26 Aralık tarihine kadar kapatmasını zorunlu kılmaktadır. Yapılan incelemelerde saldırıların tek bir müşteri ortamında gözlemlendiği ifade edilmiştir.
+(XXXXXXX, AÇIK -securityweek.com, 24.12.2026)
+» url=https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/
+» manset=hayir | kategori=zafiyet_aktif_apt | puan=82
+» sonradan | kategori=zafiyet_aktif_apt | onem=68 | eksen=17/17/17/17 | rubrik=v2
+» varlik | hedef=ABD
+» teknik | cve=CVE-2026-156441,CVE-2026-156442 | istismar=aktif
+» kurban | ad=Quantum CatDV | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[16] Six Apart'ın Movable Type Açıkları İçin Yama Yayınlaması
+─────────────────────────────────────────────────────────
+Amerika Birleşik Devletleri siber güvenlik ajansı CISA, Six Apart tarafından geliştirilen Movable Type içerik yönetim sistemindeki iki kritik açığın KEV kataloğuna eklendiğini bildirmiştir. Yetkililer, CVE-2026-125615 ve CVE-2026-144980 kodlu açıkların saldırganlar tarafından istismar edildiğini belirterek federal kurumlara 26 Aralık tarihine kadar yama yapılması talimatını vermiştir. Şirket, kurulum sihrindeki komut enjeksiyonu ve veri sızıntısına yol açan kusurlar için güncellemeler yayınlamıştır. Öte yandan yetkililer, aynı güncellemeyle kapatılan CVE-2026-139968 kodlu ek bir kod enjeksiyonu açığının da saldırılarda kullanıldığını açıklamıştır. Organizasyonların desteklenen güncel sürümlere geçiş yapması gerektiği bildirilmiştir.
+(XXXXXXX, AÇIK -securityweek.com, 24.12.2026)
+» url=https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/
+» manset=hayir | kategori=zafiyet_aktif_apt | puan=82
+» sonradan | kategori=zafiyet_aktif_apt | onem=68 | eksen=17/17/17/17 | rubrik=v2
+» varlik | sektor=kamu | hedef=ABD
+» teknik | cve=CVE-2026-125615,CVE-2026-139968,CVE-2026-144980 | istismar=aktif
+» kurban | ad=Movable Type | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[17] Microsoft'un Windows SMB Açığı İçin Geçici Çözümler Paylaşması
+─────────────────────────────────────────────────────────
+Microsoft, saldırganların kimlik doğrulaması olmadan paylaşılan dosyaları okumasına, değiştirmesine veya silmesine olanak tanıyan kritik bir Sunucu İleti Bloğu güvenlik açığı konusunda kullanıcıları uyarmıştır. CVE-2026-126983 olarak takip edilen SMB 3.1.1 zaafiyetinin, AES-GMAC imzalama algoritması kullanan oturumlardaki bir zayıflıktan kaynaklandığı belirtilmiştir. Samba güvenlik ekibi tarafından bildirilen açık için Linux sistemlerine aralık ayı başında yamalar yayınlanırken, Microsoft Windows sistemleri için güvenlik güncellemeleri üzerinde çalışmaktadır. Şirket, yamalar yayınlanana kadar yöneticilerin şifreleme zorunluluğu getirme veya TCP 445 portu trafiğini sınırlama gibi geçici önlemler almasını önermiştir. Belirtilen bu geçici çözümlerin sistem performansını etkileyebileceği vurgulanmıştır.
+(XXXXXXX, AÇIK -bleepingcomputer.com, 24.12.2026)
+» url=https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/
+» manset=hayir | kategori=zafiyet_rutin | puan=59
+» sonradan | kategori=zafiyet_rutin | onem=33 | eksen=17/8/0/8 | rubrik=v2
+» teknik | cve=CVE-2026-126983 | urun=Microsoft
+
+────────────────────────────────────────────────────────────────────────────────
+
