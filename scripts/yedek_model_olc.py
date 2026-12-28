@@ -97,7 +97,9 @@ def ozet_olc(model, gun, adet):
     sistem = main.HaberSistemi.__new__(main.HaberSistemi)
     t0 = time.time()
     try:
-        r = genai.Client(api_key=os.environ['GEMINI_API_KEY']).models.generate_content(
+        # İstemci değişkende tutulur; geçici nesne çöpe gidince bağlantı kapanıyor.
+        client = genai.Client(api_key=os.environ['GEMINI_API_KEY'])
+        r = client.models.generate_content(
             model=model,
             contents=get_summary_batch_prompt(
                 sistem._format_batch_for_prompt(idler, haberler), today=gun),
