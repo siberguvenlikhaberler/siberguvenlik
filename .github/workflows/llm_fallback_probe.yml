@@ -6,6 +6,11 @@ name: LLM Yedek Probu (teşhis)
 # Çalıştır: Actions → "LLM Yedek Probu (teşhis)" → Run workflow.
 on:
   workflow_dispatch:
+    inputs:
+      model_olc:
+        description: 'Ücretsiz yedek modellerini gerçek skorlama istemiyle ölç'
+        type: boolean
+        default: false
 
 jobs:
   probe:
@@ -23,3 +28,7 @@ jobs:
           OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python -u scripts/llm_fallback_probe.py
+      - if: always() && github.event.inputs.model_olc == 'true'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -u scripts/yedek_model_olc.py
