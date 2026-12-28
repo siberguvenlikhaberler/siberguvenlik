@@ -81,25 +81,69 @@ def olc(model, duzey, istem, ref):
                 + (f" | {q[1]}={q[2]}" if q else ''))
 
 
+def ozet_olc(model, gun, adet):
+    """Türkçe özet yazımı: P3 istemiyle `adet` haber; ölçü + örnek paragraf."""
+    from google import genai
+    from google.genai import types
+    import main
+    from src.config import get_summary_batch_prompt
+    ref, govde = _satirlar('skorlama_log.jsonl', gun), _satirlar('kaynak_govde.jsonl', gun)
+    idler = sorted((i for i in set(ref) & set(govde)
+                    if len((govde[i]['govde'] or '').split()) > 200),
+                   key=lambda i: -ref[i]['toplam'])[:adet]
+    haberler = {i: {'id': i, 'title': ref[i]['baslik'], 'source': ref[i]['kaynak'],
+                    'date': gun, 'link': '', 'full_text': govde[i]['govde']}
+                for i in idler}
+    sistem = main.HaberSistemi.__new__(main.HaberSistemi)
+    t0 = time.time()
+    try:
+        r = genai.Client(api_key=os.environ['GEMINI_API_KEY']).models.generate_content(
+            model=model,
+            contents=get_summary_batch_prompt(
+                sistem._format_batch_for_prompt(idler, haberler), today=gun),
+            config=types.GenerateContentConfig(
+                max_output_tokens=32768, temperature=0.3,
+                http_options=types.HttpOptions(timeout=180_000)))
+        veri = main._normalize_id_content(
+            main._extract_json_from_text(r.text or ''), expected_ids=idler)
+        kel = sorted(len(v['paragraph'].split()) for v in veri.values())
+        ornek = '\n'.join(f"     «{v['tr_title']}» {v['paragraph']}"
+                          for v in list(veri.values())[:3])
+        return (f"OK {time.time() - t0:4.0f} sn | {len(veri)}/{len(idler)} özet | "
+                f"kelime {kel}\n{ornek}")
+    except Exception as e:                                    # noqa: BLE001
+        return f"HATA {time.time() - t0:4.0f} sn | {type(e).__name__}: {str(e)[:140]}"
+
+
 def main_():
     ap = argparse.ArgumentParser()
     ap.add_argument('--gun', default='2026-12-15')
     ap.add_argument('--adet', type=int, default=45)
     ap.add_argument('--modeller', default=','.join(ADAYLAR))
+    ap.add_argument('--duzey', default='low,', help="düşünme düzeyleri; boş = varsayılan")
+    ap.add_argument('--ozet', type=int, default=0, help='özet yazımını N haberle de ölç')
     a = ap.parse_args()
-    istem, ref = istem_kur(a.gun, a.adet)
-    print(f"{a.gun}: {len(ref)} haber, istem {len(istem)} karakter")
-    if not ref:
-        print('❌ Bu gün için gövde/skor kaydı yok.')
-        return 1
+    gunler = {}
+    for gun in a.gun.split(','):
+        gunler[gun] = istem_kur(gun, a.adet)
+        print(f"{gun}: {len(gunler[gun][1])} haber, istem {len(gunler[gun][0])} karakter")
+        if not gunler[gun][1]:
+            print('❌ Bu gün için gövde/skor kaydı yok.')
+            return 1
     if not os.getenv('GEMINI_API_KEY'):
         print('❌ GEMINI_API_KEY yok — ölçüm yapılamaz, sonuç UYDURULMAZ.')
         return 2
-    isler = [(m, d) for m in a.modeller.split(',') for d in ('low', None)]
+    modeller = a.modeller.split(',')
+    isler = [(m, d or None, g) for g in gunler for m in modeller
+             for d in a.duzey.split(',')]
     with ThreadPoolExecutor(8) as ex:
-        sonuc = list(ex.map(lambda x: olc(*x, istem, ref), isler))
-    for (m, d), s in zip(isler, sonuc):
-        print(f"{m:24s} {d or 'varsayılan':10s} {s}")
+        ozet = [ex.submit(ozet_olc, m, list(gunler)[0], a.ozet)
+                for m in modeller] if a.ozet else []
+        sonuc = list(ex.map(lambda x: olc(x[0], x[1], *gunler[x[2]]), isler))
+    for (m, d, g), s in zip(isler, sonuc):
+        print(f"{g} {m:24s} {d or 'varsayılan':10s} {s}")
+    for m, f in zip(modeller, ozet):
+        print(f"ÖZET {m}: {f.result()}")
     return 0
 
 

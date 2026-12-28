@@ -11,6 +11,10 @@ on:
         description: 'Ücretsiz yedek modellerini gerçek skorlama istemiyle ölç'
         type: boolean
         default: false
+      olc_arg:
+        description: 'Ölçüm argümanları (bkz. scripts/yedek_model_olc.py)'
+        type: string
+        default: ''
 
 jobs:
   probe:
@@ -31,4 +35,5 @@ jobs:
       - if: always() && github.event.inputs.model_olc == 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python -u scripts/yedek_model_olc.py
+          OLC_ARG: ${{ github.event.inputs.olc_arg }}
+        run: python -u scripts/yedek_model_olc.py $OLC_ARG
