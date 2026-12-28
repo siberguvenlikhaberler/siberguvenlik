@@ -92,7 +92,7 @@ def ozet_olc(model, gun, adet):
                     if len((govde[i]['govde'] or '').split()) > 200),
                    key=lambda i: -ref[i]['toplam'])[:adet]
     haberler = {i: {'id': i, 'title': ref[i]['baslik'], 'source': ref[i]['kaynak'],
-                    'date': gun, 'link': '', 'full_text': govde[i]['govde']}
+                    'art_date': gun, 'link': '', 'full_text': govde[i]['govde']}
                 for i in idler}
     sistem = main.HaberSistemi.__new__(main.HaberSistemi)
     t0 = time.time()
