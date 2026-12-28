@@ -93,7 +93,9 @@ from src.config import (
     KRITIK3_HARIC_KATEGORILER, KATEGORI_ONCELIK,
     KALITE_EDITORYAL_ESIK, KALITE_EDITORYAL_NEDENLER,
     AUDITOR_GORELI_MADDE, AUDITOR_GOVDE_PENCERE,
-    is_openrouter_active, GEMINI_MODELS, GEMINI_FALLBACK_MODELS,
+    is_openrouter_active, GEMINI_MODELS,
+    GEMINI_BUTCE_TABAN, GEMINI_TIMEOUT_MS, GEMINI_TUR, GEMINI_TUR_BEKLEME_SN,
+    GEMINI_ASIM_SINIRI, GEMINI_HAFIF_MODELS, gemini_yedek_sirasi, gemini_hata_turu,
 )
 from src.http_utils import requests_get_with_retry as _requests_get_with_retry
 
@@ -1082,7 +1084,7 @@ class HaberSistemi:
     def _gemini_call_json(self, prompt, max_output_tokens=4096, label=''):
         """
         Gemini API çağrısı yapar ve JSON yanıt döndürür.
-        Retry: 4 deneme, sabit 15s bekleme; model sırası pro→pro→flash→flash.
+        AI Studio deneme/kota kuralları: `_gemini_zinciri`.
         Başarısızlıkta None döndürür.
 
         OpenRouter aktifse (LLM_PROVIDER=openrouter + OPENROUTER_API_KEY) çağrı
@@ -1107,80 +1109,112 @@ class HaberSistemi:
                 print(f"   [{label}] ❌ OpenRouter başarısız, GEMINI_API_KEY yok — yedek yok.")
                 return None
             print(f"   [{label}] 🔁 OpenRouter başarısız — Google AI Studio (Gemini) yedeğine düşülüyor.")
-            _MODELS = GEMINI_FALLBACK_MODELS
+            _MODELS = gemini_yedek_sirasi(label)
 
         if not GEMINI_API_KEY:
             print(f"   ⚠️  [{label}] GEMINI_API_KEY yok, atlanıyor.")
             return None
 
-        client = genai.Client(api_key=GEMINI_API_KEY)
+        return self._gemini_zinciri(prompt, _MODELS, max_output_tokens, label)
 
-        # Kesilme (MAX_TOKENS) güvenliği: thinking modellerinde reasoning de
-        # max_output_tokens bütçesinden harcanır; bütçe yetmezse çıktı yarıda
-        # kesilir (yarım JSON → parse hatası). Bu durumda bütçe katlanıp aynı
-        # istek tekrarlanır. _TRUNC_BUDGET_CAP sonsuz büyümeyi engeller.
+    def _gemini_zinciri(self, prompt, modeller, max_output_tokens, label):
+        """AI Studio model zinciri — ücretsiz kotanın GERÇEK hata türlerine göre.
+
+        ÖLÇÜLDÜ (16-28 Aralık 2026, OpenRouter kredisi bittikten sonra):
+        eski döngü her hatayı aynı sayıyordu ve üç yerden kaybediyordu.
+        1) GÜNLÜK KOTA (429 PerDay, 20 istek/model): model gün boyu kapalıyken
+           her çağrıda yeniden deneniyor, her seferinde 15 sn bekleniyordu —
+           18 Aralık'ta yalnızca bekleme 26 dk, rapor zaman aşımına takıldı.
+           Artık model KOŞU BOYUNCA kapatılır, beklenmez.
+        2) KESİLME (MAX_TOKENS) deneme hakkı yakıyor ve istemi bir sonraki
+           (zayıf) modele itiyordu; düşünme payı çıktı bütçesinden yendiği
+           için küçük bütçeler hep kesiliyordu. Artık taban bütçe
+           GEMINI_BUTCE_TABAN'dır ve kesilme AYNI modelde tekrarlanır.
+        3) Geçici yoğunluk (503/504) tüm listeyi tek turda tüketebiliyordu.
+           Artık geçici hatayla biten zincir bir tur daha denenir.
+        """
         _TRUNC_BUDGET_CAP = 65536
-        budget = max_output_tokens
+        kapali = self.__dict__.setdefault('_gemini_kapali', {})
+        client = genai.Client(api_key=GEMINI_API_KEY)
+        butce = max(max_output_tokens, GEMINI_BUTCE_TABAN)
+        sira = list(dict.fromkeys(modeller))
 
-        for attempt, model in enumerate(_MODELS):
-            try:
-                print(f"   [{label}] Deneme {attempt + 1}/{len(_MODELS)} [{model}] (bütçe={budget})...")
-                # Büyük çıktılar (>8K token) için daha uzun HTTP timeout (ms)
-                http_timeout_ms = 300_000 if budget > 8000 else 180_000
-                response = client.models.generate_content(
-                    model=model,
-                    contents=prompt,
-                    config=genai_types.GenerateContentConfig(
-                        max_output_tokens=budget,
-                        temperature=0.3,
-                        http_options=genai_types.HttpOptions(timeout=http_timeout_ms),
-                        safety_settings=[
-                            genai_types.SafetySetting(
-                                category='HARM_CATEGORY_DANGEROUS_CONTENT',
-                                threshold='BLOCK_ONLY_HIGH',
-                            ),
-                            genai_types.SafetySetting(
-                                category='HARM_CATEGORY_HARASSMENT',
-                                threshold='BLOCK_ONLY_HIGH',
-                            ),
-                            genai_types.SafetySetting(
-                                category='HARM_CATEGORY_HATE_SPEECH',
-                                threshold='BLOCK_ONLY_HIGH',
-                            ),
-                            genai_types.SafetySetting(
-                                category='HARM_CATEGORY_SEXUALLY_EXPLICIT',
-                                threshold='BLOCK_ONLY_HIGH',
-                            ),
-                        ],
-                    ),
-                )
-                fr = (response.candidates[0].finish_reason.name
-                      if response.candidates else '')
-                # PROHIBITED_CONTENT: içerik filtresi tetiklendi, retry faydasız
-                if fr == 'PROHIBITED_CONTENT':
-                    print(f"   [{label}] ⚠️  İçerik filtresi (PROHIBITED_CONTENT) — sonraki model deneniyor.")
-                    continue
-                # MAX_TOKENS: çıktı bütçeye takılıp kesildi → bütçeyi katla ve
-                # sonraki denemede daha büyük bütçeyle tekrar dene. Bütçe her
-                # kesilmede ikiye katlandığından birkaç deneme içinde yetişir.
-                if fr == 'MAX_TOKENS' and budget < _TRUNC_BUDGET_CAP:
-                    new_budget = min(budget * 2, _TRUNC_BUDGET_CAP)
-                    print(f"   [{label}] ✂️  Çıktı kesildi (MAX_TOKENS, bütçe={budget}); "
-                          f"bütçe {new_budget}'e çıkarılıp yeniden deneniyor.")
-                    budget = new_budget
-                    continue
-                raw = response.text or ''
-                data = _extract_json_from_text(raw)
-                print(f"   [{label}] ✅ Başarılı.")
-                return data
-            except Exception as e:
-                print(f"   [{label}] ⚠️  Hata [{type(e).__name__}]: {e}")
-                if attempt < len(_MODELS) - 1:
-                    print(f"   [{label}] ⏳ 15s bekleniyor...")
-                    time.sleep(15)
+        for tur in range(GEMINI_TUR):
+            gecici = []
+            for model in [m for m in sira if m not in kapali]:
+                kesilme = 0
+                while True:
+                    try:
+                        print(f"   [{label}] Gemini tur {tur + 1}/{GEMINI_TUR} "
+                              f"[{model}] (bütçe={butce})...")
+                        response = self._gemini_istek(client, model, prompt, butce)
+                        fr = (response.candidates[0].finish_reason.name
+                              if response.candidates else '')
+                        if fr == 'PROHIBITED_CONTENT':
+                            print(f"   [{label}] ⚠️  İçerik filtresi "
+                                  f"(PROHIBITED_CONTENT) — sonraki model deneniyor.")
+                            break
+                        if (fr == 'MAX_TOKENS' and kesilme < 2
+                                and butce < _TRUNC_BUDGET_CAP):
+                            kesilme += 1
+                            butce = min(butce * 2, _TRUNC_BUDGET_CAP)
+                            print(f"   [{label}] ✂️  Çıktı kesildi (MAX_TOKENS); "
+                                  f"AYNI model {butce} bütçeyle yeniden deneniyor.")
+                            continue
+                        data = _extract_json_from_text(response.text or '')
+                        print(f"   [{label}] ✅ Başarılı [{model}].")
+                        return data
+                    except Exception as e:                    # noqa: BLE001
+                        tur_adi = gemini_hata_turu(e)
+                        print(f"   [{label}] ⚠️  Hata [{type(e).__name__}/{tur_adi}] "
+                              f"[{model}]: {str(e)[:200]}")
+                        if tur_adi in ('gunluk_kota', 'model_yok'):
+                            kapali[model] = tur_adi
+                            print(f"   [{label}] 🚫 {model} bu koşuda kapatıldı "
+                                  f"({tur_adi}) — beklemeden sonraki model.")
+                        elif tur_adi in ('gecici', 'zaman_asimi'):
+                            gecici.append(model)
+                            if tur_adi == 'zaman_asimi':
+                                # Her zaman aşımı ~2 dk yakar; açık başka model
+                                # varken aynı model en çok iki kez bekletebilir.
+                                asim = self.__dict__.setdefault('_gemini_asim', {})
+                                asim[model] = asim.get(model, 0) + 1
+                                if (asim[model] >= GEMINI_ASIM_SINIRI and
+                                        any(m not in kapali and m != model for m in sira)):
+                                    kapali[model] = tur_adi
+                                    gecici.remove(model)
+                                    print(f"   [{label}] 🚫 {model} bu koşuda "
+                                          f"kapatıldı ({asim[model]} zaman aşımı).")
+                        break
+            if not gecici or tur == GEMINI_TUR - 1:
+                break
+            print(f"   [{label}] ⏳ Yoğunluk/dakika sınırı — "
+                  f"{GEMINI_TUR_BEKLEME_SN} sn sonra ikinci tur: {gecici}")
+            sira = gecici
+            time.sleep(GEMINI_TUR_BEKLEME_SN)
 
-        print(f"   [{label}] ❌ Gemini {len(_MODELS)} deneme başarısız.")
+        print(f"   [{label}] ❌ Gemini zinciri başarısız (kapalı: "
+              f"{sorted(kapali) or '-'}).")
         return None
+
+    @staticmethod
+    def _gemini_istek(client, model, prompt, butce):
+        """Tek generate_content çağrısı (güvenlik ayarlarıyla)."""
+        ayar = dict(
+            max_output_tokens=butce,
+            temperature=0.3,
+            http_options=genai_types.HttpOptions(timeout=GEMINI_TIMEOUT_MS),
+            safety_settings=[
+                genai_types.SafetySetting(category=k, threshold='BLOCK_ONLY_HIGH')
+                for k in ('HARM_CATEGORY_DANGEROUS_CONTENT',
+                          'HARM_CATEGORY_HARASSMENT',
+                          'HARM_CATEGORY_HATE_SPEECH',
+                          'HARM_CATEGORY_SEXUALLY_EXPLICIT')
+            ],
+        )
+        return client.models.generate_content(
+            model=model, contents=prompt,
+            config=genai_types.GenerateContentConfig(**ayar))
 
     @staticmethod
     def _sanitize_html(html):
@@ -6154,32 +6188,60 @@ document.addEventListener('DOMContentLoaded', initDragFile);
         batches = [articles[i:i + batch_size]
                    for i in range(0, len(articles), batch_size)]
         for b_idx, batch in enumerate(batches):
-            brief_lines = []
-            for a in batch:
-                # Kategori doğruluğu bu mimarinin bel kemiği; ilk ~120 kelime
-                # (250 karakter değil) sınıflamayı belirgin biçimde güçlendirir.
-                snippet = ' '.join((a['full_text'] or '').split()[:120])
-                brief_lines.append(
-                    f"=== HABER ID: {a['id']} ===\n"
-                    f"Kaynak: {a['source']}\n"
-                    f"Başlık: {a['title']}\n"
-                    f"Özet: {snippet}\n"
-                )
-            data = self._gemini_call_json(
-                get_scoring_prompt('\n'.join(brief_lines), recent_events=recent_events),
-                max_output_tokens=8000,
-                label=f'Skorlama-B{b_idx + 1}/{len(batches)}',
-            )
-            rows = (data or {}).get('skorlar', []) if isinstance(data, dict) else []
-            batch_ids = {a['id'] for a in batch}
-            for row in rows:
-                try:
-                    rid = int(row.get('id'))
-                except (TypeError, ValueError):
-                    continue
-                if rid in batch_ids:
-                    records[rid] = self._normalize_record(row)
+            self._skorla_parti(batch, recent_events, records,
+                               f'Skorlama-B{b_idx + 1}/{len(batches)}')
+
+        # EKSİKLER YENİDEN SORULUR ─────────────────────────────────────────
+        # ÖLÇÜLDÜ (19/23/24 Aralık 2026): bir parti düşünce 45'lik blok sessizce
+        # varsayılana (veri_ihlali, 1 puan) iniyordu — üç günde 82 haber. 19
+        # Aralık'ta Polonya enerji saldırısının 87 puanlı kopyası elendi,
+        # raporda PUANSIZ kopyası kaldı ve olay manşet hakkını yitirdi.
+        # Küçülen parti hem kesilmeyi hem zaman aşımını azaltır.
+        for tur, boy in enumerate(self.SKOR_TEKRAR_PARTILERI, 1):
+            eksik = [a for a in articles if a['id'] not in records]
+            if not eksik:
+                break
+            print(f"   🔁 {len(eksik)} haber puansız kaldı — {boy}'lik "
+                  f"partilerle yeniden soruluyor (tur {tur}).")
+            for i in range(0, len(eksik), boy):
+                self._skorla_parti(eksik[i:i + boy], recent_events, records,
+                                   f'Skorlama-Eksik{tur}.{i // boy + 1}')
+        eksik = [a['id'] for a in articles if a['id'] not in records]
+        if eksik:
+            print(f"::warning title=Puansız haber::{len(eksik)}/{len(articles)} "
+                  f"haber puanlanamadı, varsayılan puanla giriyor: {eksik[:20]}")
         return records
+
+    # Puansız kalan haberlerin yeniden sorulduğu parti boyları (tur başına bir).
+    SKOR_TEKRAR_PARTILERI = (20, 10)
+
+    def _skorla_parti(self, batch, recent_events, records, label):
+        """Tek skorlama partisi; dönen kayıtları `records`a YERİNDE yazar."""
+        brief_lines = []
+        for a in batch:
+            # Kategori doğruluğu bu mimarinin bel kemiği; ilk ~120 kelime
+            # (250 karakter değil) sınıflamayı belirgin biçimde güçlendirir.
+            snippet = ' '.join((a['full_text'] or '').split()[:120])
+            brief_lines.append(
+                f"=== HABER ID: {a['id']} ===\n"
+                f"Kaynak: {a['source']}\n"
+                f"Başlık: {a['title']}\n"
+                f"Özet: {snippet}\n"
+            )
+        data = self._gemini_call_json(
+            get_scoring_prompt('\n'.join(brief_lines), recent_events=recent_events),
+            max_output_tokens=8000,
+            label=label,
+        )
+        rows = (data or {}).get('skorlar', []) if isinstance(data, dict) else []
+        batch_ids = {a['id'] for a in batch}
+        for row in rows or []:
+            try:
+                rid = int(row.get('id'))
+            except (AttributeError, TypeError, ValueError):
+                continue
+            if rid in batch_ids:
+                records[rid] = self._normalize_record(row)
 
     # Kategori yüzünden sıfırlanmış haberlerden kaç tanesi critique denetimine
     # alınır (bkz. _critique_scores kurtarma kapsamı). Token bütçesi için sınırlı
@@ -10641,6 +10703,7 @@ document.addEventListener('DOMContentLoaded', initDragFile);
         prompt_ids = [aid for aid in batch if aid in articles_by_id]
         norm = _normalize_id_content(data, expected_ids=prompt_ids) if data else {}
         batch_set = set(batch)
+        yarim = self.__dict__.setdefault('_yarim_icerik', {})
         applied = 0
         for k, v in norm.items():
             try:
@@ -10648,6 +10711,12 @@ document.addEventListener('DOMContentLoaded', initDragFile);
             except (ValueError, TypeError):
                 continue
             if aid in batch_set and aid not in content_by_id:
+                # Başlıksız yanıt YARIMDIR (24 Aralık 2026: DigiCert haberi
+                # İngilizce başlıkla yayımlandı): bir kez daha sorulur, yine
+                # gelmezse eldeki paragraf ham metne tercih edilir.
+                if not (v.get('tr_title') or '').strip():
+                    yarim[aid] = v
+                    continue
                 content_by_id[aid] = v
                 applied += 1
         _log_sekil_uyusmazligi(f'{label_prefix}(n={len(batch)})', data, applied)
@@ -10660,9 +10729,15 @@ document.addEventListener('DOMContentLoaded', initDragFile);
         if not missing:
             return
 
-        # Tek haber kaldı ve onu da getiremedik → ham fallback (son çare).
-        if len(missing) == 1:
+        # Tek başına sorulan haber de gelmedi → ham fallback (son çare). Kalabalık
+        # partiden TEK eksik kaldıysa önce bir kez kendi başına sorulur.
+        if len(batch) == 1:
             art_id = missing[0]
+            if art_id in yarim:
+                content_by_id[art_id] = yarim[art_id]
+                print(f"   ⚠️  [{label_prefix}] ID={art_id} başlıksız geldi — "
+                      f"paragrafı korunuyor.")
+                return
             a = articles_by_id.get(art_id)
             if a:
                 content_by_id[art_id] = self._make_fallback_content(a)
@@ -10965,7 +11040,7 @@ document.addEventListener('DOMContentLoaded', initDragFile);
 
         # 2.5-pro / 2.0-flash listeden çıkarıldı: bu anahtarda generateContent
         # 404 veriyor (bkz. src/config.py GEMINI_MODELS notu).
-        for model_name in ['gemini-3.5-flash', 'gemini-2.5-flash']:
+        for model_name in GEMINI_HAFIF_MODELS:
             try:
                 client = genai.Client(api_key=GEMINI_API_KEY)
                 chunks = []

@@ -82,9 +82,65 @@ GEMINI_MODELS = [
 GEMINI_FALLBACK_MODELS = [
     m.strip() for m in os.getenv(
         'GEMINI_FALLBACK_MODELS',
-        'gemini-3.5-flash,gemini-2.5-flash,gemini-flash-latest'
+        'gemini-3.5-flash,gemini-2.5-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite'
     ).split(',') if m.strip()
 ]
+
+
+# HAFİF ZİNCİR — kotası dar güçlü modeli (gemini-3.5-flash: günde 20 istek)
+# SEÇİM/DENETİM kararlarına ayırır. Ölçüldü (16-28 Aralık 2026): kota gelen
+# sıraya göre harcanıyordu; mükerrer hakemi ve uzunluk onarımları onu bitirip
+# kalite kontrolü, manşet denetimi ve yönetmeni kotasız bırakıyordu.
+GEMINI_HAFIF_MODELS = [
+    m.strip() for m in os.getenv(
+        'GEMINI_HAFIF_MODELS',
+        'gemini-2.5-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite'
+    ).split(',') if m.strip()
+]
+# Çok çağrılı ya da kozmetik geçişler (etiket ön eki).
+GEMINI_HAFIF_ETIKETLER = (
+    'P3-', 'MükerrerHakem', 'GelişmeHakemi', 'P5-Yeniden', 'EN-',
+    'Auditor-Resmileştirme', 'Auditor-KesikYeniden', 'Başlık-Kısaltma',
+    'Gövde-Uzunluk', 'Kritik3-Uzunluk',
+)
+# Düşünme payı çıktı bütçesinden yenir: 1024-8000'lik bütçeler her koşuda
+# 10-15 kez kesiliyor, her kesilme bir kota hakkı ve ~1 dakika yakıyordu.
+# Ücretsiz kotada büyük tavanın maliyeti yoktur.
+GEMINI_BUTCE_TABAN = int(os.getenv('GEMINI_BUTCE_TABAN') or 24576)
+GEMINI_TIMEOUT_MS = int(os.getenv('GEMINI_TIMEOUT_MS') or 120_000)
+GEMINI_TUR = 2                 # geçici yoğunlukta zincir kaç tur denenir
+GEMINI_TUR_BEKLEME_SN = 30
+GEMINI_ASIM_SINIRI = 2         # bu kadar zaman aşımından sonra model koşuda kapanır
+
+
+def gemini_yedek_sirasi(label=''):
+    """Çağrının etiketine göre denenecek AI Studio model sırası."""
+    if (label or '').startswith(GEMINI_HAFIF_ETIKETLER):
+        return list(GEMINI_HAFIF_MODELS)
+    return list(GEMINI_FALLBACK_MODELS)
+
+
+def gemini_hata_turu(exc):
+    """AI Studio hatasını sınıflar: gunluk_kota | model_yok | zaman_asimi |
+    gecici | kalici.
+
+    Günlük kota ile dakika sınırı aynı 429 kodunu taşır; ayrım yanıttaki
+    quotaId'dedir (…PerDay… / …PerMinute…).
+    """
+    metin = str(exc)
+    kod = getattr(exc, 'code', None)
+    if not isinstance(kod, int):
+        kod = getattr(exc, 'status_code', None)
+    if kod == 429:
+        return 'gunluk_kota' if 'PerDay' in metin else 'gecici'
+    if kod == 404:
+        return 'model_yok'
+    if kod == 504 or 'Timeout' in type(exc).__name__:
+        return 'zaman_asimi'
+    if isinstance(kod, int):
+        return 'gecici' if kod in (408, 500, 502, 503) else 'kalici'
+    # Kodsuz istisna: ağ/zaman aşımı ya da bozuk JSON — yeniden denemeye değer.
+    return 'gecici'
 
 
 def is_openrouter_active():

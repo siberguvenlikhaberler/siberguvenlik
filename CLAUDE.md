@@ -1547,3 +1547,28 @@ tetikler. Taze > 20 olan normal günler DEĞİŞMEDİ (0,45), kıtlık kuralı
 NOT: `test_mukerrer_golden::test_taban_cizgisinin_altina_dusulmez` bu
 değişiklikten ÖNCE de düşüyor (dört-değerli 31 < 32); 24 Kasım'da geçiyordu,
 sözlüğü kuran güncel geçmişin kaymasıyla ilgili — ayrı incelenmeli.
+
+### ÜCRETSİZ YEDEK ZİNCİRİ SAĞLAMLAŞTIRILDI (2026-12-28)
+OpenRouter kredisi 16 Aralık'ta bitti (402); o günden beri raporu AI Studio
+yedeği üretiyor. ÖLÇÜLDÜ (koşu günlükleri, 16-28 Aralık): 18 Aralık'ta rapor
+yok (iki koşu zaman aşımı), 19/23/24 Aralık'ta 82 haber PUANSIZ. Sebepler ve
+çareler (`main._gemini_zinciri`, `src/config.py`):
+- `gemini-3.5-flash` günde 20 istek (3.6-flash ile AYNI kota). Kota dolunca
+  model her çağrıda yeniden deneniyor, 15 sn bekleniyordu (18 Aralık: 26 dk
+  salt bekleme). Artık günlük kota/404 modeli KOŞU BOYUNCA kapatır, beklenmez;
+  iki zaman aşımı (504) da kapatır.
+- Çok çağrılı/kozmetik geçişler (`GEMINI_HAFIF_ETIKETLER`) dar kotayı harcamaz;
+  güçlü model skorlama, critique, Pass 2/5/6, manşet ve yönetmene kalır.
+- Kesilme aynı modelde tekrarlanır, taban bütçe 24.576 (düşünme payı bütçeden
+  yeniyor). Geçici yoğunlukta (503/504) zincir ikinci tur döner.
+- `gemini-flash-latest` listeden çıktı (404). ListModels'te GÖRÜNMEK KANIT
+  DEĞİLDİR: `2.5-flash-lite` de listede ama 404 veriyor. Model eklemeden önce
+  `scripts/yedek_model_olc.py` (Actions → "LLM Yedek Probu", `model_olc`).
+- MODEL SIRASI ÖLÇÜLDÜ (45'er haber, OpenRouter kararlarına karşı): 2.5-flash
+  puan MAE 5,1-11,9; 3.1-flash-lite 13,3-20,5; 3.5-flash-lite tek ölçümde 9,4,
+  sonrakiler 503. Bu yüzden lite modeller yalnızca zincirin SONUNDADIR.
+  3.7/3.8-flash 120+ sn'de yanıtsız (504) — alınmadı.
+- Puansız kalan haber 20'lik, sonra 10'luk partilerle yeniden sorulur; yine
+  eksikse Actions uyarısı basılır. Başlıksız içerik bir kez daha sorulur.
+Regresyon: `tests/test_llm_saglayici_yedegi.py`. Kalite farkı KAPANMADI:
+2.5-flash zayıf modeldir, critique düzeltmesi günde 12 → ~1.
