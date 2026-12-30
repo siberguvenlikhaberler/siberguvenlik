@@ -72475,3 +72475,145 @@ ANSSI (CERT-FR) tarafından yayınlanan duyuruda, Forgejo sürüm yönetim siste
 
 ────────────────────────────────────────────────────────────────────────────────
 
+
+================================================================================
+📅 30 DECEMBER 2026 - EN ÖNEMLİ HABERLER (SEÇİLMİŞ)
+================================================================================
+
+[ 1] Google'ın Gemini 4 Kodlarının Çalınması
+─────────────────────────────────────────────────────────
+Google, 24 ve 25 Aralık 2026 tarihlerinde gerçekleşen siber saldırıda, bir çalışan kimliğindeki açığın kötüye kullanılması sonucu yapay zekâ test ortamının ihlal edildiğini ve Gemini 4 Hydrogen ile Gemini 4 Carbon modellerinin kod kopyalarının çalındığını açıklamıştır. Google Güvenlik Mühendisliği Başkan Yardımcısı Heather Adkins ve Google Cloud Bilgi Güvenliği Yöneticisi Chris Betz, saldırganın test ortamındaki erişiminin engellendiğini, müşteri veya kullanıcı verilerine yetkisiz erişim belirtisi bulunmadığını bildirmiştir. Şirket, olayın arkasındaki aktörü açıklamamakla birlikte, sonraki nesil modellerin tehlikede olmadığını ve emniyet güçleriyle birlikte soruşturma yürütüldüğünü kaydetmiştir. Google ayrıca, yapay zekâ modellerine yönelik kod sızdırma girişimlerine karşı otomatize tespit ve savunma çerçeveleri kullandığını ifade etmiştir.
+(XXXXXXX, AÇIK -thehackernews.com, 29.12.2026)
+» url=https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html
+» manset=evet | kategori=stratejik_kurum_saldirisi | puan=90
+» sonradan | kategori=stratejik_kurum_saldirisi | onem=76 | eksen=17/25/17/17 | rubrik=v2
+» varlik | sektor=ulastirma
+» kurban | ad=Google | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 2] Hollanda Bankalarının Siber Tehditler Nedeniyle Hizmetleri Kısıtlaması
+─────────────────────────────────────────────────────────
+Hollanda merkezli üç banka, artan siber etkinlikler ve güvenlik endişeleri nedeniyle salı günü çevrim içi hizmetlerini kısıtlamıştır. Her birinin yaklaşık 300 bin tasarruf hesabı müşterisi bulunan NIBC ve Ayvens Bank, olası güvenlik sorunlarını önlemek ve müşterileri korumak amacıyla tasarruf hesabı platformlarına erişimi geçici olarak kapatmıştır. Belediyeler, okullar ve hastaneler gibi kamu kurumlarına hizmet veren BNG de veri ve para kaybını engellemek amacıyla platformlarını erişime kapatmış olup, hizmetlerin gün sonuna kadar yeniden başlatılmasını beklememektedir. İlerleyen saatlerde NIBC müşterileri hesaplarına yeniden giriş yapabilir duruma gelirken, Hollanda merkez bankası artan siber saldırı riskini finansal istikrar açısından en büyük tehditlerden biri olarak değerlendirdiğini açıklamıştır.
+(XXXXXXX, AÇIK -securityaffairs.com, 29.12.2026)
+» url=https://securityaffairs.com/206840/security/dutch-banks-face-cyber-threats-as-customers-lose-online-access.html
+» manset=evet | kategori=stratejik_kurum_saldirisi | puan=81
+» sonradan | kategori=stratejik_kurum_saldirisi | onem=76 | eksen=17/25/17/17 | rubrik=v2
+» varlik | sektor=egitim,finans,kamu,saglik | hedef=Hollanda
+» kurban | ad=NIBC,Ayvens Bank,BNG | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 3] Apache Vakfı Sistemlerinin Syncope Demo Zafiyetiyle İhlal Edilmesi
+─────────────────────────────────────────────────────────
+The Hacker News bildirimine göre Apache Software Foundation (ASF), kimlik yönetim yazılımı Apache Syncope'un halka açık demosu üzerinden iç sistemlerine, yedeklemelerine ve depolanan kimlik bilgilerine yetkisiz erişim sağlandığını 8 Aralık tarihinde tespit etmiştir. CVE-2026-149407 olarak takip edilen ve CISA-ADP tarafından CVSS skoru 7.2 olarak değerlendirilen bu zafiyet, teste gelen ziyaretçilere yönetici kimlik bilgileri sağlayan demodaki varsayılan bir ConnId CMD bağlayıcı dosyasının yöneticilere sunucuda komut çalıştırma izni vermesinden kaynaklanmıştır. Olayın ardından demoyu çevrim dışı konuma getiren, açıkları kapatan ve risk altındaki kimlik bilgilerini yenileyen vakıf, üç sürüm dalının etkilendiğini bildirmiştir. Kaynak kodların etkilenmediğine inanılırken, yöneticilere 18 Aralık'ta yayınlanan 4.1.5 veya 4.2.0 sürümlerine yükseltme yapmaları, ConnId CMD bağlayıcı JAR dosyasını dizinden kaldırmaları, tüm Syncope Core örneklerini yeniden başlatmaları ve toplam 24 zafiyeti kapatan diğer duyuruları incelemeleri talimatı verilmiştir.
+(XXXXXXX, AÇIK -thehackernews.com, 30.12.2026)
+» url=https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html
+» manset=evet | kategori=veri_ihlali | puan=70
+» sonradan | kategori=veri_ihlali | onem=68 | eksen=17/17/17/17 | rubrik=v2
+» teknik | cve=CVE-2026-149407
+» kurban | ad=Apache Software Foundation | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 4] Wyoming Siber Saldırı Sonrası Olağanüstü Hal İlan Etti
+─────────────────────────────────────────────────────────
+Wyoming Eyaleti, Aralık ayında kamu altyapısını hedef alan çok sayıda siber saldırı ve veri hırsızlığı vakasının ardından pazartesi günü olağanüstü hal ilan etmiştir. Eyalet yetkilileri, Noel Günü'nde web sunucusu ve uygulama açıklarından yararlanılarak gerçekleştirilen saldırıda eyalet çalışanları ile vatandaşların kişisel bilgilerinin çalındığını doğrulamıştır. Vali Mark Gordon, eyalet ulusal muhafızlarının görevlendirilmesini onaylayan ve tüm teknoloji altyapısı için kapsamlı güvenlik değerlendirmesi zorunluluğu getiren bir kararname imzalamıştır. Kurumsal Teknoloji Sistemleri Departmanı yöneticisi Jeff Clines, aralarında valilik web sitesi, sağlık uygulamaları ve kimlik hizmetlerinin bulunduğu otuzdan fazla devlet kurumunun güvenlik incelemesinden geçirildiğini belirtmiştir. Yetkililer, CISA ve federal ortaklarla koordinasyon yürütüldüğünü, halkın kimlik avı girişimlerine karşı dikkatli olması gerektiğini açıklamıştır.
+(XXXXXXX, AÇIK -bleepingcomputer.com, 29.12.2026)
+» url=https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/
+» manset=hayir | kategori=stratejik_kurum_saldirisi | puan=90
+» sonradan | kategori=stratejik_kurum_saldirisi | onem=84 | eksen=17/25/17/25 | rubrik=v2
+» varlik | sektor=kamu
+» kurban | ad=Wyoming | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 5] P7 Adlı Zararlı Yazılımın iPhone Cihazlarını Hedeflemesi
+─────────────────────────────────────────────────────────
+The Hacker News tarafından aktarıldığı üzere, 90'dan fazla ülkede binlerce iPhone cihazını hedef alan ve P7 adı verilen bir veri hırsızı zararlı yazılımının, komuta-kontrol sunucularını gizlemek amacıyla tanınmış markaların çalınan logolarını kullandığı bildirilmiştir. iVerify firmasının açıklamasına göre, Amazon Web Services, Alibaba ve Tencent üzerinde barındırılan bulut depolama alanlarındaki Nike, Facebook ve Telegram logolarının pikselleri arasına gizlenen sunucu listesi, operatörün sunucuları görsel değişimiyle kolayca değiştirmesine olanak tanımaktadır. Parolaları, kripto cüzdan verilerini ve WeChat mesajlarını ele geçirebilen zararlı yazılımın, sahte video siteleri üzerinden yayılan bir iOS istismar seti aracılığıyla bulaştığı ifade edilmiştir. Güvenlik uzmanları, iOS işletim sisteminin daha eski sürümlerini kullanan kullanıcıların cihazlarını güncellemeleri gerektiğini belirtmiş ve alan adı engelleme listelerinin bu tür gizleme tekniklerine karşı tek başına yeterli olmadığını vurgulamıştır.
+(XXXXXXX, AÇIK -thehackernews.com, 30.12.2026)
+» url=https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html
+» manset=hayir | kategori=stratejik_kurum_saldirisi | puan=79
+» sonradan | kategori=stratejik_kurum_saldirisi | onem=84 | eksen=25/25/17/17 | rubrik=v2
+» varlik | sektor=kripto
+» teknik | urun=Apple
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 6] Viyana Üniversiteli Öğrencilerin Starlink Çanağını Hacklemesi
+─────────────────────────────────────────────────────────
+The Record tarafından aktarıldığı üzere, Viyana Teknoloji Üniversitesinde öğrenim gören iki öğrencinin ikinci el bir Starlink uydu terminalinin işletim sistemini ele geçirmeyi başardığı ve SpaceX firmasından 100.000 dolar hata ödülü kazandığı bildirilmiştir. Georg Felber ve Johannes Berndorfer adlı öğrencilerin, yerel ağ erişimi gerektiren saldırıda iki güvenlik açığını zincirleyerek terminalin işletim sisteminin kontrolünü ele geçirdikleri belirtilmiştir. Öğrencilerin kimlik doğrulaması gerektirmeyen uzaktan kod yürütme açığını mart ayında SpaceX'e bildirdiği ve şirketin açığı saatler içinde yamaladığı ifade edilmiştir. SpaceX'in öğrencileri Washington eyaletindeki ofislerine davet ederek sunumlarını incelediği ve kendilerine araştırma erişimi sağladığı kaydedilmiştir.
+(XXXXXXX, AÇIK -therecord.media, 29.12.2026)
+» url=https://therecord.media/starlink-hack-vienna-students
+» manset=hayir | kategori=zafiyet_rutin | puan=60
+» sonradan | kategori=zafiyet_rutin | onem=33 | eksen=8/17/8/0 | rubrik=v2
+» varlik | sektor=egitim
+» kurban | ad=SpaceX | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 7] Laravel Livewire Çerçevesinde Kritik Zafiyetin Yamalanması
+─────────────────────────────────────────────────────────
+The Hacker News tarafından aktarıldığı üzere, Laravel için tam yığın bir çerçeve olan Livewire, başarılı bir şekilde istismar edildiğinde uzaktan kod yürütülmesine yol açabilecek kritik bir güvenlik açığı için yamalar yayımlamıştır. GHSA-cj62-77f8-5j8p tanımlayıcısıyla takip edilen zafiyetin, doğrulanmamış harici girdilerin yansıtma yoluyla sınıfları veya yöntemleri dinamik olarak yüklemek veya çağırmak için kullanılmasından kaynaklandığı bildirilmiştir. Livewire 4.3.2 ile 4.4.13 sürümleri arasındaki yapıların, kimliği doğrulanmamış bir saldırganın sunucuya sonradan güvenilen veri imzalatmasına ve rastgele sınıfların nesnelerini oluşturmasına izin verdiği ifade edilmiştir. Uygulama anahtarının ve yapılandırma verilerinin okunmasına olanak tanıyan bu açığın, livewire/livewire paketinin 4.4.14 sürümü ile giderildiği ve kullanıcıların en son sürüme güncelleme yapmaları gerektiği kaydedilmiştir.
+(XXXXXXX, AÇIK -thehackernews.com, 29.12.2026)
+» url=https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html
+» manset=hayir | kategori=zafiyet_rutin | puan=53
+» sonradan | kategori=zafiyet_rutin | onem=25 | eksen=8/17/0/0 | rubrik=v2
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 8] Siber Suçluların Google ve Cloudflare Servislerini Kullanması
+─────────────────────────────────────────────────────────
+Help Net Security tarafından aktarıldığı üzere, PhishEye araştırmacıları tarafından temmuz ve ekim 2026 tarihleri arasında toplanan 29.300 kimlik avı göstergesinin analiz edildiği ve bunların 9.169 tanesinin web sitesi oluşturucuları ile barındırma hizmetleri sunan ücretsiz çevrim içi platformlarda barındırıldığı bildirilmiştir. Saldırganların alan adı kaydetmeden veya ödeme bilgisi sağlamadan saniyeler içinde alt alan adları oluşturmak ve geçerli TLS sertifikaları elde etmek için bu ücretsiz platformları tercih ettiği belirtilmiştir. Google servislerinin en çok kimlik avı göstergesine ev sahipliği yapan platformlar arasında yer aldığı, bunu Cloudflare, Vercel ve GitHub Pages platformlarının izlediği ifade edilmiştir. Araştırma bulgularında, .com uzantısının en yaygın alan adı uzantısı olmaya devam ettiği ancak .app ve .dev uzantılarının kullanım oranlarının da ücretsiz platformlar sayesinde yüksek seviyelerde seyrettiği kaydedilmiştir.
+(XXXXXXX, AÇIK -helpnetsecurity.com, 30.12.2026)
+» url=https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/
+» manset=hayir | kategori=phishing_sosyal_muhendislik | puan=43
+» sonradan | kategori=phishing_sosyal_muhendislik | onem=41 | eksen=17/8/8/8 | rubrik=v2
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 9] ToolShell İstismar İsteklerinin Bal Potu Sensörlerini Hedeflemesi
+─────────────────────────────────────────────────────────
+SANS ISC tarafından aktarıldığı üzere, temmuz 2025'te şirket içi SharePoint sunucularını ele geçirmek için kullanılan ToolShell zafiyet zincirine ait isteklerin, aylar geçmesine rağmen bal potu sistemlerini hedeflemeye devam ettiği bildirilmiştir. SANS.edu programından stajyer Trevor Baumann'ın DShield web bal potunda kasım ve aralık 2026 döneminde yüzlerce SharePoint isteği gözlemlediği ve bunlardan 51 tanesinin doğrudan istismar isteği olduğunu aktarmıştır. İstekleri gönderen kaynaklar arasında internet tarama ve arama servisi ONYPHE ile çeşitli güvenlik tarayıcılarının bulunduğu ifade edilmiştir. İncelenen yüklerin sunucularda yıkıcı bir eylem gerçekleştirmediği, çoğunlukla güvenlik taraması veya out-of-band geri arama testi niteliği taşıdığı belirtilmiş ve yöneticilere en güncel güvenlik güncellemelerini uygulamaları çağrısında bulunulmuştur.
+(XXXXXXX, AÇIK -isc.sans.edu, 29.12.2026)
+» url=https://isc.sans.edu/diary/rss/33658
+» manset=hayir | kategori=zafiyet_rutin | puan=52
+» sonradan | kategori=zafiyet_rutin | onem=68 | eksen=17/17/17/17 | rubrik=v2
+» teknik | urun=Microsoft
+
+────────────────────────────────────────────────────────────────────────────────
+
+[10] QEMU Açığı İçin VPS Yeniden Başlatma Zorunluluğu
+─────────────────────────────────────────────────────────
+The Hacker News tarafından aktarıldığı üzere, Alman barındırma sağlayıcısı netcup, müşterilerinin altyapısında çalışan QEMU sanallaştırma yazılımındaki yüksek şiddetli bir zafiyet için düzeltme paketini uygulamak amacıyla sanal sunucularını kapatıp yeniden açmak zorunda kaldığını duyurmuştur. Sanal makine içerisinden yönetici haklarına sahip bir saldırganın ana makinede kod çalıştırmasına olanak tanıyabilen CVE-2026-137688 numaralı açığın, vhost-net ağ yolundaki bir bellek kullanım hatasından kaynaklandığı bildirilmiştir. Düzeltmenin müşterinin sistemi içinde değil ana makinede yer alması nedeniyle, işletim sistemi içinden yapılan yeniden başlatma işlemlerinin yeterli olmadığını belirten sağlayıcı, belirlenen süre sonrasında sunucuları kendisinin güç döngüsüne sokacağını bildirmiştir. Red Hat firması tarafından CVSS skoru 8.2 olarak değerlendirilen bu açığın istismar edildiğine dair henüz bir saldırı rapor edilmemiştir.
+(XXXXXXX, AÇIK -thehackernews.com, 29.12.2026)
+» url=https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html
+» manset=hayir | kategori=zafiyet_rutin | puan=51
+» sonradan | kategori=zafiyet_rutin | onem=25 | eksen=8/17/0/0 | rubrik=v2
+» varlik | sektor=teknoloji | hedef=Almanya
+» teknik | cve=CVE-2026-137688
+
+────────────────────────────────────────────────────────────────────────────────
+
+[11] Microsoft Defender'ın iPhone Cihazlarında Kötü Amaçlı Siteleri Engellemesi
+─────────────────────────────────────────────────────────
+BleepingComputer tarafından aktarıldığı üzere, Microsoft, iOS 27 sürümüne güncelleyen iPhone kullanıcılarının, BT ekiplerinin Endpoint Web Protection bileşeni aracılığıyla engellediği zararlı web sitelerine hâlâ erişebildiğini bildirmiştir. Şirket tarafından yapılan açıklamada, bu durumun zayıf veya kullanılamaz Wi-Fi bağlantılarında hücresel veriye otomatik olarak geçiş yapan Apple'ın Connectivity Assist özelliğinden kaynaklandığı ifade edilmiştir. Bu koşullar altında kimlik avı veya kuruluş tarafından engellenen sitelerin Defender tarafından engellendiği rapor edilmesine rağmen erişilebilir kalmaya devam ettiği belirtilmiştir. Henüz kalıcı bir düzeltme sunmayan Microsoft'un, kullanıcıların ve BT yöneticilerinin cihaz düzeyinde bu özelliği manuel olarak devre dışı bırakmalarını içeren geçici bir çözüm önerdiği kaydedilmiştir.
+(XXXXXXX, AÇIK -bleepingcomputer.com, 29.12.2026)
+» url=https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/
+» manset=hayir | kategori=zafiyet_rutin | puan=51
+» sonradan | kategori=zafiyet_rutin | onem=16 | eksen=8/8/0/0 | rubrik=v2
+
+────────────────────────────────────────────────────────────────────────────────
+
+[12] ANSSI'nin PaperCut Ürünlerindeki Çoklu Zafiyetler İçin Uyarı Yapması
+─────────────────────────────────────────────────────────
+ANSSI CERT-FR tarafından aktarıldığı üzere, PaperCut NG ve MF ürünlerinde veri bütünlüğünün ihlal edilmesine, güvenlik politikalarının atlatılmasına ve uzaktan kod yürütülmesine olanak tanıyan çok sayıda kritik güvenlik açığı tespit edilmiştir. 29 Aralık 2026 tarihinde yayımlanan güncellemelerle CVE-2026-160619, CVE-2026-160620, CVE-2026-160621 ve CVE-2026-150054 gibi çeşitli zafiyetler için yamaların sunulduğu bildirilmiştir. Üretici firmanın, internete açık sunuculara yönelik olarak yapay zekâ destekli karmaşık çok aşamalı saldırıların geliştirildiğini ve tatil dönemindeki personel azlığından yararlanmak amacıyla hedefli siber saldırılar gözlemlendiğini açıkladığı belirtilmiştir. Yetkililerin, yöneticilere gelen tüm harici bağlantıları geçici olarak engellemelerini, sanal özel ağ kullanmalarını ve belirtilen göstergeler doğrultusunda sistemlerinde uzlaşma araması yapmalarını önerdiği kaydedilmiştir.
+(XXXXXXX, AÇIK -cert.cyber.gouv.fr, 24.12.2026)
+» url=https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/
+» manset=hayir | kategori=zafiyet_rutin | puan=35
+» sonradan | kategori=zafiyet_rutin | onem=16 | eksen=8/8/0/0 | rubrik=v2
+» varlik | sektor=uretim
+» teknik | cve=CVE-2026-150054,CVE-2026-160619,CVE-2026-160620,CVE-2026-160621
+
+────────────────────────────────────────────────────────────────────────────────
+
