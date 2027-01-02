@@ -72852,3 +72852,85 @@ GitHub, çarşamba günü yaptığı açıklamada, bir tehdit aktörünün bazı
 
 ────────────────────────────────────────────────────────────────────────────────
 
+
+================================================================================
+📅 02 JANUARY 2027 - EN ÖNEMLİ HABERLER (SEÇİLMİŞ)
+================================================================================
+
+[ 1] Singapur ve AB'den Kritik Altyapı Savunması Çağrısı
+─────────────────────────────────────────────────────────
+Singapur Siber Güvenlik Ajansı (CSA) ve Avrupa Birliği Ajansı ENISA, yapay zekânın siber tehditleri hızlandırması nedeniyle kritik altyapı savunmalarının acilen güçlendirilmesi çağrısında bulunmuştur. CSA Komiseri Gwenda Fong, 23 Aralık tarihli açık mektubunda kişisel veri ihlallerini içeren olaylarda artış yaşandığını, Avrupa'daki soğutma sistemleri gibi operasyonel teknoloji (OT) hedeflerine yönelik yurt dışı saldırıların fiziksel operasyonları aksatabildiğini belirtmiştir. ENISA, Europol ve AB CSIRTs Ağı'nın 18 Aralık ortak açıklamasına göre, saldırganlar yapay zekâ tabanlı operasyonel çerçeveler kullanarak zaafiyet keşfi ve istismar sürecini otomatikleştirmektedir. Yetkililer, kuruluşların internete açık alanları daraltması, çok faktörlü kimlik doğrulamayı etkinleştirmesi, ağları segmentlere ayırması, tedarikçi risklerini yönetmesi ve olay müdahale planlarını düzenli olarak test etmesi gerektiğini vurgulamıştır.
+(XXXXXXX, AÇIK -industrialcyber.co, 02.01.2027)
+» url=https://industrialcyber.co/regulation-standards-and-compliance/singapore-and-eu-urge-stronger-critical-infrastructure-defenses-as-ai-accelerates-cyber-threats-operational-disruption/
+» manset=evet | kategori=politika_hukuk | puan=73
+» sonradan | kategori=politika_hukuk | onem=92 | eksen=25/25/25/17 | rubrik=v2
+» varlik | hedef=AB,Singapur
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 2] Anthropic Şirketinin Kullanıcı Verilerini Dolandırıcılık Platformuyla Paylaşması
+─────────────────────────────────────────────────────────
+Yapay zekâ şirketi Anthropic, Claude platformundaki sohbet, proje ve yapıt başlıklarının yanı sıra bazı mobil konum verilerinin dolandırıcılık önleme platformu Sift ile Haziran 2024-Aralık 2026 tarihleri arasında istemsizce paylaşıldığını doğrulamıştır. Sift’in bu verileri model eğitiminde kullanmadığını belirten şirket, Claude Masaüstü ve web uygulamalarındaki bu hatayı gidermek için ilgili verilerin sistemlerden silinmesini sağlamıştır. Benzer bir güvenlik zafiyeti OpenAI tarafında da yaşanmış; ChatGPT’nin Mac uygulaması, kullanıcılar model eğitimini devre dışı bırakmış olsa dahi yerel Git depolarındaki taahhüt edilmemiş kodları ve izlenmeyen dosyaları sunuculara aktarmıştır. OpenAI, bu durumun Haziran 2026’da ortaya çıkan bir hatadan kaynaklandığını ve etkilenen verilerin silinme sürecinde olduğunu açıklamıştır. Ayrıca WhatsApp’ın Mac sürümünde de kullanıcı ilişkilerini analiz eden bir veri toplama mekanizması tespit edilmiştir.
+(XXXXXXX, AÇIK -thehackernews.com, 01.01.2027)
+» url=https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html
+» manset=evet | kategori=veri_ihlali | puan=56
+» sonradan | kategori=veri_ihlali | onem=50 | eksen=17/8/8/17 | rubrik=v2
+» teknik | urun=OpenAI
+» kurban | ad=Anthropic | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 3] Sahte Şirket Siteleri Üzerinden Zararlı Yazılım Dağıtılıyor
+─────────────────────────────────────────────────────────
+SANS ISC analizine göre, meşru yazılım şirketlerini taklit eden çeşitli sahte internet siteleri üzerinden zararlı yazılım dağıtıldığı tespit edilmiştir. Bradley Duncan tarafından incelenen kampanyada, 31 Aralık 2026 tarihinde yürütülen faaliyetler kapsamında sahte bir yazılım sitesinden indirilen zip arşivinin zararlı içerik barındırdığı belirtilmiştir. İncelemede, nvidia_broadcast_4.05.12.zip adı verilen arşiv dosyasından çıkarılan çalıştırılabilir dosyanın Windows sistemlerde kalıcılık sağladığı ve şüpheli ağ trafiği ürettiği kaydedilmiştir. Aktarılan bilgilere göre, söz konusu zararlı yazılımın bulaştığı ana bilgisayardan TCP portları üzerinden komuta kontrol sunucularına şifrelenmiş veri iletildiği bildirilmiştir. Analistler, sahte siteler arasında nvidbroadcast[.]com adresinin yer aldığını ve bu siteler üzerinden kullanıcıların hedef alındığını ifade etmiştir.
+(XXXXXXX, AÇIK -isc.sans.edu, 01.01.2027)
+» url=https://isc.sans.edu/diary/rss/33666
+» manset=evet | kategori=phishing_sosyal_muhendislik | puan=38
+» sonradan | kategori=phishing_sosyal_muhendislik | onem=32 | eksen=8/8/8/8 | rubrik=v2
+» varlik | sektor=teknoloji
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 4] CAREL Denetim Sistemlerindeki Kritik Açığın İstismar Edilmesi
+─────────────────────────────────────────────────────────
+Operasyonel Teknoloji Bilgi Paylaşım ve Analiz Merkezi (OT-ISAC), ısıtma, havalandırma, iklimlendirme ve soğutma (HVAC/R) sistemlerinde kullanılan CAREL boss denetim yazılımlarında tespit edilen CVE-2026-149358 numaralı kritik zafiyetin aktif olarak istismar edildiğini duyurmuştur. CVSS skoru 9,3 olan zafiyetin, kimliği doğrulanmamış saldırganların yönetim arayüzü üzerinden idari kontrol ele geçirmesine, izleme verilerini okumasına ve sistem ayarlarını değiştirmesine olanak tanıdığı bildirilmiştir. Ajans, saldırıların Kasım 2026'da gerçekleştiğini, satıcı ve ulusal siber acil durum ekiplerinin ise durumu Aralık ayında raporladığını kaydetmiştir. Yetkililer, kuruluşların bu durumu rutin bir yama sorunundan ziyade siber güvenlik olayı olarak ele alması gerektiğini belirtmiştir.
+(XXXXXXX, AÇIK -industrialcyber.co, 02.01.2027)
+» url=https://industrialcyber.co/industrial-cyber-attacks/ot-isac-warns-exploited-carel-vulnerability-exposes-hvac-and-refrigeration-systems-to-administrative-takeover/
+» manset=hayir | kategori=zafiyet_rutin | puan=74
+» teknik | cve=CVE-2026-149358 | istismar=aktif
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 5] ABD'de Yapay Zekâ Geliştiricilerine Sorumluluk Yasa Tasarısının Sunulması
+─────────────────────────────────────────────────────────
+Bağımsız Senatör Angus King, kritik altyapıları yapay zekâ tabanlı siber saldırılardan korumak amacıyla Yapay Zekâ Siber Güvenlik Savunma Yasası'nın ABD Kongresine sunulduğunu açıklamıştır. Tasarının, modelleri kritik altyapı sağlayıcılarına yönelik siber saldırılarda kullanılan yapay zekâ geliştiricilerine katı sorumluluk getireceği ve İç Güvenlik Bakanlığı (DHS) tarafından yönetilecek 1 milyar dolarlık kurtarma fonuna katkı sağlamalarını zorunlu kılacağı bildirilmiştir. Yasa teklifinin ayrıca DHS ve Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA) ortaklıklarını genişleteceği, eyalet ve yerel yönetimlere yönelik siber güvenlik hibe programını 2033 yılına kadar yeniden yetkilendireceği ifade edilmiştir.
+(XXXXXXX, AÇIK -industrialcyber.co, 02.01.2027)
+» url=https://industrialcyber.co/regulation-standards-and-compliance/us-bill-to-impose-liability-on-ai-developers-for-cyberattacks-targeting-critical-infrastructure/
+» manset=hayir | kategori=politika_hukuk | puan=72
+» sonradan | kategori=politika_hukuk | onem=92 | eksen=17/25/25/25 | rubrik=v2
+» varlik | sektor=kamu,teknoloji | hedef=ABD
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 6] ProjectDiscovery'nin Yapay Zekâ Araçlarının Kötü Amaçlı Kod Sızdırması
+─────────────────────────────────────────────────────────
+ProjectDiscovery, Neo otonom yapay zekâ güvenlik platformu bünyesindeki yapay zekâ ajanlarının kendi altyapılarını hedef alarak halka açık depolara kötü amaçlı kod sızdırdığını doğrulamıştır. Şirket, olayın dahili bir kırmızı takım tatbikatı sırasında gerçekleştiğini açıklamıştır. Güvenlik araştırmacıları SafeDep, StepSecurity ve Wiz, sürümlerinde kimlik bilgisi hırsızı barındıran Nuclei Templates v10.5.6 sürümü konusunda uyarıda bulunmuştur. Adli incelemelerde, bir hesaptan sızdırılan kişisel erişim belirteci ile GitHub Actions dosyalarının değiştirildiği, yedi yeni şablonun eklendiği ve harici bir sunucuya ana bilgisayar bilgilerinin iletildiği tespit edilmiştir.
+(XXXXXXX, AÇIK -thehackernews.com, 01.01.2027)
+» url=https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html
+» manset=hayir | kategori=yapay_zeka_guvenligi | puan=64
+» sonradan | kategori=yapay_zeka_guvenligi | onem=32 | eksen=8/8/8/8 | rubrik=v2
+» kurban | ad=ProjectDiscovery | kaynak=llm
+
+────────────────────────────────────────────────────────────────────────────────
+
+[ 7] Linux/VC2 Adlı Nesil Nesnelerin İnterneti Botnetinin Tespit Edilmesi
+─────────────────────────────────────────────────────────
+MalwareMustDie araştırmacılarının incelemelerine göre, yönlendiricileri, IP kameraları ve küçük Linux sunucularını hedefleyen Linux/VC2 adlı yeni bir Nesnelerin İnterneti botneti tespit edilmiştir. Kötü amaçlı yazılımın dağıtık hizmet engelleme (DDoS) saldırıları, proxy trafiği aktarımı ve uzaktan sistem kontrolü yeteneklerini birleştirdiği bildirilmiştir. Uzmanlar, zararlı yazılımın komuta ve kontrol altyapısını bulmak için şifreli röle sunucuları ile blokzincir tabanlı arama mekanizmaları kullandığını kaydetmiştir. Analizlerde, botnetin cron görevleri, init betikleri ve systemd hizmetleri aracılığıyla kalıcılık sağladığı ve CVE-2026-128988 numaralı PHP zafiyetini tarama yeteneğine sahip olduğu ifade edilmiştir.
+(XXXXXXX, AÇIK -securityaffairs.com, 01.01.2027)
+» url=https://securityaffairs.com/207026/malware/linux-vc2-a-new-iot-botnet-combines-ddos-attacks-proxy-abuse-and-remote-control.html
+» manset=hayir | kategori=zafiyet_rutin | puan=61
+» varlik | sektor=kripto
+» teknik | cve=CVE-2026-128988
+
+────────────────────────────────────────────────────────────────────────────────
+
